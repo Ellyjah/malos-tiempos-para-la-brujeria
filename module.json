@@ -1,0 +1,89 @@
+{
+  "id": "malos-tiempos-para-la-brujeria",
+  "title": "Malos tiempos para la brujería",
+  "description": "Aventura de Álex de la Iglesia (RPG Magazine nº 61) adaptada a La llamada de Cthulhu 7ª edición: diario del Guardián, ayudas de juego, PNJ, criaturas, tomos, hechizos y escenas. Funciona sin módulos premium.",
+  "version": "0.1.0",
+  "authors": [
+    { "name": "Proyecto del director" }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "CoC7",
+        "type": "system",
+        "compatibility": { "minimum": "8.15", "verified": "8.15" }
+      }
+    ]
+  },
+  "styles": ["styles/malos-tiempos.css"],
+  "packs": [
+    {
+      "name": "aventura",
+      "label": "Malos tiempos para la brujería",
+      "path": "packs/aventura",
+      "type": "Adventure",
+      "system": "CoC7",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "NONE", "GAMEMASTER": "OWNER" }
+    },
+    {
+      "name": "diario-guardian",
+      "label": "01 · Diario del Guardián",
+      "path": "packs/diario-guardian",
+      "type": "JournalEntry",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "NONE", "GAMEMASTER": "OWNER" }
+    },
+    {
+      "name": "ayudas",
+      "label": "02 · Ayudas de juego",
+      "path": "packs/ayudas",
+      "type": "JournalEntry",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "NONE", "GAMEMASTER": "OWNER" }
+    },
+    {
+      "name": "actores",
+      "label": "03 · PNJ y criaturas",
+      "path": "packs/actores",
+      "type": "Actor",
+      "system": "CoC7",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "NONE", "GAMEMASTER": "OWNER" }
+    },
+    {
+      "name": "objetos",
+      "label": "04 · Tomos, hechizos y objetos",
+      "path": "packs/objetos",
+      "type": "Item",
+      "system": "CoC7",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "NONE", "GAMEMASTER": "OWNER" }
+    },
+    {
+      "name": "tablas",
+      "label": "05 · Tablas",
+      "path": "packs/tablas",
+      "type": "RollTable",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "NONE", "GAMEMASTER": "OWNER" }
+    },
+    {
+      "name": "escenas",
+      "label": "06 · Escenas y mapas",
+      "path": "packs/escenas",
+      "type": "Scene",
+      "ownership": { "PLAYER": "NONE", "TRUSTED": "NONE", "ASSISTANT": "NONE", "GAMEMASTER": "OWNER" }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Malos tiempos para la brujería",
+      "sorting": "m",
+      "color": "#4a3b6b",
+      "packs": ["aventura", "diario-guardian", "ayudas", "actores", "objetos", "tablas", "escenas"]
+    }
+  ],
+  "url": "https://github.com/Ellyjah/malos-tiempos-para-la-brujeria",
+  "manifest": "https://github.com/Ellyjah/malos-tiempos-para-la-brujeria/releases/latest/download/module.json",
+  "download": "https://github.com/Ellyjah/malos-tiempos-para-la-brujeria/releases/download/v0.1.0/malos-tiempos-para-la-brujeria-0.1.0.zip"
+}

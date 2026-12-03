@@ -1,0 +1,28 @@
+/* Malos tiempos para la brujería — estilos de los journals.
+   Todo queda limitado a las clases del módulo (.mtb-*): no toca la interfaz ni el sistema.
+   .mtb-page      contenedor de cada página de journal (T07)
+   .mtb-adaptado  recuadro «Texto adaptado» (decisión D5): fondo ligeramente distinto del de la página */
+
+.mtb-page {
+  line-height: 1.45;
+}
+
+.mtb-page aside.mtb-adaptado {
+  margin: 1em 0;
+  padding: 0.6em 0.9em;
+  border: 1px solid rgba(90, 60, 30, 0.45);
+  border-left: 4px solid rgba(90, 60, 30, 0.75);
+  border-radius: 3px;
+  background: rgba(150, 110, 60, 0.12);
+}
+
+.mtb-page aside.mtb-adaptado::before {
+  content: "Texto adaptado";
+  display: block;
+  margin-bottom: 0.3em;
+  font-size: 0.85em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
