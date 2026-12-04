@@ -31,8 +31,17 @@ const TREE = {
   actors: {items: {effects: {}}, effects: {}},
   items: {effects: {}},
   tables: {results: {}},
-  scenes: {drawings: {}, tokens: {}, lights: {}, notes: {}, sounds: {}, regions: {behaviors: {}}, templates: {}, tiles: {}, walls: {}}
+  scenes: {drawings: {}, tokens: {delta: {items: {}, effects: {}}}, lights: {}, notes: {}, sounds: {}, regions: {behaviors: {}}, templates: {}, tiles: {}, walls: {}}
 };
+// Documentos incrustados únicos (no colecciones): en la fila del padre queda su id (o null), como en la CLI oficial.
+const SINGLE = new Set(['delta']);
+// Nombre de documento de cada campo incrustado, para construir los UUID de los documentos incrustados.
+const EMBEDDED = {
+  pages: 'JournalEntryPage', categories: 'JournalEntryCategory', items: 'Item', effects: 'ActiveEffect', results: 'TableResult',
+  drawings: 'Drawing', tokens: 'Token', delta: 'ActorDelta', lights: 'AmbientLight', notes: 'Note', sounds: 'AmbientSound',
+  regions: 'Region', behaviors: 'RegionBehavior', templates: 'MeasuredTemplate', tiles: 'Tile', walls: 'Wall'
+};
+const FOLDERS = '_folders.json';
 const STATS = {coreVersion: '13.351', systemId: 'CoC7', systemVersion: '8.15'};
 const ID = /^[A-Za-z0-9]{16}$/;
 const KEY = /^mtb:[a-z0-9-]+:[a-z0-9-]+(:[a-z0-9-]+)*$/;
@@ -46,12 +55,17 @@ function flatten(collection, doc, parents, tree, rows) {
   const row = {...doc};
   if (!parents.length) row._stats = {...STATS, ...(doc._stats ?? {})};
   for (const [field, sub] of Object.entries(tree)) {
+    if (SINGLE.has(field)) {
+      const child = doc[field];
+      if (child && !ID.test(child._id ?? '')) throw Error(`${collection}.${field} sin _id válido en ${doc._id} (${doc.name ?? ''})`);
+      row[field] = child ? child._id : null;
+      if (child) flatten(`${collection}.${field}`, child, [...parents, doc._id], sub, rows);
+      continue;
+    }
     const children = doc[field] ?? [];
     row[field] = children.map(child => child._id);
     for (const child of children) flatten(`${collection}.${field}`, child, [...parents, doc._id], sub, rows);
   }
-  if (collection === 'scenes.tokens' && (doc.delta?.items?.length || doc.delta?.effects?.length))
-    throw Error('Tokens con objetos o efectos propios: no soportado por este script (' + doc.name + ')');
   rows.push([`!${collection}!${[...parents, doc._id].join('.')}`, row]);
 }
 
@@ -59,8 +73,20 @@ function nest(map, collection, ids, tree) {
   const row = map.get(`!${collection}!${ids.join('.')}`);
   if (!row) throw Error(`Falta la fila !${collection}!${ids.join('.')}`);
   const doc = structuredClone(row);
-  for (const [field, sub] of Object.entries(tree)) doc[field] = (doc[field] ?? []).map(id => nest(map, `${collection}.${field}`, [...ids, id], sub));
+  for (const [field, sub] of Object.entries(tree)) {
+    if (SINGLE.has(field)) doc[field] = doc[field] ? nest(map, `${collection}.${field}`, [...ids, doc[field]], sub) : null;
+    else doc[field] = (doc[field] ?? []).map(id => nest(map, `${collection}.${field}`, [...ids, id], sub));
+  }
   return doc;
+}
+
+// UUID de un documento y de todos sus incrustados (para comprobar los enlaces propios).
+function uuids(base, doc, tree, out) {
+  out.set(base, doc.name);
+  for (const [field, sub] of Object.entries(tree)) {
+    const children = SINGLE.has(field) ? (doc[field] ? [doc[field]] : []) : (doc[field] ?? []);
+    for (const child of children) uuids(`${base}.${EMBEDDED[field]}.${child._id}`, child, sub, out);
+  }
 }
 
 // Lee un compendio LevelDB sobre una copia temporal (abrirlo modifica sus archivos de registro).
@@ -76,11 +102,28 @@ export async function readPack(dir, documentName) {
   return {docs, folders};
 }
 
-async function writePack(dir, documentName, docs) {
-  fs.rmSync(dir, {recursive: true, force: true});
+// Filas LevelDB de un compendio. Falla antes de escribir nada si dos filas tienen la misma clave (la segunda borraría la primera).
+function packRows(pack, documentName, docs, folders) {
   const rows = [];
   const collection = COLLECTION[documentName];
   for (const doc of docs) flatten(collection, doc, [], TREE[collection], rows);
+  for (const folder of folders) {
+    if (!ID.test(folder._id ?? '')) throw Error(`${pack}/${FOLDERS}: id de carpeta no válido: ${folder._id} (${folder.name ?? ''})`);
+    rows.push([`!folders!${folder._id}`, folder]);
+  }
+  const seen = new Set();
+  for (const [key] of rows) {
+    if (seen.has(key)) {
+      const [, col, ids] = key.split('!');
+      throw Error(`${pack}: fila repetida ${key} (colección ${col}; padre ${ids.split('.').slice(0, -1).join('.') || '—'})`);
+    }
+    seen.add(key);
+  }
+  return rows;
+}
+
+async function writePack(dir, rows) {
+  fs.rmSync(dir, {recursive: true, force: true});
   const db = new ClassicLevel(dir, {valueEncoding: 'json'});
   await db.batch(rows.map(([key, value]) => ({type: 'put', key, value})));
   await db.compactRange('!', '~');
@@ -93,11 +136,12 @@ export const writeJson = (file, data) => { fs.mkdirSync(path.dirname(file), {rec
 
 async function build(strict) {
   const keys = new Map(), built = new Map(), report = {};
-  const all = [];
+  const all = [], folders = {};
   for (const pack of Object.keys(PACKS)) {
     const dir = path.join(ROOT, 'src', 'packs', pack);
-    const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort() : [];
+    const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json') && f !== FOLDERS).sort() : [];
     for (const file of files) all.push([pack, file, readJson(path.join(dir, file))]);
+    folders[pack] = fs.existsSync(path.join(dir, FOLDERS)) ? readJson(path.join(dir, FOLDERS)) : [];
   }
   for (const [pack, file, doc] of all) {
     const mark = doc.flags?.[SOURCE];
@@ -106,28 +150,42 @@ async function build(strict) {
     if (fileFor(mark.key) !== file) throw Error(`${pack}/${file}: el archivo debe llamarse ${fileFor(mark.key)}`);
     if (doc._id !== fixedId(mark.key)) throw Error(`${pack}/${file}: el id debe ser ${fixedId(mark.key)} (sha1 de la clave; ver ids.json)`);
     keys.set(mark.key, `${pack}/${file}`);
-    built.set(uuidOf(pack, doc._id), doc.name);
+    uuids(uuidOf(pack, doc._id), doc, TREE[COLLECTION[PACKS[pack]]], built);
   }
-  // Enlaces a documentos de este módulo que no existen (ids inventados o aún no construidos).
+  // Enlaces a documentos de este módulo (también a incrustados) que no existen: ids inventados, cortos o aún no construidos.
   const missing = new Set();
-  const re = new RegExp(`Compendium\\.${MODULE}\\.([\\w-]+)\\.(\\w+)\\.([A-Za-z0-9]{16})`, 'g');
-  for (const [pack, file, doc] of all) for (const m of JSON.stringify(doc).matchAll(re)) if (!built.has(m[0])) missing.add(`${pack}/${file} → ${m[0]}`);
-  for (const pack of Object.keys(PACKS)) {
-    const docs = all.filter(([p]) => p === pack).map(([, , doc]) => doc);
-    report[pack] = {documents: docs.length, rows: await writePack(path.join(ROOT, 'packs', pack), PACKS[pack], docs)};
+  const re = new RegExp(`Compendium\\.${MODULE}\\.[A-Za-z0-9.-]+`, 'g');
+  for (const [pack, file, doc] of all) for (const m of JSON.stringify(doc).matchAll(re)) {
+    const uuid = m[0].replace(/\.+$/, '');
+    if (!built.has(uuid)) missing.add(`${pack}/${file} → ${uuid}`);
   }
-  console.log(JSON.stringify(report));
   if (missing.size) {
     console.warn(`Enlaces a documentos que no existen todavía (${missing.size}):\n  ` + [...missing].join('\n  '));
     if (strict) process.exit(1);
   }
+  // Se validan todas las filas antes de escribir; se escribe en carpetas temporales y solo al final se sustituyen los compendios.
+  const rows = {};
+  for (const pack of Object.keys(PACKS)) {
+    const docs = all.filter(([p]) => p === pack).map(([, , doc]) => doc);
+    rows[pack] = packRows(pack, PACKS[pack], docs, folders[pack]);
+    report[pack] = {documents: docs.length, folders: folders[pack].length, rows: rows[pack].length};
+  }
+  const tmp = pack => path.join(ROOT, 'packs', `.${pack}.tmp`);
+  for (const pack of Object.keys(PACKS)) await writePack(tmp(pack), rows[pack]);
+  for (const pack of Object.keys(PACKS)) {
+    const dir = path.join(ROOT, 'packs', pack);
+    fs.rmSync(dir, {recursive: true, force: true});
+    fs.renameSync(tmp(pack), dir);
+  }
+  console.log(JSON.stringify(report));
 }
 
 async function unpack(pack, dir) {
   if (!PACKS[pack]) throw Error('Compendio desconocido: ' + pack);
-  const {docs} = await readPack(dir ?? path.join(ROOT, 'packs', pack), PACKS[pack]);
+  const {docs, folders} = await readPack(dir ?? path.join(ROOT, 'packs', pack), PACKS[pack]);
   for (const doc of docs) writeJson(path.join(ROOT, 'src', 'packs', pack, fileFor(doc.flags[SOURCE].key)), doc);
-  console.log(`${pack}: ${docs.length} documentos`);
+  if (folders.length) writeJson(path.join(ROOT, 'src', 'packs', pack, FOLDERS), folders);
+  console.log(`${pack}: ${docs.length} documentos, ${folders.length} carpetas`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

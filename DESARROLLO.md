@@ -38,7 +38,10 @@ Cada documento de primer nivel lleva:
 - **Clave:** `mtb:<tipo>:<nombre>`, en minúsculas ASCII, cifras y guiones (p. ej. `mtb:npc:capwell`). Los tipos son los del inventario de T02.
 - **Id:** los 16 primeros caracteres hex de `sha1(clave)`. Lista publicada: `02-staging/A02-ids/ids.json`, generada con `build_ids.py` a partir de `claves-base.txt` y del inventario de T02. **No se inventan ids**: si falta uno, se pide en ESTADO.
 - **Archivo fuente:** la clave con los caracteres no alfanuméricos cambiados por `_` (`mtb_npc_capwell.json`).
-- `build` comprueba la bandera, que la clave sea única, que el nombre de archivo y el id cuadren con la clave, y los enlaces `Compendium.malos-tiempos-para-la-brujeria…` a documentos que no existen.
+- `build` comprueba la bandera, que la clave sea única, que el nombre de archivo y el id cuadren con la clave, y los enlaces `Compendium.malos-tiempos-para-la-brujeria…` a documentos que no existen, también a incrustados (`…JournalEntry.<id>.JournalEntryPage.<id>`) y con ids cortos.
+- Antes de escribir nada, `build` comprueba los enlaces y que no haya dos filas con la misma clave (p. ej. dos páginas hermanas con el mismo `_id`). Escribe los compendios en carpetas temporales y solo los sustituye cuando todo ha ido bien: si falla, los compendios anteriores quedan intactos (REV-F1-09 y REV-F1-10).
+- **Carpetas del compendio:** `src/packs/<compendio>/_folders.json` (lista de documentos Folder), filas `!folders!<id>`. `unpack` las extrae y `build` las vuelve a escribir (REV-F1-11).
+- **Tokens no vinculados:** el `delta` (ActorDelta) de un token va en su propia fila `!scenes.tokens.delta!<escena>.<token>.<delta>`, y sus objetos y efectos en `scenes.tokens.delta.items` y `.effects`, como en la CLI oficial de Foundry. En la fila del token queda su id (REV-F1-12). Pendiente de comprobar en Foundry con una escena real.
 - Los documentos incrustados (páginas, resultados de tabla, objetos de un actor, muros…) llevan su propio id de 16 caracteres; si tienen clave en el inventario, la misma regla.
 - **Copias de premium (D3):** `flags.malos-tiempos-source.equivalentOf` = UUID del documento de `cha-coc-fvtt-en-keeperitems` / `cha-coc-fvtt-en-starterset` (lista en `03-coordinacion/CONVERSION-7E.md`). Es solo informativo: no hay dependencia.
 - `_stats`: si el documento no lo trae, `build` pone `coreVersion 13.351`, `systemId CoC7`, `systemVersion 8.15`.
@@ -84,9 +87,14 @@ Foundry V13 guarda el Adventure en **una sola fila** (`!adventures!<id>`), con s
   - sin catálogo de importación ni carpetas por aventura.
 - `02-staging/A02-ids/` con `build_ids.py`, `claves-base.txt` e `ids.json` (1 clave).
 
+### 2026-12-04 — Correcciones de REV-F1 en el compilador — Claude
+- `tools/packs.mjs`: filas repetidas, enlaces a incrustados e ids cortos, escritura en temporales, carpetas y `ActorDelta` (REV-F1-09 a REV-F1-12). Probado sobre una copia; ver `03-coordinacion/PRUEBAS.md`.
+- `README.md`: enlace a este documento por URL del repositorio (REV-F1-13).
+- `ids.json` tiene ahora 206 claves (inventario corregido tras REV-F1 y journals de T06).
+
 ## Cómo retomar
 
 1. Leer este documento, `module.json` y `03-coordinacion/ESTADO.md`.
 2. `node tools/packs.mjs build --strict` tiene que pasar.
-3. Siguiente paso: lo que diga el director. Por plan: T01 (transcripción), T03 (auditoría de CoC7) y T02 (inventario → ids).
+3. Siguiente paso: lo que diga el director. Estado de las tareas en `03-coordinacion/tareas/README.md`.
 4. Avisos: no escribir en la Raspberry con el mundo abierto; no cambiar claves publicadas; no subir nada de fuera del paquete al repo público.

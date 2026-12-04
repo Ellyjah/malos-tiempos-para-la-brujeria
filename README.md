@@ -26,4 +26,4 @@ No depende de ningún otro módulo. Si están activos los módulos premium de Ch
 | 05 · Tablas | encuentros y sesión espiritista |
 | 06 · Escenas y mapas | |
 
-Desarrollo: [DESARROLLO.md](DESARROLLO.md).
+Desarrollo: [DESARROLLO.md](https://github.com/Ellyjah/malos-tiempos-para-la-brujeria/blob/main/DESARROLLO.md) (en el repositorio; no va en el ZIP).
