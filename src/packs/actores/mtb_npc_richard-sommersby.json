@@ -1,0 +1,252 @@
+{
+ "_id": "a54c63a66c96ddd3",
+ "name": "Richard Sommersby",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-richard-sommersby.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 40
+   },
+   "con": {
+    "value": 50
+   },
+   "siz": {
+    "value": 45
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 40
+   },
+   "int": {
+    "value": 80
+   },
+   "pow": {
+    "value": 80
+   },
+   "edu": {
+    "value": 80
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 50,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "75",
+   "occupation": "Propietario de la casa Gedney"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Anciano de setenta y cinco años, avaricioso, aquejado de gota. Hombre de negocios afincado en Boston.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Quiere volver a alquilar la casa, en la que nadie aguanta más de una semana desde que Gedney se fue en noviembre de 1927. Ofrece 500 dólares por averiguar qué pasa y limpiarla de fuerzas maléficas, y entrega un juego de llaves. No cree en brujerías y no oculta nada (Av. 53).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "069dc20bc444943e",
+   "name": "Charlatanería",
+   "type": "skill",
+   "system": {
+    "skillName": "Charlatanería",
+    "specialization": "",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 45,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fast-talk",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "e76d1d1442734ece",
+   "name": "Crédito",
+   "type": "skill",
+   "system": {
+    "skillName": "Crédito",
+    "specialization": "",
+    "base": "0",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true,
+     "noxpgain": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.credit-rating",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "19585ab3cc4637ca",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "24a35130a2ce6726",
+   "name": "Persuasión",
+   "type": "skill",
+   "system": {
+    "skillName": "Persuasión",
+    "specialization": "",
+    "base": "10",
+    "adjustments": {
+     "base": 0,
+     "personal": 89,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.persuade",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Richard Sommersby",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-richard-sommersby.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "6ecaf91eb8aad0f9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:richard-sommersby",
+   "page": "Av. 53"
+  }
+ }
+}

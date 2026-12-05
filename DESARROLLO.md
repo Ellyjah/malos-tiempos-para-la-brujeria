@@ -7,7 +7,7 @@ Plan y decisiones D1–D10: `malos tiempos/03-coordinacion/PLAN.md`. Tareas: `03
 
 ```
 malos-tiempos-para-la-brujeria/
-├── module.json               manifiesto (V13 13.351, CoC7 8.15, sin requires)
+├── module.json               manifiesto (V13 13.351, CoC7 9.2, sin requires; `flags.coc7Model` 9.0)
 ├── styles/malos-tiempos.css  solo clases .mtb-* (mtb-page, mtb-adaptado)
 ├── assets/                   imágenes en webp: escenas/, retratos/, tokens/, handouts/ (F8)
 ├── src/packs/<compendio>/    FUENTE editable: un documento de primer nivel por archivo
@@ -44,7 +44,7 @@ Cada documento de primer nivel lleva:
 - **Tokens no vinculados:** el `delta` (ActorDelta) de un token va en su propia fila `!scenes.tokens.delta!<escena>.<token>.<delta>`, y sus objetos y efectos en `scenes.tokens.delta.items` y `.effects`, como en la CLI oficial de Foundry. En la fila del token queda su id (REV-F1-12). Pendiente de comprobar en Foundry con una escena real.
 - Los documentos incrustados (páginas, resultados de tabla, objetos de un actor, muros…) llevan su propio id de 16 caracteres; si tienen clave en el inventario, la misma regla.
 - **Copias de premium (D3):** `flags.malos-tiempos-source.equivalentOf` = UUID del documento de `cha-coc-fvtt-en-keeperitems` / `cha-coc-fvtt-en-starterset` (lista en `03-coordinacion/CONVERSION-7E.md`). Es solo informativo: no hay dependencia.
-- `_stats`: si el documento no lo trae, `build` pone `coreVersion 13.351`, `systemId CoC7`, `systemVersion 8.15`.
+- `_stats`: si el documento no lo trae, `build` pone `coreVersion 13.351`, `systemId CoC7`, `systemVersion 9.2`.
 
 ### Journals
 
@@ -54,7 +54,7 @@ Cada documento de primer nivel lleva:
 
 ### Adventure
 
-Foundry V13 guarda el Adventure en **una sola fila** (`!adventures!<id>`), con sus actores, journals, objetos, escenas, tablas y carpetas dentro, sin filas incrustadas. Se ha comprobado en el pack `en-books` del Starter Set premium. Mientras los demás compendios no tengan contenido, `aventura` queda vacío. Al montar el Adventure, en T13, se ampliará `tools/packs.mjs` para generarlo desde los otros compendios con la clave `mtb:adventure:malos-tiempos-para-la-brujeria` (id `9571fbc9754b748e`), de modo que nunca se edite a mano.
+Foundry V13 guarda el Adventure en **una sola fila** (`!adventures!<id>`), con sus actores, journals, objetos, escenas, tablas y carpetas dentro, sin filas incrustadas. Se ha comprobado en el pack `en-books` del Starter Set premium. El Adventure se genera con `02-staging/A13-aventura/aventura.py` a partir de los otros compendios de `src/packs`, con la clave `mtb:adventure:malos-tiempos-para-la-brujeria` (id `9571fbc9754b748e`), y `tools/packs.mjs` lo compila como los demás. Nunca se edita a mano.
 
 ## Flujo de trabajo
 

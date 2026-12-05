@@ -1,0 +1,25 @@
+{
+ "_id": "ce7b1a2090c03b63",
+ "name": "Revista con un artículo sobre Houdini",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>Sobre la mesa del despacho de la casa Gedney, con la esquina de la página doblada en el artículo.</p>",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:revista-houdini",
+   "page": "Av. 63"
+  }
+ },
+ "img": "icons/sundries/books/book-plain-orange.webp"
+}

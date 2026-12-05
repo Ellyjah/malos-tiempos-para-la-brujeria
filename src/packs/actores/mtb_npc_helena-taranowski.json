@@ -1,0 +1,216 @@
+{
+ "_id": "ad1bfc84264610f4",
+ "name": "Helena Taranowski",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-helena-taranowski.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 40
+   },
+   "con": {
+    "value": 60
+   },
+   "siz": {
+    "value": 55
+   },
+   "dex": {
+    "value": 60
+   },
+   "app": {
+    "value": 70
+   },
+   "int": {
+    "value": 45
+   },
+   "pow": {
+    "value": 50
+   },
+   "edu": {
+    "value": 40
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 40,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "",
+   "occupation": "Panadera"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Mujer desesperada, en cama, con guantes para no rascarse. Bajo las sábanas tiene el cuerpo lleno de arañazos y hematomas.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Pasó una semana en la casa Gedney con su marido, en una habitación pequeña de la planta alta. Con Persuasión cuenta que se sentía mejor cuanto más lejos del suelo, que el dormitorio grande olía mal y que de noche se oían lamentos y cánticos por la calefacción. Con Crédito entrega una llave que no sabe qué abre (Av. 53).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "7830dce88f574370",
+   "name": "Arte/Artesanía (Panadería)",
+   "type": "skill",
+   "system": {
+    "skillName": "Panadería",
+    "specialization": "Arte/Artesanía",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 78,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-arte-artesania-panaderia",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "e89ef849237abcec",
+   "name": "Encanto",
+   "type": "skill",
+   "system": {
+    "skillName": "Encanto",
+    "specialization": "",
+    "base": "15",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.charm",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "e19fcaba31d98317",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Helena Taranowski",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-helena-taranowski.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:helena-taranowski",
+   "page": "Av. 53"
+  }
+ }
+}

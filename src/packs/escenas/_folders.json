@@ -1,0 +1,34 @@
+[
+ {
+  "_id": "496d5104c7715053",
+  "name": "Mapas",
+  "type": "Scene",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:escenas-mapas"
+   }
+  }
+ },
+ {
+  "_id": "77dec4189d306c3e",
+  "name": "Imágenes de ambientación",
+  "type": "Scene",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:escenas-ambientacion"
+   }
+  }
+ }
+]

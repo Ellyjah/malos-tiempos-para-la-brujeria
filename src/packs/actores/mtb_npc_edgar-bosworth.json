@@ -1,0 +1,181 @@
+{
+ "_id": "d24b3250bca23489",
+ "name": "Edgar Bosworth",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-edgar-bosworth.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 60
+   },
+   "con": {
+    "value": 60
+   },
+   "siz": {
+    "value": 55
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 35
+   },
+   "int": {
+    "value": 80
+   },
+   "pow": {
+    "value": 45
+   },
+   "edu": {
+    "value": 80
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 40,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "",
+   "occupation": "Estudiante de la Universidad de Miskatonic"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Parece normal, salvo que se rasca sin parar: tiene la cara enrojecida, la piel levantada y el cuerpo lleno de sarpullidos.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Inquilino de la casa durante tres días; ahora está internado en el manicomio de Arkham. Sufre ataques de ansiedad, amnesia disociativa (no recuerda qué estudiaba) y cambios bruscos de ánimo; tardará un mes en recuperarse. Sueña que un ser abominable le destroza los miembros mientras algo que flota le engulle sonriendo, y con una mujer morena que le suplica «sácame de aquí» (Av. 53).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "7ceeb437c8a63b94",
+   "name": "Dar una profunda pena",
+   "type": "skill",
+   "system": {
+    "skillName": "Dar una profunda pena",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-dar-una-profunda-pena",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "173dd6f28ac267a1",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Edgar Bosworth",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-edgar-bosworth.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "6ecaf91eb8aad0f9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:edgar-bosworth",
+   "page": "Av. 53"
+  }
+ }
+}

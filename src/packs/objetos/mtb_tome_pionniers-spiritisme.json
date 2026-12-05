@@ -1,0 +1,51 @@
+{
+ "_id": "94f48a4a835eca55",
+ "name": "Les pionniers du spiritisme en France",
+ "type": "book",
+ "system": {
+  "author": "J. Malgras (ed.)",
+  "date": "1906",
+  "content": "",
+  "language": "",
+  "difficultyLevel": "regular",
+  "description": {
+   "value": "<p>Allan Kardec y sus seguidores, brujería y supercherías superfluas. Libraire des Sciences Psychologiques, París. Casi todo lo que trata son tonterías. Tiempo de estudio: una tarde.</p>",
+   "keeper": "<p>Está en la biblioteca de la casa Gedney.</p>"
+  },
+  "gains": {
+   "cthulhuMythos": {
+    "initial": 0,
+    "final": 0
+   },
+   "occult": 2,
+   "others": []
+  },
+  "mythosRating": 0,
+  "sanityLoss": "",
+  "itemDocuments": [],
+  "itemKeys": [],
+  "study": {
+   "necessary": 0,
+   "units": "CoC7.weeks"
+  },
+  "type": {
+   "mythos": false,
+   "occult": true,
+   "other": false
+  }
+ },
+ "effects": [],
+ "folder": "ab9874159129b125",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:tome:pionniers-spiritisme",
+   "page": "Av. 63"
+  }
+ },
+ "img": "icons/sundries/books/book-simple-brown.webp"
+}

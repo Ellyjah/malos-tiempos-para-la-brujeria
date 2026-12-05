@@ -1,0 +1,65 @@
+{
+ "_id": "122bc219c8b09deb",
+ "name": "Navaja de campo",
+ "type": "weapon",
+ "system": {
+  "skill": {
+   "main": {
+    "name": "Pelea",
+    "id": ""
+   },
+   "alternativ": {
+    "name": "",
+    "id": ""
+   }
+  },
+  "range": {
+   "normal": {
+    "value": "",
+    "damage": "1D4"
+   },
+   "long": {
+    "value": "",
+    "damage": ""
+   },
+   "extreme": {
+    "value": "",
+    "damage": ""
+   }
+  },
+  "usesPerRound": {
+   "normal": "1",
+   "max": null,
+   "burst": null
+  },
+  "bullets": null,
+  "malfunction": null,
+  "properties": {
+   "rngd": false,
+   "shotgun": false,
+   "dbrl": false,
+   "addb": true,
+   "impl": true,
+   "mnvr": false
+  },
+  "description": {
+   "value": "<p>La navaja de Jimmy Greene (cuchillo pequeño, MG 430).</p>",
+   "special": "",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "0f0dbc2d8dd99726",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:weapon:navaja-de-campo",
+   "page": "Av. 57"
+  }
+ },
+ "img": "icons/weapons/daggers/knife-green.webp"
+}

@@ -1,0 +1,511 @@
+{
+ "_id": "a10810b3ba8db277",
+ "name": "Casa Gedney, sótano",
+ "sort": 500000,
+ "navigation": true,
+ "active": false,
+ "backgroundColor": "#000000",
+ "background": {
+  "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/casa-sotano.webp",
+  "scaleX": 1,
+  "scaleY": 1,
+  "offsetX": 0,
+  "offsetY": 0,
+  "anchorX": 0,
+  "anchorY": 0,
+  "fit": "fill",
+  "rotation": 0,
+  "tint": "#ffffff",
+  "alphaThreshold": 0
+ },
+ "width": 1254,
+ "height": 1254,
+ "padding": 0.1,
+ "tokenVision": true,
+ "grid": {
+  "type": 0,
+  "size": 78,
+  "alpha": 0,
+  "distance": 5,
+  "units": "ft",
+  "style": "solidLines",
+  "thickness": 1,
+  "color": "#000000"
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:map:casa-sotano",
+   "page": "Av. 65",
+   "calibration": {
+    "method": "c: encuadre pedido en el prompt, contrastado con objetos de tamaño conocido (estimación)",
+    "measured": "1254 px de ancho = 80 pies → 78.4 px por casilla de 5 pies; se usa 78",
+    "reference": "mismo encuadre y escala que la planta baja",
+    "notes": "La revista no da escala; margen de error de un 10 %.",
+    "source": "04-imagenes/escenas/casa-sotano.png",
+    "sourceSha256": "3f4f8929ee10717bf5d23dd63c0942ef71f628d05beb14428c7921cb92d1bbe8"
+   }
+  }
+ },
+ "fog": {
+  "exploration": true,
+  "overlay": null,
+  "colors": {
+   "explored": null,
+   "unexplored": null
+  }
+ },
+ "environment": {
+  "globalLight": {
+   "enabled": false,
+   "alpha": 0.5,
+   "bright": false,
+   "color": null,
+   "coloration": 1,
+   "luminosity": 0,
+   "saturation": 0,
+   "contrast": 0,
+   "shadows": 0,
+   "darkness": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "darknessLevel": 1,
+  "darknessLock": false,
+  "cycle": true,
+  "base": {
+   "hue": 0,
+   "intensity": 0,
+   "luminosity": 0,
+   "saturation": 0,
+   "shadows": 0
+  },
+  "dark": {
+   "hue": 0.7138888888888889,
+   "intensity": 0,
+   "luminosity": -0.25,
+   "saturation": 0,
+   "shadows": 0
+  }
+ },
+ "navOrder": 1100000,
+ "navName": "",
+ "foreground": null,
+ "foregroundElevation": null,
+ "thumb": "modules/malos-tiempos-para-la-brujeria/assets/escenas/thumbs/casa-sotano.webp",
+ "initial": {
+  "x": null,
+  "y": null,
+  "scale": null
+ },
+ "drawings": [],
+ "tokens": [],
+ "lights": [
+  {
+   "_id": "e1f4b0ba61a9b2cf",
+   "x": 376,
+   "y": 306,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 10,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "luz que baja por la escalera del hall"
+    }
+   }
+  }
+ ],
+ "notes": [],
+ "sounds": [],
+ "regions": [],
+ "templates": [],
+ "tiles": [],
+ "walls": [
+  {
+   "_id": "fa9a049440fd5c4f",
+   "c": [
+    274,
+    264,
+    1298,
+    264
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "perímetro"
+    }
+   }
+  },
+  {
+   "_id": "a212beffef51c4b4",
+   "c": [
+    1298,
+    264,
+    1298,
+    1261
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "perímetro"
+    }
+   }
+  },
+  {
+   "_id": "ef4744f6b5c8c931",
+   "c": [
+    1298,
+    1261,
+    274,
+    1261
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "perímetro"
+    }
+   }
+  },
+  {
+   "_id": "294848d6462bf881",
+   "c": [
+    274,
+    1261,
+    274,
+    264
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "perímetro"
+    }
+   }
+  },
+  {
+   "_id": "afdeec2ea1ac8f8e",
+   "c": [
+    474,
+    264,
+    474,
+    711
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cocina, oeste (norte de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "48f1466efd485912",
+   "c": [
+    474,
+    801,
+    474,
+    1076
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cocina, oeste (sur de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "51810180397602fe",
+   "c": [
+    474,
+    1076,
+    846,
+    1076
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cocina, sur"
+    }
+   }
+  },
+  {
+   "_id": "29c8a8a560b5355d",
+   "c": [
+    846,
+    264,
+    846,
+    1076
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cocina / trastero"
+    }
+   }
+  },
+  {
+   "_id": "4fd7d0765afade07",
+   "c": [
+    846,
+    1076,
+    991,
+    1076
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "trastero, sur (oeste de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "f6ab3683944d5d36",
+   "c": [
+    1056,
+    1076,
+    1298,
+    1076
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "trastero, sur (este de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "7a1b1a9a401f345b",
+   "c": [
+    474,
+    711,
+    474,
+    801
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cocina"
+    }
+   }
+  },
+  {
+   "_id": "61e716acb8f3b759",
+   "c": [
+    991,
+    1076,
+    1056,
+    1076
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "trastero"
+    }
+   }
+  }
+ ],
+ "playlist": null,
+ "playlistSound": null,
+ "journal": null,
+ "journalEntryPage": null,
+ "weather": "",
+ "folder": "496d5104c7715053"
+}

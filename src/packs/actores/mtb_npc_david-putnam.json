@@ -1,0 +1,107 @@
+{
+ "_id": "3a3532ca6cbced00",
+ "name": "David Putnam",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-david-putnam.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Vecino"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Recoge la basura que tiran los demás y la archiva en su casa, que hiede a putrefacción.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Nadie sabe más de sus vecinos que él, porque conoce su basura. Es amigo de Greene e inofensivo (Av. 58).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "3857c653b323299b",
+   "name": "Descubrir",
+   "type": "skill",
+   "system": {
+    "skillName": "Descubrir",
+    "specialization": "",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.spot-hidden",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "David Putnam",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-david-putnam.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:david-putnam",
+   "page": "Av. 58"
+  }
+ }
+}

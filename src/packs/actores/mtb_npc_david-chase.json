@@ -1,0 +1,107 @@
+{
+ "_id": "a16168e6bd01800b",
+ "name": "David Chase",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-david-chase.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Estudiante de Arqueología"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Hermano pequeño de Sandy; sueña con acompañar al profesor Armitage en sus investigaciones.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Puede presentar a los investigadores a Armitage y los acompañará si quieren. Le tiene un miedo atroz a su hermano: sospecha que mató a sus padres. Solo habla de ello con Persuasión (Av. 57).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "5403593081ca7b3d",
+   "name": "Mitos de Cthulhu",
+   "type": "skill",
+   "system": {
+    "skillName": "Mitos de Cthulhu",
+    "specialization": "",
+    "base": "0",
+    "adjustments": {
+     "base": 0,
+     "personal": 2,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "noxpgain": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.cthulhu-mythos",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "David Chase",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-david-chase.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:david-chase",
+   "page": "Av. 57"
+  }
+ }
+}

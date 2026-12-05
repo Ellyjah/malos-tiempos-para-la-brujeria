@@ -1,0 +1,43 @@
+/* Ventana «Preparar Malos tiempos para la brujería»: paleta morada del módulo (#4a3b6b, el color de sus carpetas). */
+.mtb-prep {
+  --mtb-deep: #241a36;
+  --mtb-purple: #4a3b6b;
+  --mtb-violet: #7b5ea7;
+  --mtb-lilac: #c9b8e8;
+  --mtb-soft: rgba(123, 94, 167, 0.16);
+  --mtb-gradient: linear-gradient(100deg, var(--mtb-deep) 0%, var(--mtb-purple) 55%, var(--mtb-violet) 100%);
+  --mtb-paper: #f6f2fb;
+  --mtb-ink: #1d1626;
+  --mtb-muted: #5c5270;
+}
+.mtb-prep .window-header { background: var(--mtb-gradient); color: var(--mtb-lilac); border-bottom: 3px solid var(--mtb-violet); }
+.mtb-prep .window-header .window-title, .mtb-prep .window-header button { color: var(--mtb-lilac); }
+.mtb-prep { max-height: calc(100vh - 20px); }
+.mtb-prep .window-content { background: var(--mtb-paper); color: var(--mtb-ink); padding: 0; overflow-y: auto; }
+.mtb-prep .mtb-prep-body { display: flex; flex-direction: column; gap: 0.6rem; padding: 0 0.9rem 0.9rem; }
+.mtb-prep .mtb-head { margin: 0 -0.9rem; padding: 0.7rem 0.9rem; background: var(--mtb-deep); color: var(--mtb-paper); border-left: 6px solid var(--mtb-violet); }
+.mtb-prep .mtb-head h2 { margin: 0 0 0.3rem; border: 0; color: var(--mtb-lilac); font-size: 1.2rem; letter-spacing: 0.02em; }
+.mtb-prep .mtb-head p { margin: 0; font-size: 0.9rem; line-height: 1.35; }
+.mtb-prep fieldset { border: 1px solid var(--mtb-violet); border-radius: 3px; padding: 0.5rem 0.6rem; margin: 0; }
+.mtb-prep legend { color: var(--mtb-paper); background: var(--mtb-gradient); font-weight: bold; padding: 0.05rem 0.5rem; border-radius: 2px; }
+.mtb-prep .mtb-part { display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.4rem; border-left: 3px solid transparent; cursor: pointer; }
+.mtb-prep .mtb-part:hover { background: var(--mtb-soft); border-left-color: var(--mtb-violet); }
+.mtb-prep .mtb-part input { flex: 0 0 auto; margin-top: 0.2rem; accent-color: var(--mtb-purple); }
+.mtb-prep .mtb-text { display: flex; flex-direction: column; }
+.mtb-prep .mtb-name { font-weight: bold; color: var(--mtb-ink); }
+.mtb-prep .mtb-hint { font-size: 0.85rem; color: var(--mtb-muted); line-height: 1.3; }
+.mtb-prep .mtb-status { display: block; font-size: 0.8rem; color: var(--mtb-muted); line-height: 1.35; margin: 0.1rem 0; }
+.mtb-prep .mtb-status.mtb-partial { color: var(--mtb-violet); font-weight: bold; }
+.mtb-prep .mtb-status.mtb-complete { color: var(--mtb-purple); }
+.mtb-prep .mtb-quick { display: flex; gap: 0.4rem; margin-top: 0.4rem; }
+.mtb-prep button { color: var(--mtb-ink); background: var(--mtb-paper); border: 1px solid var(--mtb-purple); }
+.mtb-prep .mtb-quick button { flex: 1; }
+.mtb-prep .mtb-quick button:hover, .mtb-prep .mtb-buttons button:hover { background: var(--mtb-soft); box-shadow: none; }
+.mtb-prep .mtb-note { margin: 0; font-size: 0.85rem; color: var(--mtb-muted); border-left: 3px solid var(--mtb-violet); padding-left: 0.5rem; }
+.mtb-prep .mtb-again { display: flex; gap: 0.4rem; align-items: center; font-size: 0.85rem; }
+.mtb-prep .mtb-again input { accent-color: var(--mtb-purple); }
+.mtb-prep .mtb-buttons { display: flex; gap: 0.5rem; position: sticky; bottom: 0; margin: 0 -0.9rem -0.9rem; padding: 0.5rem 0.9rem 0.9rem; background: var(--mtb-paper); border-top: 1px solid var(--mtb-lilac); }
+.mtb-prep .mtb-buttons button { flex: 1; }
+.mtb-prep .mtb-buttons button[type="submit"] { background: var(--mtb-gradient); color: var(--mtb-paper); border-color: var(--mtb-deep); font-weight: bold; }
+.mtb-prep .mtb-buttons button[type="submit"]:hover { background: var(--mtb-violet); }
+.mtb-prep .mtb-buttons button[type="submit"]:disabled { opacity: 0.7; }

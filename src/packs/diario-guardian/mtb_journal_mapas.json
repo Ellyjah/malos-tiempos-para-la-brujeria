@@ -1,0 +1,645 @@
+{
+ "_id": "cda81ce092bdf2be",
+ "name": "Mapas y escenas",
+ "pages": [
+  {
+   "_id": "f2fec9125f1e0952",
+   "name": "Despacho de Sommersby en Boston",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-oficina-boston.webp",
+   "system": {},
+   "category": null,
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-oficina-boston"
+    }
+   }
+  },
+  {
+   "_id": "5dd0955362f7bb76",
+   "name": "La carretera de Brewster",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-carretera.webp",
+   "system": {},
+   "category": null,
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-carretera"
+    }
+   }
+  },
+  {
+   "_id": "1e2282c79e47691f",
+   "name": "Brewster, Arkham y Beverly",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/mapa-comarcal.webp",
+   "system": {},
+   "category": null,
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:comarca"
+    }
+   }
+  },
+  {
+   "_id": "e42fbd6d82db355a",
+   "name": "Llegada a Brewster",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-llegada-brewster.webp",
+   "system": {},
+   "category": null,
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-llegada-brewster"
+    }
+   }
+  },
+  {
+   "_id": "0a0953ed146b9f95",
+   "name": "Brewster",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": "A. Mansión Gedney · B. Comidas Tillinghast · C. Caja de ahorros · D. Brown's Bar · E. Casa del alcalde · F. Ayuntamiento, policía y biblioteca · G. Iglesia de St. Michael · H. Osgood Store · I. Merryweather Hotel · J. Panadería Taranowski"
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/leyendas/mapa-pueblo.webp",
+   "system": {},
+   "category": null,
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:pueblo"
+    }
+   }
+  },
+  {
+   "_id": "82a12b9b9228fb61",
+   "name": "Hotel Merryweather",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-hotel.webp",
+   "system": {},
+   "category": null,
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-hotel"
+    }
+   }
+  },
+  {
+   "_id": "98d69b131722ec9b",
+   "name": "El bar de Washington Brown",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-bar.webp",
+   "system": {},
+   "category": null,
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-bar"
+    }
+   }
+  },
+  {
+   "_id": "2804ac1f00e38ac1",
+   "name": "La casa Gedney",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-casa-gedney.webp",
+   "system": {},
+   "category": null,
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-casa-gedney"
+    }
+   }
+  },
+  {
+   "_id": "a0ae7f9b708e9a48",
+   "name": "Casa Gedney, planta baja",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": "1. Despacho · 2. Comedor · 3. Salón de verano · 4. Pasillo · 5. Biblioteca"
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/leyendas/casa-planta-baja.webp",
+   "system": {},
+   "category": null,
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:casa-planta-baja"
+    }
+   }
+  },
+  {
+   "_id": "5dcfb65095d1c123",
+   "name": "Casa Gedney, planta alta",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": "6. Pasillo norte · 7 a 10. Dormitorios · 11. Dormitorio de Gedney"
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/leyendas/casa-segunda-planta.webp",
+   "system": {},
+   "category": null,
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:casa-segunda-planta"
+    }
+   }
+  },
+  {
+   "_id": "c463220339c7aba1",
+   "name": "Casa Gedney, sótano",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": "Cocina, trastero-almacén y armario del fondo falso"
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/leyendas/casa-sotano.webp",
+   "system": {},
+   "category": null,
+   "sort": 1100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:casa-sotano"
+    }
+   }
+  },
+  {
+   "_id": "5e598cca26f4de28",
+   "name": "La cueva",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/cueva.webp",
+   "system": {},
+   "category": null,
+   "sort": 1200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:cueva"
+    }
+   }
+  },
+  {
+   "_id": "d7a336d428fe0992",
+   "name": "La sesión espiritista",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-sesion-espiritista.webp",
+   "system": {},
+   "category": null,
+   "sort": 1300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-sesion-espiritista"
+    }
+   }
+  },
+  {
+   "_id": "828099caa38900a7",
+   "name": "El ayuntamiento",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-ayuntamiento.webp",
+   "system": {},
+   "category": null,
+   "sort": 1400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-ayuntamiento"
+    }
+   }
+  },
+  {
+   "_id": "7cb6180094ee721a",
+   "name": "Ayuntamiento, planta baja",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": "1. Despacho · 2 y 3. Oficinas (la 3, con la entrada principal) · 4. Sala de actos · La cuña del oeste es la habitación secreta, tapiada"
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/leyendas/ayuntamiento-1.webp",
+   "system": {},
+   "category": null,
+   "sort": 1500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:ayuntamiento"
+    }
+   }
+  },
+  {
+   "_id": "0522b371fd69a876",
+   "name": "Ayuntamiento, planta alta",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": "5. Sala de recuerdos del viejo Brewster · 6. Despachos de los funcionarios · 7. Biblioteca pública"
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/leyendas/ayuntamiento-2.webp",
+   "system": {},
+   "category": null,
+   "sort": 1600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:ayuntamiento-planta-alta"
+    }
+   }
+  },
+  {
+   "_id": "b1b0c9f6a06316a4",
+   "name": "La iglesia de St. Michael",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-iglesia.webp",
+   "system": {},
+   "category": null,
+   "sort": 1700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:amb-iglesia"
+    }
+   }
+  },
+  {
+   "_id": "55ea5f5c127b61cc",
+   "name": "Iglesia de St. Michael",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/iglesia.webp",
+   "system": {},
+   "category": null,
+   "sort": 1800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:iglesia"
+    }
+   }
+  },
+  {
+   "_id": "ef3cccc2d6ac12ca",
+   "name": "La cueva (invocación)",
+   "type": "image",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   },
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/cueva-invocacion.webp",
+   "system": {},
+   "category": null,
+   "sort": 1900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:journal:mapas/mtb:map:cueva-invocacion"
+    }
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 600,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:journal:mapas"
+  }
+ }
+}

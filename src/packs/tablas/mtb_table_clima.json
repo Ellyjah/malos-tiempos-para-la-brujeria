@@ -1,0 +1,65 @@
+{
+ "_id": "fdb289650b463956",
+ "name": "El tiempo en Brewster",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Un 50 % de que llueva y, si llueve, un 15 % de que sea una tormenta. Anochece a las seis de la tarde; la humedad y el calor son anormales para octubre.</p>",
+ "formula": "1d200",
+ "replacement": true,
+ "displayRoll": true,
+ "results": [
+  {
+   "_id": "304484136b342c3a",
+   "type": "text",
+   "range": [
+    1,
+    15
+   ],
+   "weight": 15,
+   "name": "Tormenta",
+   "description": "<p>Llueve, y es una tormenta furiosa.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "2681c182dd33bfad",
+   "type": "text",
+   "range": [
+    16,
+    100
+   ],
+   "weight": 85,
+   "name": "Lluvia",
+   "description": "<p>Llueve.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "7883acd13356e305",
+   "type": "text",
+   "range": [
+    101,
+    200
+   ],
+   "weight": 100,
+   "name": "Nublado",
+   "description": "<p>No llueve, pero el cielo está nublado sin remedio.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:table:clima",
+   "page": "Av. 54"
+  }
+ }
+}

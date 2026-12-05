@@ -1,0 +1,286 @@
+{
+ "_id": "728f14b8b5f1c774",
+ "name": "Mary Jenkin",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-mary-jenkin.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 45
+   },
+   "con": {
+    "value": 50
+   },
+   "siz": {
+    "value": 55
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 75
+   },
+   "int": {
+    "value": 80
+   },
+   "pow": {
+    "value": 80
+   },
+   "edu": {
+    "value": 80
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 80,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "43",
+   "occupation": "Médium y adivina"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Mujer de unos cuarenta y tres años que predice el futuro por poco dinero. Médium auténtica.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Celebra sesiones los sábados. Con una tirada enfrentada de APA contra su INT habla por los codos de Elizabeth Rice; de Gedney solo sabe que está muy relacionado con Greene. Conoce bien a Osgood, cliente asiduo, su obsesión por las brujas y la muerte de su hijo (Av. 55, 60).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "6eadda037fb41046",
+   "name": "Charlatanería",
+   "type": "skill",
+   "system": {
+    "skillName": "Charlatanería",
+    "specialization": "",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 50,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fast-talk",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "f65640ce6e0644be",
+   "name": "Convocar espíritus",
+   "type": "skill",
+   "system": {
+    "skillName": "Convocar espíritus",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 75,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-convocar-espiritus",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "36b230d1bc1c5142",
+   "name": "Encanto",
+   "type": "skill",
+   "system": {
+    "skillName": "Encanto",
+    "specialization": "",
+    "base": "15",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.charm",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "aad66aaacf45471d",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "1999535804dcd9f8",
+   "name": "Expulsar espíritus",
+   "type": "skill",
+   "system": {
+    "skillName": "Expulsar espíritus",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 35,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-expulsar-espiritus",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Mary Jenkin",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-mary-jenkin.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:mary-jenkin",
+   "page": "Av. 55"
+  }
+ }
+}

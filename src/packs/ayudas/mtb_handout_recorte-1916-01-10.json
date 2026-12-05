@@ -1,0 +1,45 @@
+{
+ "_id": "4b9353fa359f0568",
+ "name": "La Gaceta de Arkham, 10 de enero de 1916",
+ "pages": [
+  {
+   "_id": "2371f496664a3847",
+   "name": "Recorte",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-recorte\"><p class=\"mtb-cabecera\">La Gaceta de Arkham</p><p class=\"mtb-fecha\">10 de enero de 1916</p><h2>Capwell desautoriza a Merryweather</h2><p>El señor George Capwell declaró ayer ante testigos que el señor Everett Merryweather, de Brewster, era incapaz de ejercer la labor de alcalde de esa ciudad por demostrar sobradamente un «comportamiento inadecuado» en su vida privada. Siempre según Capwell, Merryweather utiliza su hotel «para algo más que para descanso de los viajeros», y esto puede perjudicar a sus votantes. Capwell se presentó a sí mismo como posible sustituto de Merryweather: «Yo no tengo esa debilidad por la fotografía artística, ni pienso permitirla en mi pueblo», declaró, aludiendo a Merryweather.</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 1000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:recorte-1916-01-10",
+   "page": "Av. 69"
+  }
+ }
+}

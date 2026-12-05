@@ -1,0 +1,51 @@
+{
+ "_id": "5e3e6de0badb14f8",
+ "name": "Les forces naturelles inconnues",
+ "type": "book",
+ "system": {
+  "author": "C. Flammarion",
+  "date": "1921",
+  "content": "",
+  "language": "",
+  "difficultyLevel": "regular",
+  "description": {
+   "value": "<p>Ceroscopia, capnomancia, axiomancia, alectomancia y otras muchas ciencias metapsíquicas. El autor es contrario a creer en ellas, pero el estudio es verosímil y está muy bien documentado. París.</p><p><strong>Pérdida de COR al leerlo:</strong> @coc7.sanloss[sanMin:1,sanMax:1D3,sanReason:Les forces naturelles inconnues]{1/1D3 COR}: tirada de COR; si la supera pierde 1, y si la falla, 1D3.</p>",
+   "keeper": "<p>Está en la biblioteca de la casa Gedney. Pérdida de COR: la ficha de CoC7 solo admite un valor, que aplica sin tirada al terminar la lectura inicial; por eso el campo va vacío. Al terminar la lectura, pulsa el enlace de la descripción (1/1D3).</p>"
+  },
+  "gains": {
+   "cthulhuMythos": {
+    "initial": 0,
+    "final": 0
+   },
+   "occult": 10,
+   "others": []
+  },
+  "mythosRating": 0,
+  "sanityLoss": "",
+  "itemDocuments": [],
+  "itemKeys": [],
+  "study": {
+   "necessary": 10,
+   "units": "CoC7.weeks"
+  },
+  "type": {
+   "mythos": false,
+   "occult": true,
+   "other": false
+  }
+ },
+ "effects": [],
+ "folder": "ab9874159129b125",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:tome:forces-naturelles-inconnues",
+   "page": "Av. 64"
+  }
+ },
+ "img": "icons/sundries/books/book-embossed-steel-brown.webp"
+}

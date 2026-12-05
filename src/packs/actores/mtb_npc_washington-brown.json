@@ -1,0 +1,520 @@
+{
+ "_id": "4e028597ef3aa490",
+ "name": "Washington Brown",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-washington-brown.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 65
+   },
+   "con": {
+    "value": 80
+   },
+   "siz": {
+    "value": 75
+   },
+   "dex": {
+    "value": 70
+   },
+   "app": {
+    "value": 45
+   },
+   "int": {
+    "value": 45
+   },
+   "pow": {
+    "value": 65
+   },
+   "edu": {
+    "value": 60
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 47,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "52",
+   "occupation": "Encargado del Brown's Bar"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Negro de cincuenta y dos años, hostil con cualquier desconocido, sobre todo si es blanco: tiene miedo del Ku Klux Klan.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Saca la escopeta recortada a la mínima descortesía; si le piden whisky, llama a la policía de Arkham. Charlatanería o una compensación económica le hacen cambiar de opinión, y ayuda a quien le demuestre un comportamiento democrático y antirracista (Av. 54).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "f98a3fd38d669fa1",
+   "name": "Armas de fuego (Arma corta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Arma corta",
+    "specialization": "Armas de fuego",
+    "base": "20",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-handgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "3e371a9b05ff1d47",
+   "name": "Armas de fuego (Fusil/Escopeta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Fusil/Escopeta",
+    "specialization": "Armas de fuego",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-rifle-shotgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "83aa7a603274cc4c",
+   "name": "Arte/Artesanía (Canto)",
+   "type": "skill",
+   "system": {
+    "skillName": "Canto",
+    "specialization": "Arte/Artesanía",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 34,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.art-craft-singer",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "ce1eb806e8047492",
+   "name": "Charlatanería",
+   "type": "skill",
+   "system": {
+    "skillName": "Charlatanería",
+    "specialization": "",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 45,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fast-talk",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "76c5f6acc3d90964",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 45,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "8c3d339888b802ab",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 35,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "0389d4966c69ee27",
+   "name": "Perder el control",
+   "type": "skill",
+   "system": {
+    "skillName": "Perder el control",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 35,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-perder-el-control",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "8fc2bb59607f2a24",
+   "name": "Revólver del calibre .45",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Arma corta",
+      "id": "f98a3fd38d669fa1"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "15",
+      "damage": "1D10+2"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": "3",
+     "burst": null
+    },
+    "bullets": 6,
+    "malfunction": 100,
+    "properties": {
+     "rngd": true,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": false,
+     "impl": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Revólver de Washington Brown (MG 431).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/guns/gun-pistol-brown.webp"
+  },
+  {
+   "_id": "51a3f2d8b18fa84c",
+   "name": "Escopeta del calibre 12 (dos cañones, recortados)",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Fusil/Escopeta",
+      "id": "3e371a9b05ff1d47"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "5",
+      "damage": "4D6"
+     },
+     "long": {
+      "value": "10",
+      "damage": "1D6"
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": "2",
+     "burst": null
+    },
+    "bullets": 2,
+    "malfunction": 100,
+    "properties": {
+     "rngd": true,
+     "shotgun": true,
+     "dbrl": true,
+     "addb": false,
+     "impl": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>La escopeta que Washington Brown saca en su bar a la mínima descortesía (MG 432).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/guns/gun-double-barrel.webp"
+  },
+  {
+   "_id": "39c2248561d0607b",
+   "name": "Puñetazo",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D3"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "76c5f6acc3d90964"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/skills/melee/unarmed-punch-fist.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Washington Brown",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-washington-brown.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:washington-brown",
+   "page": "Av. 54"
+  }
+ }
+}

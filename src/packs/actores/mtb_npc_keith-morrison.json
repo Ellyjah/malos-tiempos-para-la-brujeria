@@ -1,0 +1,107 @@
+{
+ "_id": "a0665c8f810b54d9",
+ "name": "Keith Morrison",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-keith-morrison.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Veterinario"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Atiende los pocos animales de la zona; amigo íntimo del viejo doctor Pinter, el veterinario de Arkham.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Su Medicina veterinaria se queda en la mitad si se trata de personas (Av. 58).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "518ab264f8a36a64",
+   "name": "Medicina veterinaria",
+   "type": "skill",
+   "system": {
+    "skillName": "Medicina veterinaria",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-medicina-veterinaria",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Keith Morrison",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-keith-morrison.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:keith-morrison",
+   "page": "Av. 58"
+  }
+ }
+}

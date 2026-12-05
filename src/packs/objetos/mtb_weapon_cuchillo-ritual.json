@@ -1,0 +1,65 @@
+{
+ "_id": "40204f2620edf14f",
+ "name": "Cuchillo del ritual",
+ "type": "weapon",
+ "system": {
+  "skill": {
+   "main": {
+    "name": "Pelea",
+    "id": ""
+   },
+   "alternativ": {
+    "name": "",
+    "id": ""
+   }
+  },
+  "range": {
+   "normal": {
+    "value": "",
+    "damage": "1D4+1D10"
+   },
+   "long": {
+    "value": "",
+    "damage": ""
+   },
+   "extreme": {
+    "value": "",
+    "damage": ""
+   }
+  },
+  "usesPerRound": {
+   "normal": "1",
+   "max": null,
+   "burst": null
+  },
+  "bullets": null,
+  "malfunction": null,
+  "properties": {
+   "rngd": false,
+   "shotgun": false,
+   "dbrl": false,
+   "addb": true,
+   "impl": true,
+   "mnvr": false
+  },
+  "description": {
+   "value": "<p>Cuchillo pequeño con un mango retorcido de bronce. Está en un cajón oculto bajo la tabla de la mesa de la habitación secreta, hoy en la sala de recuerdos del ayuntamiento, junto a la hoja arrancada del diario.</p>",
+   "special": "",
+   "keeper": "<p>Es el auténtico cuchillo mágico del sacrificio: sin él (y sin las palabras exactas de la hoja) la invocación de Gedney fracasa. Hace +1D10 de daño.</p>"
+  }
+ },
+ "effects": [],
+ "folder": "0f0dbc2d8dd99726",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:weapon:cuchillo-ritual",
+   "page": "Av. 67"
+  }
+ },
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/objetos/weapon-cuchillo-ritual.webp"
+}

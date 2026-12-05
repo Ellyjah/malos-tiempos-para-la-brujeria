@@ -1,0 +1,57 @@
+{
+ "_id": "161b92bfabe4dbd2",
+ "name": "El diario de la bruja",
+ "type": "book",
+ "system": {
+  "author": "Elizabeth Rice",
+  "date": "1692",
+  "content": "",
+  "language": "",
+  "difficultyLevel": "regular",
+  "description": {
+   "value": "<p>Diario encuadernado con la piel de un recién nacido, escrito a mano con pluma de ganso, sin ninguna intención de que lo entienda nadie más que su autora. Le falta una hoja, arrancada a mano.</p><p><strong>Pérdida de COR al leerlo:</strong> @coc7.sanloss[sanMin:1D6,sanMax:1D8,sanReason:El diario de la bruja]{1D6/1D8 COR}: tirada de COR; si la supera pierde 1D6, y si la falla, 1D8.</p>",
+   "keeper": "<p>Lo encontraron Gedney, Capwell, Osgood y Greene en la habitación secreta del ayuntamiento, tras el temblor de 1915. Gedney lo lleva siempre encima: tras la invocación, con una tirada de Descubrir se halla bajo sus ropas. La hoja que falta («las palabras exactas del conjuro») está en el cajón oculto de la mesa del ayuntamiento. Pérdida de COR: la ficha de CoC7 solo admite un valor, que aplica sin tirada al terminar la lectura inicial; por eso el campo va vacío. Al terminar la lectura, pulsa el enlace de la descripción (1D6/1D8).</p>"
+  },
+  "gains": {
+   "cthulhuMythos": {
+    "initial": 3,
+    "final": 7
+   },
+   "occult": 0,
+   "others": []
+  },
+  "mythosRating": 30,
+  "sanityLoss": "",
+  "itemDocuments": [
+   "{\"_id\": \"74fbb6f1b3adfefc\", \"name\": \"Contactar con Nyarlathotep\", \"type\": \"spell\", \"system\": {\"castingTime\": \"1D6+4 asaltos\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"0\", \"sanity\": \"1D6\", \"power\": \"5\", \"others\": \"\"}, \"description\": {\"value\": \"<p>Probabilidad de contacto = mitad del POD del ejecutante. Nyarlathotep solo se manifiesta en reuniones de devotos o al ungir a un sacerdote (MG 257).</p><p><strong>Coste:</strong> 5 POD; 1D6 COR. <strong>Tiempo de lanzamiento:</strong> 1D6+4 asaltos.</p>\", \"keeper\": \"<p>La copia del diario de la bruja está incompleta: le falta la hoja arrancada, que sigue en el cajón oculto de la mesa del ayuntamiento. Con el texto del diario el hechizo falla siempre. Elizabeth Rice lo conoce completo.</p>\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 256–257\", \"type\": {\"bind\": false, \"call\": false, \"combat\": false, \"contact\": true, \"dismiss\": false, \"enchantment\": false, \"gate\": false, \"summon\": false}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:contactar-nyarlathotep\", \"page\": \"Av. 62, 68\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.HuqM5PHeIRsfb0HU\"}}, \"img\": \"icons/magic/unholy/silhouette-robe-evil-glow.webp\"}",
+   "{\"_id\": \"296908e8ded29900\", \"name\": \"Convocar/Atar a un horrendo cazador\", \"type\": \"spell\", \"system\": {\"castingTime\": \"5 minutos por PM; la atadura, 1 asalto\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"0\", \"sanity\": \"1D4\", \"power\": \"0\", \"others\": \"1 PM por cada 10 % de probabilidad\"}, \"description\": {\"value\": \"<p>La criatura llega 2D10 minutos después; 96–100 siempre falla. Atadura: POD enfrentado (o atada directamente, a discreción). Solo de noche y al aire libre; sin sacrificio para la atadura, apresa al hechicero y desaparece (MG 258).</p><p><strong>Coste:</strong> 1 PM por cada 10 % de probabilidad; 1D4 COR. <strong>Tiempo de lanzamiento:</strong> 5 minutos por PM; la atadura, 1 asalto.</p>\", \"keeper\": \"<p>En la aventura Gedney lo lanza en la cueva bajo su casa, aunque el hechizo pide el aire libre: la criatura apenas cabe y se enfurece.</p>\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 257–258\", \"type\": {\"bind\": true, \"call\": false, \"combat\": false, \"contact\": false, \"dismiss\": false, \"enchantment\": false, \"gate\": false, \"summon\": true}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:convocar-horrendo-cazador\", \"page\": \"Av. 62, 66\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.e1E4enfjsR18UVuN\"}}, \"img\": \"icons/creatures/reptiles/dragon-winged-blue.webp\"}",
+   "{\"_id\": \"22e91aa5b96dc245\", \"name\": \"Explosión mental\", \"type\": \"spell\", \"system\": {\"castingTime\": \"Instantáneo\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"10\", \"sanity\": \"1D3\", \"power\": \"0\", \"others\": \"\"}, \"description\": {\"value\": \"<p>POD enfrentado; la víctima pierde 5 COR y sufre locura temporal (episodio de locura).</p><p><strong>Coste:</strong> 10 PM; 1D3 COR. <strong>Tiempo de lanzamiento:</strong> Instantáneo.</p>\", \"keeper\": \"\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 264\", \"type\": {\"bind\": false, \"call\": false, \"combat\": true, \"contact\": false, \"dismiss\": false, \"enchantment\": false, \"gate\": false, \"summon\": false}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:explosion-mental\", \"page\": \"Av. 62, 68\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.5cMHIXVioP1IadsA\"}}, \"img\": \"icons/magic/perception/third-eye-blue-red.webp\"}",
+   "{\"_id\": \"7067a45713afe762\", \"name\": \"Hechizo mortal\", \"type\": \"spell\", \"system\": {\"castingTime\": \"1D3 asaltos\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"24\", \"sanity\": \"3D10\", \"power\": \"0\", \"others\": \"\"}, \"description\": {\"value\": \"<p>Objetivo a 10 m o menos; POD enfrentado en cada asalto de concentración. Ampollas (1D3 PV), luego 1D6 PV, y al tercer asalto arde: 1D10 PV por asalto.</p><p><strong>Coste:</strong> 24 PM; 3D10 COR. <strong>Tiempo de lanzamiento:</strong> 1D3 asaltos.</p>\", \"keeper\": \"\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 265\", \"type\": {\"bind\": false, \"call\": false, \"combat\": true, \"contact\": false, \"dismiss\": false, \"enchantment\": false, \"gate\": false, \"summon\": false}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:hechizo-mortal\", \"page\": \"Av. 62, 68\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.lL3SMGFk7ZDiM9Ov\"}}, \"img\": \"icons/magic/death/skull-humanoid-white-red.webp\"}",
+   "{\"_id\": \"8130f1740ba36032\", \"name\": \"Convocar/Atar a un vagabundo dimensional\", \"type\": \"spell\", \"system\": {\"castingTime\": \"5 minutos por PM; la atadura, 1 asalto\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"0\", \"sanity\": \"1D4\", \"power\": \"0\", \"others\": \"1 PM por cada 10 % de probabilidad\"}, \"description\": {\"value\": \"<p>Como los demás Convocar/Atar. Requiere un cuchillo o una daga de metal puro (no bronce); +2 % por cada POD del encantamiento de la daga. De día o de noche (MG 258).</p><p><strong>Coste:</strong> 1 PM por cada 10 % de probabilidad; 1D4 COR. <strong>Tiempo de lanzamiento:</strong> 5 minutos por PM; la atadura, 1 asalto.</p>\", \"keeper\": \"<p>Solo aparece en el diario de la bruja.</p>\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 257–258\", \"type\": {\"bind\": true, \"call\": false, \"combat\": false, \"contact\": false, \"dismiss\": false, \"enchantment\": false, \"gate\": false, \"summon\": true}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:convocar-vagabundo-dimensional\", \"page\": \"Av. 62\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.As0xxfIaWYaulXeo\"}}, \"img\": \"icons/magic/control/silhouette-hold-change-blue.webp\"}"
+  ],
+  "itemKeys": [],
+  "study": {
+   "necessary": 30,
+   "units": "CoC7.weeks"
+  },
+  "type": {
+   "mythos": true,
+   "occult": false,
+   "other": false
+  }
+ },
+ "effects": [],
+ "folder": "ab9874159129b125",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:tome:diario-elizabeth-rice",
+   "page": "Av. 62"
+  }
+ },
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/objetos/tome-diario-elizabeth-rice.webp"
+}

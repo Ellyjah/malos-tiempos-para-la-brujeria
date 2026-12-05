@@ -1,0 +1,45 @@
+{
+ "_id": "47cdb8827e093fc9",
+ "name": "La Gaceta de Arkham, 4 de febrero de 1920",
+ "pages": [
+  {
+   "_id": "b8fe88c6bdd2ee45",
+   "name": "Recorte",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-recorte\"><p class=\"mtb-cabecera\">La Gaceta de Arkham</p><p class=\"mtb-fecha\">4 de febrero de 1920</p><h2>El alcalde de Brewster sufre un terrible accidente</h2><p>George Capwell, alcalde de Brewster desde hace cuatro años, cayó ayer desde la recién inaugurada torre de la iglesia, reconstruida tras el temblor de tierra de hace cinco años. Es un dolor importante para la comunidad, tratándose de una persona de la humanidad del señor Capwell, fiel amante de sus vecinos. Esperemos que su recuperación sea lo más rápida posible.</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 1200,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:recorte-1920-02-04",
+   "page": "Av. 69"
+  }
+ }
+}

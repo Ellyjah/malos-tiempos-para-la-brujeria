@@ -1,0 +1,1754 @@
+{
+ "_id": "708bb19b5158d47e",
+ "name": "Casa Gedney, planta baja",
+ "sort": 300000,
+ "navigation": true,
+ "active": false,
+ "backgroundColor": "#000000",
+ "background": {
+  "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/casa-planta-baja.webp",
+  "scaleX": 1,
+  "scaleY": 1,
+  "offsetX": 0,
+  "offsetY": 0,
+  "anchorX": 0,
+  "anchorY": 0,
+  "fit": "fill",
+  "rotation": 0,
+  "tint": "#ffffff",
+  "alphaThreshold": 0
+ },
+ "width": 1254,
+ "height": 1254,
+ "padding": 0.1,
+ "tokenVision": true,
+ "grid": {
+  "type": 0,
+  "size": 78,
+  "alpha": 0,
+  "distance": 5,
+  "units": "ft",
+  "style": "solidLines",
+  "thickness": 1,
+  "color": "#000000"
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:map:casa-planta-baja",
+   "page": "Av. 63",
+   "calibration": {
+    "method": "c: encuadre pedido en el prompt, contrastado con objetos de tamaño conocido (estimación)",
+    "measured": "1254 px de ancho = 80 pies → 78.4 px por casilla de 5 pies; se usa 78",
+    "reference": "puertas interiores ≈ 65 px ≈ 4 pies; sillas del comedor ≈ 40 px ≈ 2,5 pies",
+    "notes": "La revista no da escala; margen de error de un 10 %.",
+    "source": "04-imagenes/escenas/casa-planta-baja.png",
+    "sourceSha256": "cea6fe15d023514bb13ca8cd55791b728be427ad423991a4abab3f5321470787"
+   }
+  }
+ },
+ "fog": {
+  "exploration": true,
+  "overlay": null,
+  "colors": {
+   "explored": null,
+   "unexplored": null
+  }
+ },
+ "environment": {
+  "globalLight": {
+   "enabled": false,
+   "alpha": 0.5,
+   "bright": false,
+   "color": null,
+   "coloration": 1,
+   "luminosity": 0,
+   "saturation": 0,
+   "contrast": 0,
+   "shadows": 0,
+   "darkness": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "darknessLevel": 0.9,
+  "darknessLock": false,
+  "cycle": true,
+  "base": {
+   "hue": 0,
+   "intensity": 0,
+   "luminosity": 0,
+   "saturation": 0,
+   "shadows": 0
+  },
+  "dark": {
+   "hue": 0.7138888888888889,
+   "intensity": 0,
+   "luminosity": -0.25,
+   "saturation": 0,
+   "shadows": 0
+  }
+ },
+ "navOrder": 900000,
+ "navName": "",
+ "foreground": null,
+ "foregroundElevation": null,
+ "thumb": "modules/malos-tiempos-para-la-brujeria/assets/escenas/thumbs/casa-planta-baja.webp",
+ "initial": {
+  "x": null,
+  "y": null,
+  "scale": null
+ },
+ "drawings": [],
+ "tokens": [],
+ "lights": [
+  {
+   "_id": "bd9225a8c692f070",
+   "x": 371,
+   "y": 291,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 5,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano, ventana con tablones sueltos"
+    }
+   }
+  },
+  {
+   "_id": "7cda922c45839096",
+   "x": 556,
+   "y": 291,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 5,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano, ventana con tablones sueltos"
+    }
+   }
+  },
+  {
+   "_id": "f38cd4b7c66a3a3c",
+   "x": 286,
+   "y": 416,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 5,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano, ventana con tablones sueltos"
+    }
+   }
+  },
+  {
+   "_id": "0a40b9633afef5a6",
+   "x": 286,
+   "y": 606,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 5,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano, ventana con tablones sueltos"
+    }
+   }
+  },
+  {
+   "_id": "835ce9b762885b85",
+   "x": 1006,
+   "y": 291,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "977539de07ea52b3",
+   "x": 1186,
+   "y": 291,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "497556386cef790d",
+   "x": 1286,
+   "y": 426,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "12ff4586ee8e562f",
+   "x": 1286,
+   "y": 606,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "9b466a528ba5f4d0",
+   "x": 286,
+   "y": 936,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "05c6e52bffee4582",
+   "x": 286,
+   "y": 1081,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "14afb36f9c214096",
+   "x": 378,
+   "y": 1144,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "bcae51c3599764e0",
+   "x": 558,
+   "y": 1144,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "cb615ce23af2d9fc",
+   "x": 1286,
+   "y": 936,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "67c110d8fdfc457d",
+   "x": 1286,
+   "y": 1083,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "47271698f4d5b781",
+   "x": 996,
+   "y": 1144,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "9dc7cbbce23bb169",
+   "x": 1183,
+   "y": 1144,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.3,
+    "angle": 360,
+    "bright": 0,
+    "color": "#d8dfe6",
+    "coloration": 1,
+    "dim": 5,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": null,
+     "speed": 5,
+     "intensity": 5,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 0.95
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "rendija de tablones"
+    }
+   }
+  },
+  {
+   "_id": "9b7c1aca935a3a2e",
+   "x": 591,
+   "y": 361,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": true,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.5,
+    "angle": 360,
+    "bright": 5,
+    "color": "#ffb060",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "velador del salón de verano"
+    }
+   }
+  },
+  {
+   "_id": "2d94145d026d2d21",
+   "x": 991,
+   "y": 406,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": true,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.5,
+    "angle": 360,
+    "bright": 5,
+    "color": "#ffb060",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "velador de la biblioteca"
+    }
+   }
+  },
+  {
+   "_id": "1ae66ade82671b70",
+   "x": 396,
+   "y": 951,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": true,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.5,
+    "angle": 360,
+    "bright": 5,
+    "color": "#ffb060",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "lámpara verde del despacho"
+    }
+   }
+  },
+  {
+   "_id": "6e4b7b580ac07746",
+   "x": 1271,
+   "y": 956,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": true,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.5,
+    "angle": 360,
+    "bright": 5,
+    "color": "#ffb060",
+    "coloration": 1,
+    "dim": 15,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "quinqué del aparador del comedor"
+    }
+   }
+  }
+ ],
+ "notes": [],
+ "sounds": [],
+ "regions": [],
+ "templates": [],
+ "tiles": [],
+ "walls": [
+  {
+   "_id": "2edf1d169f14c13c",
+   "c": [
+    274,
+    266,
+    761,
+    266
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "fachada norte, oeste"
+    }
+   }
+  },
+  {
+   "_id": "f2788a649b1647a1",
+   "c": [
+    821,
+    266,
+    1306,
+    266
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "fachada norte, este"
+    }
+   }
+  },
+  {
+   "_id": "3297d791b782bbc7",
+   "c": [
+    1306,
+    266,
+    1306,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "fachada este"
+    }
+   }
+  },
+  {
+   "_id": "8e06651ae7225552",
+   "c": [
+    274,
+    1168,
+    731,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "fachada sur, oeste"
+    }
+   }
+  },
+  {
+   "_id": "139b413b3951738d",
+   "c": [
+    836,
+    1168,
+    1306,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "fachada sur, este"
+    }
+   }
+  },
+  {
+   "_id": "079585da4c086b98",
+   "c": [
+    274,
+    266,
+    274,
+    741
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "fachada oeste, norte"
+    }
+   }
+  },
+  {
+   "_id": "cefc0cd2e77e4ad8",
+   "c": [
+    274,
+    796,
+    274,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "fachada oeste, sur"
+    }
+   }
+  },
+  {
+   "_id": "30a45da1db7a3907",
+   "c": [
+    666,
+    266,
+    666,
+    708
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano / escalera"
+    }
+   }
+  },
+  {
+   "_id": "f5763e7dc381f04e",
+   "c": [
+    274,
+    708,
+    539,
+    708
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano, sur (oeste de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "1226d265c8396c59",
+   "c": [
+    603,
+    708,
+    666,
+    708
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano, sur (este de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "6f5f9af461b77541",
+   "c": [
+    901,
+    266,
+    901,
+    496
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "biblioteca / escalera"
+    }
+   }
+  },
+  {
+   "_id": "10f0214f7c1f4095",
+   "c": [
+    868,
+    731,
+    868,
+    496
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "hueco de la escalera del sótano"
+    }
+   }
+  },
+  {
+   "_id": "189d31829606627d",
+   "c": [
+    868,
+    496,
+    956,
+    496
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "hueco de la escalera del sótano"
+    }
+   }
+  },
+  {
+   "_id": "7b66d174f095de27",
+   "c": [
+    956,
+    496,
+    956,
+    731
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "hueco de la escalera del sótano"
+    }
+   }
+  },
+  {
+   "_id": "b8a9e35c88052cbb",
+   "c": [
+    956,
+    704,
+    988,
+    704
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "biblioteca, sur (oeste de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "8f5fcadf382cc274",
+   "c": [
+    1048,
+    704,
+    1306,
+    704
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "biblioteca, sur (este de la puerta)"
+    }
+   }
+  },
+  {
+   "_id": "62baacd5038108bf",
+   "c": [
+    274,
+    821,
+    511,
+    821
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "despacho, norte"
+    }
+   }
+  },
+  {
+   "_id": "eab494d57055a635",
+   "c": [
+    568,
+    821,
+    568,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "despacho, este"
+    }
+   }
+  },
+  {
+   "_id": "f05d4a3d89b5ec05",
+   "c": [
+    978,
+    821,
+    978,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "comedor, oeste"
+    }
+   }
+  },
+  {
+   "_id": "de2f975250f9ae5f",
+   "c": [
+    1038,
+    821,
+    1306,
+    821
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "comedor, norte"
+    }
+   }
+  },
+  {
+   "_id": "e07437eac7fdada1",
+   "c": [
+    761,
+    266,
+    821,
+    266
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "puerta norte (rellano de la escalera)"
+    }
+   }
+  },
+  {
+   "_id": "cb993321100d6165",
+   "c": [
+    731,
+    1168,
+    783,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "puerta principal, hoja oeste"
+    }
+   }
+  },
+  {
+   "_id": "8154d754cdae6d32",
+   "c": [
+    783,
+    1168,
+    836,
+    1168
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "puerta principal, hoja este"
+    }
+   }
+  },
+  {
+   "_id": "ebe3063c6eeeca5d",
+   "c": [
+    274,
+    741,
+    274,
+    796
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "puerta de servicio"
+    }
+   }
+  },
+  {
+   "_id": "e2fd1f15a08cd4ed",
+   "c": [
+    539,
+    708,
+    603,
+    708
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "salón de verano"
+    }
+   }
+  },
+  {
+   "_id": "7c0e1ae1835591d5",
+   "c": [
+    988,
+    704,
+    1048,
+    704
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "biblioteca"
+    }
+   }
+  },
+  {
+   "_id": "d56704d8cba8bc41",
+   "c": [
+    511,
+    821,
+    568,
+    821
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "despacho"
+    }
+   }
+  },
+  {
+   "_id": "7ea35888e97a6393",
+   "c": [
+    978,
+    821,
+    1038,
+    821
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "comedor"
+    }
+   }
+  }
+ ],
+ "playlist": null,
+ "playlistSound": null,
+ "journal": null,
+ "journalEntryPage": null,
+ "weather": "",
+ "folder": "496d5104c7715053"
+}

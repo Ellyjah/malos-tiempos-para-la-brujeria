@@ -1,0 +1,146 @@
+{
+ "_id": "edd35dfe437f1da4",
+ "name": "Herbert Rowlandson",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-herbert-rowlandson.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Veterano de la Gran Guerra"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Padre de Miriam, la niña que se llevó Gedney el año pasado. Vive desesperado.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Pegó carteles con la foto de su hija en Brewster y en Arkham. Sospecha que Gedney sigue en la casa porque ve a Greene ir y venir, y recorre las calles para matarlo. Ayudará a matarlo tanto si se lo piden como si no. Con Charlatanería lo cuenta todo (Av. 52, 58).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "742635d8831100d9",
+   "name": "Armas de fuego (Arma corta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Arma corta",
+    "specialization": "Armas de fuego",
+    "base": "20",
+    "adjustments": {
+     "base": 0,
+     "personal": 70,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-handgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "ea1a170ec22873c5",
+   "name": "Armas de fuego (Fusil/Escopeta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Fusil/Escopeta",
+    "specialization": "Armas de fuego",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 75,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-rifle-shotgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Herbert Rowlandson",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-herbert-rowlandson.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:herbert-rowlandson",
+   "page": "Av. 58"
+  }
+ }
+}

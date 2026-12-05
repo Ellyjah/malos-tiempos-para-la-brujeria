@@ -1,0 +1,25 @@
+{
+ "_id": "2264be694d9ff79a",
+ "name": "Droga liao",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>Según Hsan el Más Grande, multiplica la percepción hasta que nada puede quedar velado. Durante 1D6 horas, quien la toma sabe lo que piensa cualquiera a quien mire a los ojos, y su INT sube a 90.</p>",
+   "keeper": "<p>Al acabar el efecto, tirada de POD Extrema: si falla, durante 1D6 asaltos actúa en contra de sus deseos (odia a quien quiere y desea a quien aborrece). No aparece en la aventura: solo la describe el libro de Hsan.</p>"
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:droga-liao",
+   "page": "Av. 64"
+  }
+ },
+ "img": "icons/tools/laboratory/vial-orange.webp"
+}

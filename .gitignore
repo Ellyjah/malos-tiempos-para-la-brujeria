@@ -4,3 +4,9 @@ packs/*/LOCK
 packs/*/LOG
 packs/*/LOG.old
 packs/.*.tmp/
+# REV-F3-12: defensa de empaquetado; estos materiales del proyecto nunca van en el paquete público
+*.pdf
+02-staging/
+03-coordinacion/
+04-imagenes/
+exportacion-raspberry/

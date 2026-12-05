@@ -1,0 +1,55 @@
+{
+ "_id": "80cee3252cbe443c",
+ "name": "Los comentarios al quinto libro críptico de Hsan",
+ "type": "book",
+ "system": {
+  "author": "Charles Imbassahy",
+  "date": "1910",
+  "content": "",
+  "language": "",
+  "difficultyLevel": "regular",
+  "description": {
+   "value": "<p>Estudio comparativo de la versión inglesa de los siete libros crípticos de Hsan (la de Waite, 1893) con un fragmento de una copia china del siglo IV del quinto libro. Publicado en Madrid en 1910. Trata de las dimensiones espacio-temporales, los perros de Tíndalos, los profundos de la costa de China y la droga liao.</p><p><strong>Pérdida de COR al leerlo:</strong> @coc7.sanloss[sanMin:1D3,sanMax:1D6,sanReason:Los comentarios al quinto libro críptico de Hsan]{1D3/1D6 COR}: tirada de COR; si la supera pierde 1D3, y si la falla, 1D6.</p>",
+   "keeper": "<p>Está en la biblioteca de la casa Gedney. Imbassahy (Nueva Delhi, 1840 – Londres, 1911) fue un teósofo inglés, discípulo de Madame Blavatsky, que redactó parte de los capítulos introductorios de <em>Isis desvelada</em>. Pérdida de COR: la ficha de CoC7 solo admite un valor, que aplica sin tirada al terminar la lectura inicial; por eso el campo va vacío. Al terminar la lectura, pulsa el enlace de la descripción (1D3/1D6).</p>"
+  },
+  "gains": {
+   "cthulhuMythos": {
+    "initial": 2,
+    "final": 4
+   },
+   "occult": 0,
+   "others": []
+  },
+  "mythosRating": 18,
+  "sanityLoss": "",
+  "itemDocuments": [
+   "{\"_id\": \"b8fae767e565f0b7\", \"name\": \"Contactar con un perro de Tíndalos\", \"type\": \"spell\", \"system\": {\"castingTime\": \"\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"7\", \"sanity\": \"1D3\", \"power\": \"0\", \"others\": \"más la de ver al perro\"}, \"description\": {\"value\": \"<p>El perro acude automáticamente; no hay forma conocida de tratar con ellos: solo los mueve el hambre.</p><p><strong>Coste:</strong> 7 PM; 1D3 COR (más la de ver al perro). <strong>Tiempo de lanzamiento:</strong> —.</p>\", \"keeper\": \"\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 254–255\", \"type\": {\"bind\": false, \"call\": false, \"combat\": false, \"contact\": true, \"dismiss\": false, \"enchantment\": false, \"gate\": false, \"summon\": false}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:contactar-perro-tindalos\", \"page\": \"Av. 64\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.ymZy6Qo6KuzWRYZ3\"}}, \"img\": \"icons/magic/symbols/triangle-glow-purple.webp\"}",
+   "{\"_id\": \"4058a1af5772e014\", \"name\": \"Crear portal (a Hali)\", \"type\": \"spell\", \"system\": {\"castingTime\": \"1 hora por POD invertido\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"0\", \"sanity\": \"0\", \"power\": \"0\", \"others\": \"POD permanente según la distancia (Tabla XIII, MG 271); entrar: PM variables y 1 COR\"}, \"description\": {\"value\": \"<p>Hechizo de Portal genérico con destino Hali.</p><p><strong>Coste:</strong> POD permanente según la distancia (Tabla XIII, MG 271); entrar: PM variables y 1 COR. <strong>Tiempo de lanzamiento:</strong> 1 hora por POD invertido.</p>\", \"keeper\": \"\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 270–271\", \"type\": {\"bind\": false, \"call\": false, \"combat\": false, \"contact\": false, \"dismiss\": false, \"enchantment\": false, \"gate\": true, \"summon\": false}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:crear-portal-hali\", \"page\": \"Av. 64\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.BAooLezXR42KpVqu\"}}, \"img\": \"icons/magic/movement/portal-vortex-orange.webp\"}",
+   "{\"_id\": \"c43d04218bc0266b\", \"name\": \"Resurrección\", \"type\": \"spell\", \"system\": {\"castingTime\": \"1 o 2 asaltos\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"3\", \"sanity\": \"1D10\", \"power\": \"0\", \"others\": \"\"}, \"description\": {\"value\": \"<p>Reduce un cadáver completo a sus sales o, al revés, lo recompone; el resucitado pierde 1D20 COR.</p><p><strong>Coste:</strong> 3 PM; 1D10 COR. <strong>Tiempo de lanzamiento:</strong> 1 o 2 asaltos.</p>\", \"keeper\": \"\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 273\", \"type\": {\"bind\": false, \"call\": false, \"combat\": false, \"contact\": false, \"dismiss\": false, \"enchantment\": false, \"gate\": false, \"summon\": false}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:resurreccion\", \"page\": \"Av. 64\", \"equivalentOf\": \"Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.A5jpIOH2izKrGf3d\"}}, \"img\": \"icons/magic/death/hand-dirt-undead-zombie.webp\"}"
+  ],
+  "itemKeys": [],
+  "study": {
+   "necessary": 20,
+   "units": "CoC7.weeks"
+  },
+  "type": {
+   "mythos": true,
+   "occult": false,
+   "other": false
+  }
+ },
+ "effects": [],
+ "folder": "ab9874159129b125",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:tome:comentarios-hsan",
+   "page": "Av. 64"
+  }
+ },
+ "img": "icons/sundries/books/book-eye-purple.webp"
+}

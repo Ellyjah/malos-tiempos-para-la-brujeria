@@ -1,0 +1,73 @@
+{
+ "_id": "f7327dca37f3f9ab",
+ "name": "Etiqueta de la urna",
+ "pages": [
+  {
+   "_id": "c031ca00c9919782",
+   "name": "La urna",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "image",
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/handouts/etiqueta-urna.webp",
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   }
+  },
+  {
+   "_id": "3625c40e46e24fb6",
+   "name": "La etiqueta",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-escrito\"><p>Pequeño papel pegado en la base de la urna, escrito en latín:</p><p>«Estas son las cenizas de la señorita Elizabeth Rice, quemada en la hoguera por yacer con el maligno. Salem, 13 de octubre de 1692».</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 400,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:etiqueta-urna",
+   "page": "Av. 67"
+  }
+ }
+}

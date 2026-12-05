@@ -1,0 +1,71 @@
+{
+ "_id": "0191af0478de7e48",
+ "name": "Everett Merryweather",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-everett-merryweather.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Jardinero de Capwell"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Antiguo dueño del hotel que lleva su nombre; arruinado y lleno de deudas.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Odia a Capwell, que hundió su carrera política en Arkham y le compró el hotel por una miseria. Conoce sus pesadillas y disfruta en secreto con su sufrimiento (Av. 56).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Everett Merryweather",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-everett-merryweather.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:everett-merryweather",
+   "page": "Av. 56"
+  }
+ }
+}

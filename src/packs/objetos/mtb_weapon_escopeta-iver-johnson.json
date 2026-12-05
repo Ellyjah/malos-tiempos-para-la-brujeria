@@ -1,0 +1,65 @@
+{
+ "_id": "990ccb67c0a90fb3",
+ "name": "Escopeta Iver Johnson de un cañón",
+ "type": "weapon",
+ "system": {
+  "skill": {
+   "main": {
+    "name": "Fusil/Escopeta",
+    "id": ""
+   },
+   "alternativ": {
+    "name": "",
+    "id": ""
+   }
+  },
+  "range": {
+   "normal": {
+    "value": "10",
+    "damage": "4D6"
+   },
+   "long": {
+    "value": "20",
+    "damage": "2D6"
+   },
+   "extreme": {
+    "value": "50",
+    "damage": "1D6"
+   }
+  },
+  "usesPerRound": {
+   "normal": "1",
+   "max": null,
+   "burst": null
+  },
+  "bullets": 1,
+  "malfunction": 100,
+  "properties": {
+   "rngd": true,
+   "shotgun": true,
+   "dbrl": false,
+   "addb": false,
+   "impl": false,
+   "mnvr": false
+  },
+  "description": {
+   "value": "<p>Escopeta del calibre 12 de un solo cañón, cargada, apoyada en la pared del cuarto bajo la escalera de la casa Gedney. En el despacho hay una caja con veinte cartuchos.</p>",
+   "special": "",
+   "keeper": "<p>El MG no trae la escopeta de un cañón: se usan las cifras de la del calibre 12 de dos cañones (MG 432) con un solo disparo.</p>"
+  }
+ },
+ "effects": [],
+ "folder": "0f0dbc2d8dd99726",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:weapon:escopeta-iver-johnson",
+   "page": "Av. 63"
+  }
+ },
+ "img": "icons/weapons/guns/gun-wood.webp"
+}

@@ -1,0 +1,51 @@
+{
+ "_id": "9cf90d7be036e82d",
+ "name": "Tabula Smaragdina",
+ "type": "book",
+ "system": {
+  "author": "J. Buckhardt",
+  "date": "1925",
+  "content": "",
+  "language": "",
+  "difficultyLevel": "regular",
+  "description": {
+   "value": "<p>Aproximación al significado oculto de la Tabla Esmeralda e investigación sobre la tumba de Hermes Trimegisto; estudia la obra de Dyâbir Ibn Hayyân (siglo VIII) sobre la tumba de Trimegisto bajo la esfinge de Gizeh. Miskatonic University.</p>",
+   "keeper": "<p>Está en la biblioteca de la casa Gedney.</p>"
+  },
+  "gains": {
+   "cthulhuMythos": {
+    "initial": 0,
+    "final": 0
+   },
+   "occult": 0,
+   "others": []
+  },
+  "mythosRating": 0,
+  "sanityLoss": "",
+  "itemDocuments": [],
+  "itemKeys": [],
+  "study": {
+   "necessary": 0,
+   "units": "CoC7.weeks"
+  },
+  "type": {
+   "mythos": false,
+   "occult": true,
+   "other": false
+  }
+ },
+ "effects": [],
+ "folder": "ab9874159129b125",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:tome:tabula-smaragdina",
+   "page": "Av. 64"
+  }
+ },
+ "img": "icons/sundries/books/book-embossed-gold-green.webp"
+}

@@ -1,0 +1,65 @@
+{
+ "_id": "3f94a48118819d77",
+ "name": "Cuchillo mediano",
+ "type": "weapon",
+ "system": {
+  "skill": {
+   "main": {
+    "name": "Pelea",
+    "id": ""
+   },
+   "alternativ": {
+    "name": "",
+    "id": ""
+   }
+  },
+  "range": {
+   "normal": {
+    "value": "",
+    "damage": "1D4+2"
+   },
+   "long": {
+    "value": "",
+    "damage": ""
+   },
+   "extreme": {
+    "value": "",
+    "damage": ""
+   }
+  },
+  "usesPerRound": {
+   "normal": "1",
+   "max": null,
+   "burst": null
+  },
+  "bullets": null,
+  "malfunction": null,
+  "properties": {
+   "rngd": false,
+   "shotgun": false,
+   "dbrl": false,
+   "addb": true,
+   "impl": true,
+   "mnvr": false
+  },
+  "description": {
+   "value": "<p>El cuchillo que el reverendo Slocum lleva bajo la sotana (cuchillo mediano, MG 430).</p>",
+   "special": "",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "0f0dbc2d8dd99726",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:weapon:cuchillo",
+   "page": "Av. 57"
+  }
+ },
+ "img": "icons/weapons/daggers/knife-engraved-black.webp"
+}

@@ -1,0 +1,45 @@
+{
+ "_id": "f703256264f8483a",
+ "name": "La Gaceta de Arkham, 3 de mayo de 1915",
+ "pages": [
+  {
+   "_id": "3a39adf91ef33667",
+   "name": "Recorte",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-recorte\"><p class=\"mtb-cabecera\">La Gaceta de Arkham</p><p class=\"mtb-fecha\">3 de mayo de 1915</p><h2>Temblor de tierra en la ribera del Miskatonic</h2><p>A pesar de las fuentes (un tanto dudosas) del señor Harvey Gedney, confirmamos la existencia de un terremoto y no de una explosión, como indicó nuestro periódico rival, el <em>Arkham Advertiser</em>. El terremoto fue tan solo un temblor en la ciudad, pero tuvo mayores consecuencias en los alrededores. En Brewster, por ejemplo, provocó el hundimiento de la torre de la iglesia. Era bien sabido por todos que esa torre, tan vieja, era un peligro, pero afortunadamente nadie salió herido. En el edificio del ayuntamiento hubo desperfectos, y como nos cuenta su aspirante a alcalde, el señor George Capwell, «Todos corrimos un gran riesgo, pero hemos salido con suerte de esta».</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 900,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:recorte-1915-05-03",
+   "page": "Av. 69"
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "8393782e13faf763",
+ "name": "Greg O'Bannion",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-greg-obannion.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Contrabandista de alcohol"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Simpatiquísimo y lleno de buen humor.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Destila en el sótano de su casa un whisky excelente (Descubrir: el humo de la ventana) y querrá vender una botella a los investigadores (Av. 57).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Greg O'Bannion",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-greg-obannion.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:greg-obannion",
+   "page": "Av. 57"
+  }
+ }
+}

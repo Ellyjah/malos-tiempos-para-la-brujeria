@@ -1,0 +1,120 @@
+{
+ "_id": "afcd17166e2e291f",
+ "name": "El bar de Washington Brown",
+ "sort": 500000,
+ "navigation": true,
+ "active": false,
+ "backgroundColor": "#000000",
+ "background": {
+  "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/amb-bar.webp",
+  "scaleX": 1,
+  "scaleY": 1,
+  "offsetX": 0,
+  "offsetY": 0,
+  "anchorX": 0,
+  "anchorY": 0,
+  "fit": "fill",
+  "rotation": 0,
+  "tint": "#ffffff",
+  "alphaThreshold": 0
+ },
+ "width": 1536,
+ "height": 1024,
+ "padding": 0,
+ "tokenVision": false,
+ "grid": {
+  "type": 0,
+  "size": 100,
+  "alpha": 0,
+  "distance": 5,
+  "units": "ft",
+  "style": "solidLines",
+  "thickness": 1,
+  "color": "#000000"
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:map:amb-bar",
+   "page": "Av. 54",
+   "calibration": {
+    "method": "escena de ambientación: sin escala",
+    "measured": "—",
+    "reference": "—",
+    "notes": "Para narrar; no se mide.",
+    "source": "04-imagenes/escenas/amb-bar.png",
+    "sourceSha256": "150a3b99cd869467909c74c131557513362bf625c13d9d673edabfc0d26ce1e0"
+   }
+  }
+ },
+ "fog": {
+  "exploration": false,
+  "overlay": null,
+  "colors": {
+   "explored": null,
+   "unexplored": null
+  }
+ },
+ "environment": {
+  "globalLight": {
+   "enabled": true,
+   "alpha": 0.5,
+   "bright": false,
+   "color": null,
+   "coloration": 1,
+   "luminosity": 0,
+   "saturation": 0,
+   "contrast": 0,
+   "shadows": 0,
+   "darkness": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "darknessLevel": 0,
+  "darknessLock": false,
+  "cycle": true,
+  "base": {
+   "hue": 0,
+   "intensity": 0,
+   "luminosity": 0,
+   "saturation": 0,
+   "shadows": 0
+  },
+  "dark": {
+   "hue": 0.7138888888888889,
+   "intensity": 0,
+   "luminosity": -0.25,
+   "saturation": 0,
+   "shadows": 0
+  }
+ },
+ "navOrder": 700000,
+ "navName": "",
+ "foreground": null,
+ "foregroundElevation": null,
+ "thumb": "modules/malos-tiempos-para-la-brujeria/assets/escenas/thumbs/amb-bar.webp",
+ "initial": {
+  "x": null,
+  "y": null,
+  "scale": null
+ },
+ "drawings": [],
+ "tokens": [],
+ "lights": [],
+ "notes": [],
+ "sounds": [],
+ "regions": [],
+ "templates": [],
+ "tiles": [],
+ "walls": [],
+ "playlist": null,
+ "playlistSound": null,
+ "journal": null,
+ "journalEntryPage": null,
+ "weather": "",
+ "folder": "77dec4189d306c3e"
+}

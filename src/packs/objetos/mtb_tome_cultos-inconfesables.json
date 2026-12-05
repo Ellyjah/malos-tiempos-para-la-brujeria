@@ -1,0 +1,54 @@
+{
+ "_id": "6700a8f056e45829",
+ "name": "Cultos inconfesables (ejemplar de Crane)",
+ "type": "book",
+ "system": {
+  "author": "Friedrich Wilhelm von Junzt",
+  "date": "1839",
+  "content": "",
+  "language": "Alemán",
+  "difficultyLevel": "regular",
+  "description": {
+   "value": "<p>Ejemplar de Stephen Crane: traducción parcialmente reformada y corregida en el siglo XIX del <em>Unaussprechlichen Kulten</em> de von Junzt.</p>",
+   "keeper": "<p>Con buenos modales y tiradas de Crédito, Crane encuentra en él el conjuro para expulsar al horrendo cazador. Comparar el ritual del diario de la bruja con este libro (Otras lenguas) revela los errores del texto de Rice.</p>"
+  },
+  "gains": {
+   "cthulhuMythos": {
+    "initial": 5,
+    "final": 10
+   },
+   "occult": 0,
+   "others": []
+  },
+  "mythosRating": 45,
+  "sanityLoss": "2D8",
+  "itemDocuments": [
+   "{\"_id\": \"65c3c15af3f00f3d\", \"name\": \"Expulsar al horrendo cazador\", \"type\": \"spell\", \"system\": {\"castingTime\": \"1 asalto de cántico\", \"costs\": {\"hitPoints\": \"0\", \"magicPoints\": \"0\", \"sanity\": \"1\", \"power\": \"0\", \"others\": \"PM variables (opcional: 21 PM, la quinta parte del POD del horrendo cazador, dan un dado de bonificación)\"}, \"description\": {\"value\": \"<p>El hechicero debe vencer en una tirada enfrentada de POD al horrendo cazador (POD 105). Si vence, la criatura regresa de inmediato a su lugar de procedencia. Si fracasa, el horrendo cazador ataca al hechicero. No se puede lanzar contra una criatura con la que se está luchando cuerpo a cuerpo; sí desde fuera de la refriega. Una ejecución solo afecta a una criatura.</p><p><strong>Coste:</strong> 1 COR y PM variables (opcional: 21 PM, la quinta parte del POD del horrendo cazador, dan un dado de bonificación). <strong>Tiempo de lanzamiento:</strong> 1 asalto de cántico.</p>\", \"keeper\": \"<p>Es el conjuro que Stephen Crane puede encontrar en su ejemplar de <em>Cultos inconfesables</em>.</p>\", \"alternativeNames\": \"\"}, \"source\": \"Manual del Guardián, MG 259 (modelo: Atadura independiente)\", \"type\": {\"bind\": false, \"call\": false, \"combat\": false, \"contact\": false, \"dismiss\": true, \"enchantment\": false, \"gate\": false, \"summon\": false}}, \"effects\": [], \"sort\": 0, \"flags\": {\"malos-tiempos-source\": {\"module\": \"malos-tiempos-para-la-brujeria\", \"key\": \"mtb:spell:expulsar-horrendo-cazador\", \"page\": \"Av. 56\"}}, \"img\": \"icons/magic/defensive/shield-barrier-glowing-triangle-purple-orange.webp\"}"
+  ],
+  "itemKeys": [],
+  "study": {
+   "necessary": 52,
+   "units": "CoC7.weeks"
+  },
+  "type": {
+   "mythos": true,
+   "occult": false,
+   "other": false
+  }
+ },
+ "effects": [],
+ "folder": "ab9874159129b125",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:tome:cultos-inconfesables",
+   "page": "Av. 56, 61",
+   "equivalentOf": "Compendium.cha-coc-fvtt-en-keeperitems.en-tomes.Item.8hWefnHgEU5VafVD"
+  }
+ },
+ "img": "icons/sundries/books/book-face-black.webp"
+}

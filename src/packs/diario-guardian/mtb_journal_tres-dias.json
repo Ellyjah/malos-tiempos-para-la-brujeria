@@ -1,0 +1,210 @@
+{
+ "_id": "c1458c0b0169c51f",
+ "name": "Los tres días",
+ "pages": [
+  {
+   "_id": "d9a4b17ec9e3200a",
+   "name": "Tres días",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Tres días</h2>\n<p>Este módulo está pensado para jugarse en un periodo corto de dos o tres días, según lo que hagan los investigadores. Cada día se divide en tres momentos: mañana, tarde y noche. Si los investigadores no actúan, los terribles acontecimientos seguirán su curso.</p>\n<p>Por supuesto, los investigadores son libres de no quedarse en Brewster; de hecho, sería muy conveniente una visita a Arkham, para ver al desgraciado @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d24b3250bca23489]{Edgar Bosworth} o al eminente @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.33682af82ebce7a2]{profesor Armitage}, o para consultar periódicos, bibliotecas, etc. También pueden visitar Boston o Salem. Queda a discreción del Guardián ampliar sus posibilidades.</p>\n<h3>Encuentros fortuitos</h3>\n<p>Si necesitas poblar las calles de Brewster, puedes usar la @UUID[Compendium.malos-tiempos-para-la-brujeria.tablas.RollTable.8d96c0958849d82c]{tabla de encuentros fortuitos}: se tira 1D4 y se mira la franja del día. Cada resultado da un personaje para la mañana, otro para la tarde y otro para la noche.</p>\n<p>Evita a los personajes que los investigadores ya hayan visto en un lugar concreto. Algunos tienen razones poderosas para andar por lugares determinados, como Greene, y otros ya tienen asignados sus recorridos en los acontecimientos de cada día.</p></article>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:tres-dias",
+     "page": "Av. 59"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "ff72fea3122de77c",
+   "name": "Sábado 20 de octubre de 1928",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Sábado 20 de octubre de 1928</h2>\n<h3>Tarde</h3>\n<ul>\n<li>Los investigadores hablan con @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a54c63a66c96ddd3]{Sommersby} en Boston, a las dos de la tarde (@UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.db373e4ef03b203d.JournalEntryPage.81f4474f52465c49]{cómo entran en juego}).</li>\n<li>Al final de la tarde, @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.11bb7febc98c9837]{Greene} lleva la cena a su amigo Gedney.</li>\n</ul>\n<h3>Noche</h3>\n<ul>\n<li>Greene intenta raptar a Timmy, el hijo subnormal de la @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.2ca24a13835b91d9]{familia Leslie}, para que Gedney pueda sacrificarlo en el ritual. Hay un 80 % de posibilidades de que le oigan desde la casa: en ese caso huye corriendo hasta su guarida y vuelve a intentarlo la noche siguiente. Si no le oyen, lleva al niño a Gedney, que lo rechaza indignado: quiere un niño normal para el ritual, porque Nyarlathotep no se dignará presentarse ante un ofrecimiento tan vil. Hay un 15 % de posibilidades de que Gedney mate a Greene y salga él mismo a por otra niña esa noche (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.6020479a929ba888]{El ritual}).</li>\n<li>A las doce de la noche empieza la sesión espiritista en casa de la señorita @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.728f14b8b5f1c774]{Jenkin}. Están invitados el viejo @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.f4edee14b3d907bc]{Osgood} y la señorita @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.27a2cba7a3e15738]{Susan Bowen}.</li>\n</ul>\n<h3>La sesión espiritista</h3>\n<p class=\"mtb-img\" data-key=\"mtb:illustration:quinque\"></p>\n<p>La señorita Jenkin entra en trance enseguida, balbuceando incoherencias. Tiene un 75 % de posibilidades de contactar realmente con algún espíritu; si falla, solo balbucea y no contacta con nadie. Si contacta, el Guardián tira 1D100 en la @UUID[Compendium.malos-tiempos-para-la-brujeria.tablas.RollTable.40eb43a8190c306a]{tabla de la sesión espiritista}, que da el resultado completo: la voz de Johnny Osgood (01–30), la de Elizabeth Rice (31–50) o el ectoplasma, del que surge el @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.75697e4c38c909aa]{fantasma de Elizabeth Rice} (51–00).</p>\n<aside class=\"mtb-conversion\"><p>El fantasma ataca como los fantasmas del MG (p. 359): en cada ataque, tirada enfrentada de POD. Si la víctima pierde, pierde 3D10 de POD (fantasma poderoso; equivale al 1D6 de POD por asalto de la 6ª). Si vence la víctima, el fantasma pierde 2D10 de POD.</p></aside>\n<p>Escena de ambientación: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.d7a336d428fe0992]{la sesión espiritista}.</p></article>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:sabado",
+     "page": "Av. 60"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "c12a841363576e02",
+   "name": "Domingo 21 de octubre de 1928",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Domingo 21 de octubre de 1928</h2>\n<h3>Mañana</h3>\n<ul>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.aea3314cbfbcff75]{Carol Tripplet-Smith} monta en su flamante Ford T y se va sin dilación a su trabajo en el periódico de Arkham.</li>\n</ul>\n<h3>Tarde</h3>\n<ul>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.75256c6a7c9f9c60]{Sandy Chase}, el hermano desequilibrado de David, se dirige sin ningún control sobre sus actos a la iglesia para sacar las cenizas de la bruja. Para hacerlo tendrá que pasar por encima del @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d2a8b8380d302365]{reverendo Slocum}, que no tiene ninguna intención de permitírselo. Slocum es capaz de todo por salvar su iglesia: sabe lo que puede ocurrir si las cenizas abandonan lugar sagrado.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.11bb7febc98c9837]{Jimmy Greene} lleva la cena a su amigo Gedney, como cada día.</li>\n</ul>\n<h3>Noche</h3>\n<ul>\n<li>Jimmy vuelve a su casa a por un saco y una cuerda y va a casa de la @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d3d4bdf070dcead4]{familia Wheeler}, donde secuestra a la hija más pequeña. Hay un 25 % de posibilidades de que los padres adviertan el crimen, y entonces Greene se verá obligado a matarlos también. Los gritos (@coc7.check[subtype:skill,name:i.skill.listen]{Escuchar}) pueden atraer a los investigadores si están por la zona. @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a17c6f30163ae491]{Corey} no se atreverá a actuar y se presentará cuando la situación se haya calmado. A las doce y media Greene entrega la niña a Gedney. Si Greene no consigue a la niña, el propio Gedney sale a medianoche a por una de las hijas de los Callender, sus vecinos (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.6020479a929ba888]{El ritual}).</li>\n<li>Se celebra el gran acontecimiento de la semana: la fiesta del hotel Merryweather. Asiste @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.51ec708d81a18e61]{Capwell} y la dirige el depravado @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.47d4423d0b63270e]{Tommy Widden}. Acuden @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.27a2cba7a3e15738]{Susan Bowen}, que no se pierde una, y los hermanos Callender, que dejan a sus hijos solos. La fiesta es normal hasta las doce, cuando Capwell pide a todos que suban al tercer piso.</li>\n</ul>\n<p>Allí esperan 1D10 chicas confundidas, para 1D8 borrachos de Arkham. Si los investigadores pasan una tirada de @coc7.check[subtype:skill,name:i.skill.fast-talk]{Charlatanería}, Widden los invita. Es un momento perfecto para sonsacar información a Capwell, porque el alcohol y las mujeres le hacen olvidar sus pesadillas. Capwell contará toda su historia a los investigadores si superan una tirada de @coc7.check[subtype:skill,name:i.skill.credit-rating]{Crédito}. Hablará del pacto de los cuatro y la bruja, sus pertenencias, el reparto, y hablará de Gedney y su afición por los libros de ocultismo. Si los investigadores le piden ayuda, hablará de @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.26cdd100ff36489d]{Crane}: «Ese maldito viejo es un jodido experto en brujería, pero todo lo que sabe no me sirve de nada». Si los investigadores insisten demasiado, es capaz de echarlos a patadas.</p>\n<p>Los investigadores que beban alcohol pierden 5 puntos de INT, POD, DES y APA cada dos horas, y la reducción se mantiene al día siguiente por la resaca. En la fiesta se puede consumir opio, cocaína y hongos alucinógenos, que aumentan el efecto en 10 o 15 puntos más. Los investigadores pueden regatear con Widden el precio.</p>\n<p>Los investigadores podrán regatear con Widden sobre el precio. Hay un 20 % de probabilidades de que la fiesta degenere en una salvajada, y de que 1D3 chicas sufran daño a causa de los juegos amorosos de Widden. @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a17c6f30163ae491]{Alexander Corey} se presentará inmediatamente, y se elegirá un chivo expiatorio entre los presentes: Capwell indicará a Corey quién puede ser el culpable. Si el Guardián lo estima conveniente, puede elegir a uno de los investigadores.</p>\n<h3>Roscoe «Fatty» Arbuckle</h3>\n<p>Fatty Arbuckle se presentará en la fiesta de su amigo el alcalde Capwell en el lujurioso hotel Merryweather.</p>\n<p>Todos lo conocen por sus películas, pero aún más por su escandaloso pasado. Hace siete años fue portada en todos los periódicos de Hearst, que revelaban aspectos comprometidos de su desordenada conducta.</p>\n<p>Roscoe es uno de los nueve hijos de una familia de artistas, y pesó 8 kilos en su nacimiento. Actualmente gobierna 160 kilos de peso sobre sus fuertes huesos. Nació en Smith Center, Kansas, pero cuando tenía un año su familia se trasladó a California. A los ocho apareció ya en el escenario, como clown. Desde entonces hasta 1913, Fatty Arbuckle actuó como payaso y trapecista. Más tarde viajaría a China y Japón como actor de teatro, donde tomó contacto con extraños y oscuros vicios del Lejano Oriente. Cuando regresa a California los pone en práctica, cometiendo varias atrocidades entre la inocente adolescencia de Los Ángeles.</p>\n<p>Al mismo tiempo entra a trabajar en las comedias de Mack Sennett. Durante tres años y medio actuó sin salir en los créditos, apareciendo en cientos de películas de una bobina, normalmente como policía enfurecido. A partir de ahí, comenzó su exitosa carrera trabajando con Charlie Chaplin, Mabel Normand y Ford Sterling. Henry Lehrman fue su director favorito, y de él aprendió la técnica del rodaje cinematográfico y el arte de huir de las auténticas redadas de la policía en garitos innombrables del Hollywood prohibido.</p>\n<p>En 1914 dirigió algunas de sus películas, pero en 1915 rueda las mejores: Mabel, Fatty and the Law (1915), Mabel and Fatty's Wash Day (1915), Mabel and Fatty Viewing the World's Fair at San Francisco (1915) y Fatty's Reckless Fling (1915). En 1917 crea su propia compañía, Comique, donde tiene el control creativo total. Contrata a un desconocido llamado Buster Keaton, que le acompañará en su primera película, The Butcher Boy (1917).</p>\n<p>El primer largo de Fatty fue The Round-Up, en 1920, con la Paramount, y fue un gran éxito. Después vinieron Brewster's Millions, en 1921, basado en sus experiencias en Brewster, y también Gasoline Gus. Pero en 1921 la tragedia llamó a las puertas de su mansión. En una fiesta salvaje, la actriz Virginia Rappe sufrió un fuerte desgarro vaginal, provocado por una botella de Coca-Cola utilizada por Fatty durante el acto sexual, con la mala fortuna de provocar el vacío con la botella en el interior del sexo de la muchacha. La chica murió poco tiempo después entre fortísimos dolores.</p>\n<p>Las fiestas ya no serían las mismas. Han pasado siete años desde entonces, y Fatty es más precavido con sus exóticas tendencias sexuales, pero con sus viejos amigos de Brewster se siente protegido, por lo que si aparece en la fiesta, puede sentirse enfermizamente atraído por este tipo extraño de diversión.</p></article>"
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:domingo",
+     "page": "Av. 60–61"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "3adb64c22744c015",
+   "name": "Lunes 22 de octubre de 1928",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Lunes 22 de octubre de 1928</h2>\n<h3>Mañana</h3>\n<ul>\n<li>Esa mañana @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.51ec708d81a18e61]{Capwell} se vuelve loco y sale a la calle pidiendo ayuda. La pesadilla de la noche pasada ha sido tremendamente real: ha notado el aliento del @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.2d6085766a644351]{perro de Tíndalos} en el cuello. Ya está aquí. Esta noche vendrá a por él, y la pesadilla se hará realidad. Si se encuentra con los investigadores, les suplica ayuda. Por la tarde se esconde en su cuarto y observa aterrorizado las esquinas de la habitación, esperando la llegada del monstruo.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.aea3314cbfbcff75]{Carol Tripplet-Smith} va a su trabajo, como todos los días.</li>\n<li>La @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d3d4bdf070dcead4]{familia Wheeler} advierte la ausencia de su hija y, desesperados, acuden al despacho de @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a17c6f30163ae491]{Alexander Corey} en el ayuntamiento. Corey buscará a la niña todo el día y, a última hora de la tarde, pedirá ayuda a la policía de Arkham. Si la niña es de los Callender, sus padres la echan en falta desde el domingo (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.6020479a929ba888]{El ritual}).</li>\n</ul>\n<h3>Tarde</h3>\n<ul>\n<li>El @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d2a8b8380d302365]{reverendo Slocum} decide acabar con los cuatro del pacto. Si los investigadores no le convencen de lo contrario, intentará asesinar a @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.11bb7febc98c9837]{Greene}, a @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.f4edee14b3d907bc]{Osgood} y a Capwell, y entrará a por @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.0e5bfe9ca461f763]{Gedney} si es cierto que sigue en la casa. Slocum presiente que, eliminando a los protagonistas de aquel robo ignominioso, evitará males mayores. Y no le falta razón.</li>\n</ul>\n<h3>Noche</h3>\n<ul>\n<li>Si Gedney tiene a la niña, empieza los cánticos a medianoche, y a la una culmina el ritual (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.2703aaf19d6ed270]{La invocación}). Volverá a fracasar.</li>\n</ul>\n<h3>Por qué fracasa el ritual</h3>\n<p>El ritual para invocar a Nyarlathotep necesita dos cosas a la vez: las palabras correctas y el auténtico @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.40204f2620edf14f]{cuchillo ritual}. Gedney no tiene ninguna de las dos.</p>\n<ul>\n<li><strong>Las palabras.</strong> Los textos del @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.161b92bfabe4dbd2]{diario de la bruja} no son correctos: malinterpretan un texto auténtico. Las palabras exactas están en la @UUID[Compendium.malos-tiempos-para-la-brujeria.ayudas.JournalEntry.7a9c024350a7a217]{hoja arrancada} que se esconde en el ayuntamiento. Si los investigadores tienen los dos libros y comparan el texto con @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.6700a8f056e45829]{<em>Cultos inconfesables</em>} (tirada de @coc7.check[subtype:skill,name:i.skill.language-other-any]{Otras lenguas}), encontrarán diferencias esenciales.</li>\n<li><strong>El cuchillo.</strong> El cuchillo auténtico está oculto en el cajón secreto de la mesa del @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.8fa2025e9e76499a.JournalEntryPage.f01f726c953633d5]{ayuntamiento}.</li>\n</ul></article>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:lunes",
+     "page": "Av. 61"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "6020479a929ba888",
+   "name": "El ritual",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>El ritual</h2>\n<p class=\"mtb-img\" data-key=\"mtb:illustration:gedney-monstruo\"></p>\n<h3>Planteamiento del ritual, posibilidades de acción</h3>\n<p>Si los investigadores se presentan el sábado, Gedney estará preparando el ritual, ensayando los cánticos, solo, en la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.0477e14ec7796f48]{caverna}. Es posible que se haya visto obligado a matar a Greene por traerle a Timmy, el hijo deficiente de la familia Leslie (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.ff72fea3122de77c]{el sábado}). En ese caso, faltará de la cueva media hora, tiempo suficiente para hacerse con la hija de los Callender. Permanecerá esperando y ensayando con ella el sábado, el domingo y el lunes, y el ritual empezará la noche del lunes, según lo previsto. Solo en este caso, los Callender advierten la ausencia de la niña el domingo y la buscan a partir de entonces.</p>\n<p>Si esa posibilidad no se da y ocurre lo más probable, el domingo a las doce y media de la noche llega @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.11bb7febc98c9837]{Greene} a la casa con la hija de los @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d3d4bdf070dcead4]{Wheeler}. Baja hasta el almacén, donde se encuentra con Gedney y le entrega la niña. Gedney baja solo con ella a la cueva y la retiene allí hasta el lunes por la noche. Puede que Greene falle (porque los investigadores se lo hayan impedido) y que tenga que salir a buscar una niña el propio Gedney: en ese caso regresa media hora más tarde con la hija de los Callender.</p>\n<p>En cualquier caso, el ritual es la noche del lunes 22: Gedney empieza los cánticos a medianoche y la invocación culmina a la una del martes 23 (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.2703aaf19d6ed270]{La invocación}).</p>\n<h3>¿Cómo actuará Gedney?</h3>\n<p>Los investigadores que lleguen a tiempo pueden impedir la invocación si consiguen retirar a la niña del altar o si matan a @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.16fa180df4d3d168]{Gedney} antes de que acabe. Gedney luchará hasta la muerte para que los investigadores no estropeen este momento, con sus garras, sus tentáculos y su hechizo @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.a07ddae1e5de7161]{Inducir el pánico}. Si los investigadores vencen en una tirada enfrentada de @coc7.check[subtype:skill,name:i.skill.stealth]{Sigilo} contra el Escuchar de Gedney (15 %), puede que no advierta su presencia. En ese caso, Gedney sigue con los cánticos hasta que @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.296908e8ded29900]{convoca} ante los ojos atónitos de los investigadores a la gran bestia alada.</p>\n<aside class=\"mtb-conversion\"><p>En 7ª, Convocar/Atar a un horrendo cazador solo funciona de noche y al aire libre (MG 258). Aquí se mantiene la cueva, como en la aventura: el horrendo cazador «prácticamente no cabe» en ella y sale al exterior destrozándolo todo.</p></aside>\n<p>Plano: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.5e598cca26f4de28]{la cueva}.</p></article>"
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:planteamiento-ritual",
+     "page": "Av. 66"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "2703aaf19d6ed270",
+   "name": "La invocación",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>La invocación</h2>\n<p>A los cinco minutos de culminar la invocación, la noche vuelve a enrojecerse y una enorme grieta surca el cielo hasta la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.0477e14ec7796f48]{cueva} bajo el sótano de Gedney, donde una enorme y grotesca boca repleta de dientes afilados como cuchillas empieza a hacerse visible frente a él. El @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.343d796885e90e09]{horrendo cazador} prácticamente no cabe en la cueva subterránea, lo que le enfurece aún más (@coc7.sanloss[sanMin:0,sanMax:1D10,sanReason:el horrendo cazador]{COR 0/1D10}).</p>\n<p>La caverna tiene un río subterráneo por el que respira y, en el centro, un altar natural de piedra flanqueado por estalactitas. Las aguas del río se tiñen de sangre, presagiando la presencia del horrendo cazador, que intenta salir al aire libre destrozando todo lo que encuentra a su paso. Esto quizá le haga más vulnerable durante 1D8 asaltos. El derrumbamiento de rocas obliga a los investigadores presentes a hacer una tirada de @coc7.check[subtype:attribute,name:lck]{Suerte}: si la fallan, reciben 1D6 de daño.</p>\n<p>Una vez fuera, ataca a quien encuentre y, hastiado, vuelve a su dimensión en 1D10 minutos. No ataca a Gedney. La niña puede sobrevivir si los investigadores la protegen y mantienen distraído al engendro ultradimensional.</p>\n<p>Gedney está convencido de que su ritual ha sido un completo éxito: desconoce por completo las máscaras del Dios Oscuro. Si los investigadores se toman su tiempo y tienen éxito en una tirada de @coc7.check[subtype:skill,name:i.skill.spot-hidden]{Descubrir}, encuentran el @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.161b92bfabe4dbd2]{diario de la bruja} bajo las ropas de Gedney.</p>\n<h3>El ataque a Capwell</h3>\n<p>En el mismo momento de la invocación, el @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.2d6085766a644351]{perro de Tíndalos} ataca a @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.51ec708d81a18e61]{Capwell}. La hora ha llegado. Venidos de una dimensión espacio-temporal desconocida, los perros de Tíndalos moran en los ángulos del tiempo; por eso se materializan aprovechando ángulos quebrados, como las esquinas de las habitaciones. Capwell lo sospecha, y espera arrodillado frente a una esquina su demente final.</p>\n<h3>¿Existe alguna salida?</h3>\n<p>Sí, para Capwell. Los investigadores que hayan estudiado a fondo algún libro de los Mitos sobre los moradores de los ángulos del tiempo (como los @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.4debdee803dd65e3]{comentarios al quinto libro críptico de Hsan}) pueden deducir que un buen escondite sería una habitación sin ángulos, un faro o una torre. En Brewster, el único edificio que cumple estos requisitos es la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.8fa2025e9e76499a.JournalEntryPage.704eda29efc760bd]{torre de la iglesia}, y por eso la bruja Rice intentó destruirla dos veces: una en el temblor y otra en la reconstrucción de la iglesia. Si llega el momento de la aparición y esta no es posible, el monstruo no podrá entrar en esta dimensión y no volverá a intentarlo.</p>\n<p>Escena: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.ef3cccc2d6ac12ca]{la cueva durante la invocación}.</p></article>"
+   },
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:invocacion",
+     "page": "Av. 61–62"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 300,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:journal:tres-dias"
+  }
+ }
+}

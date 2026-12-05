@@ -1,0 +1,71 @@
+{
+ "_id": "0e5bfe9ca461f763",
+ "name": "Charles Gedney (1915)",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-charles-gedney.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Médico rural, antes profesor de medicina en la Universidad de Miskatonic"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Charles Gedney antes de la primera invocación.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Expulsado de la universidad en 1915 por un escándalo que se ocultó, se instaló en Brewster. Uno de los cuatro del pacto, se quedó con el diario de la bruja. Para su aspecto actual, ver «Charles Gedney, monstruo» (Av. 52).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Charles Gedney (1915)",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-charles-gedney.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:charles-gedney",
+   "page": "Av. 52"
+  }
+ }
+}

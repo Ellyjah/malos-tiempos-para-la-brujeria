@@ -1,0 +1,71 @@
+{
+ "_id": "33682af82ebce7a2",
+ "name": "Profesor Henry Armitage",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-henry-armitage.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Profesor de la Universidad de Miskatonic"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>El eminente profesor Armitage.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>No sale de su despacho por nada del mundo, pero responde a lo que se le pregunte con un éxito de Crédito. David Chase puede presentarlo (Av. 57, 59).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Profesor Henry Armitage",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-henry-armitage.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "6ecaf91eb8aad0f9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:henry-armitage",
+   "page": "Av. 57, 59"
+  }
+ }
+}

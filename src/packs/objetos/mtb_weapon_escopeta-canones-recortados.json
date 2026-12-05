@@ -1,0 +1,65 @@
+{
+ "_id": "2992a937b1de6e5f",
+ "name": "Escopeta del calibre 12 (dos cañones, recortados)",
+ "type": "weapon",
+ "system": {
+  "skill": {
+   "main": {
+    "name": "Fusil/Escopeta",
+    "id": ""
+   },
+   "alternativ": {
+    "name": "",
+    "id": ""
+   }
+  },
+  "range": {
+   "normal": {
+    "value": "5",
+    "damage": "4D6"
+   },
+   "long": {
+    "value": "10",
+    "damage": "1D6"
+   },
+   "extreme": {
+    "value": "",
+    "damage": ""
+   }
+  },
+  "usesPerRound": {
+   "normal": "1",
+   "max": "2",
+   "burst": null
+  },
+  "bullets": 2,
+  "malfunction": 100,
+  "properties": {
+   "rngd": true,
+   "shotgun": true,
+   "dbrl": true,
+   "addb": false,
+   "impl": false,
+   "mnvr": false
+  },
+  "description": {
+   "value": "<p>La escopeta que Washington Brown saca en su bar a la mínima descortesía (MG 432).</p>",
+   "special": "",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "0f0dbc2d8dd99726",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:weapon:escopeta-canones-recortados",
+   "page": "Av. 54"
+  }
+ },
+ "img": "icons/weapons/guns/gun-double-barrel.webp"
+}

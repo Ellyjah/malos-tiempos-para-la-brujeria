@@ -1,0 +1,65 @@
+{
+ "_id": "ca4c8277ecc1a482",
+ "name": "Revólver del calibre .45",
+ "type": "weapon",
+ "system": {
+  "skill": {
+   "main": {
+    "name": "Arma corta",
+    "id": ""
+   },
+   "alternativ": {
+    "name": "",
+    "id": ""
+   }
+  },
+  "range": {
+   "normal": {
+    "value": "15",
+    "damage": "1D10+2"
+   },
+   "long": {
+    "value": "",
+    "damage": ""
+   },
+   "extreme": {
+    "value": "",
+    "damage": ""
+   }
+  },
+  "usesPerRound": {
+   "normal": "1",
+   "max": "3",
+   "burst": null
+  },
+  "bullets": 6,
+  "malfunction": 100,
+  "properties": {
+   "rngd": true,
+   "shotgun": false,
+   "dbrl": false,
+   "addb": false,
+   "impl": false,
+   "mnvr": false
+  },
+  "description": {
+   "value": "<p>Revólver de Washington Brown (MG 431).</p>",
+   "special": "",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "0f0dbc2d8dd99726",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:weapon:revolver-45",
+   "page": "Av. 54"
+  }
+ },
+ "img": "icons/weapons/guns/gun-pistol-brown.webp"
+}

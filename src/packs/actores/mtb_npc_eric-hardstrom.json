@@ -1,0 +1,71 @@
+{
+ "_id": "a91c484a2b9887dd",
+ "name": "Doctor Eric Hardstrom",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-eric-hardstrom.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Director del manicomio de Arkham"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Médico al cargo de Edgar Bosworth.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Hay un 75 % de que esté en su despacho. Sabe todo lo de Edgar; sus dos especialistas, la mitad (Av. 53).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Doctor Eric Hardstrom",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-eric-hardstrom.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "6ecaf91eb8aad0f9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:eric-hardstrom",
+   "page": "Av. 53"
+  }
+ }
+}

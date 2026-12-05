@@ -1,0 +1,46 @@
+{
+ "_id": "4058a1af5772e014",
+ "name": "Crear portal (a Hali)",
+ "type": "spell",
+ "system": {
+  "castingTime": "1 hora por POD invertido",
+  "costs": {
+   "hitPoints": "0",
+   "magicPoints": "0",
+   "sanity": "0",
+   "power": "0",
+   "others": "POD permanente según la distancia (Tabla XIII, MG 271); entrar: PM variables y 1 COR"
+  },
+  "description": {
+   "value": "<p>Hechizo de Portal genérico con destino Hali.</p><p><strong>Coste:</strong> POD permanente según la distancia (Tabla XIII, MG 271); entrar: PM variables y 1 COR. <strong>Tiempo de lanzamiento:</strong> 1 hora por POD invertido.</p>",
+   "keeper": "",
+   "alternativeNames": ""
+  },
+  "source": "Manual del Guardián, MG 270–271",
+  "type": {
+   "bind": false,
+   "call": false,
+   "combat": false,
+   "contact": false,
+   "dismiss": false,
+   "enchantment": false,
+   "gate": true,
+   "summon": false
+  }
+ },
+ "effects": [],
+ "folder": "f4ed002ffbee5383",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:spell:crear-portal-hali",
+   "page": "Av. 64",
+   "equivalentOf": "Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.BAooLezXR42KpVqu"
+  }
+ },
+ "img": "icons/magic/movement/portal-vortex-orange.webp"
+}

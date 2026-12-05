@@ -1,0 +1,46 @@
+{
+ "_id": "c43d04218bc0266b",
+ "name": "Resurrección",
+ "type": "spell",
+ "system": {
+  "castingTime": "1 o 2 asaltos",
+  "costs": {
+   "hitPoints": "0",
+   "magicPoints": "3",
+   "sanity": "1D10",
+   "power": "0",
+   "others": ""
+  },
+  "description": {
+   "value": "<p>Reduce un cadáver completo a sus sales o, al revés, lo recompone; el resucitado pierde 1D20 COR.</p><p><strong>Coste:</strong> 3 PM; 1D10 COR. <strong>Tiempo de lanzamiento:</strong> 1 o 2 asaltos.</p>",
+   "keeper": "",
+   "alternativeNames": ""
+  },
+  "source": "Manual del Guardián, MG 273",
+  "type": {
+   "bind": false,
+   "call": false,
+   "combat": false,
+   "contact": false,
+   "dismiss": false,
+   "enchantment": false,
+   "gate": false,
+   "summon": false
+  }
+ },
+ "effects": [],
+ "folder": "f4ed002ffbee5383",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:spell:resurreccion",
+   "page": "Av. 64",
+   "equivalentOf": "Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.A5jpIOH2izKrGf3d"
+  }
+ },
+ "img": "icons/magic/death/hand-dirt-undead-zombie.webp"
+}

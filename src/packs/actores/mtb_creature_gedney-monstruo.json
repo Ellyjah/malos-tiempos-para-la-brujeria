@@ -1,0 +1,417 @@
+{
+ "_id": "16fa180df4d3d168",
+ "name": "Charles Gedney, monstruo",
+ "type": "creature",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/creature-gedney-monstruo.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 60
+   },
+   "con": {
+    "value": 110
+   },
+   "siz": {
+    "value": 55
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 5
+   },
+   "int": {
+    "value": 80
+   },
+   "pow": {
+    "value": 90
+   },
+   "edu": {
+    "value": 80
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 0,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1 (garra deforme o garras humanas) + 1D4 tentáculos",
+   "sanLoss": {
+    "checkPassed": "1",
+    "checkFailled": "1D6"
+   }
+  },
+  "infos": {
+   "age": "",
+   "occupation": ""
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Un ser irreconocible como humano: pústulas, bocas sanguinolentas y larvas-tentáculo, una costra negra con un único agujero en lugar de cara, uñas negras enormes, una garra inexplicable y una sola pierna. Se arrastra como un insecto.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Lleva un año encerrado en la cueva bajo su casa. Luchará hasta la muerte para que nadie estropee el ritual. El horrendo cazador no le ataca. Con Sigilo, puede no advertir a los investigadores (Escuchar 15 %). Lleva el diario de la bruja bajo las ropas (Av. 62, 66).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "ae45f870d2125a21",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 80,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "c291fbbc6ee86898",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "bdf57484ee925e43",
+   "name": "Garra deforme",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "2D3"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "ae45f870d2125a21"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/claws/claw-curved-jagged-yellow.webp"
+  },
+  {
+   "_id": "64f51a784ee4b33a",
+   "name": "Tentáculos viscosos (1D4)",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D6"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "ae45f870d2125a21"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/tentacles/tentacles-thing-green.webp"
+  },
+  {
+   "_id": "470ec64ec6b14682",
+   "name": "Garras humanas",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D4"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "ae45f870d2125a21"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/claws/claw-straight-brown.webp"
+  },
+  {
+   "_id": "296908e8ded29900",
+   "name": "Convocar/Atar a un horrendo cazador",
+   "type": "spell",
+   "system": {
+    "castingTime": "5 minutos por PM; la atadura, 1 asalto",
+    "costs": {
+     "hitPoints": "0",
+     "magicPoints": "0",
+     "sanity": "1D4",
+     "power": "0",
+     "others": "1 PM por cada 10 % de probabilidad"
+    },
+    "description": {
+     "value": "<p>La criatura llega 2D10 minutos después; 96–100 siempre falla. Atadura: POD enfrentado (o atada directamente, a discreción). Solo de noche y al aire libre; sin sacrificio para la atadura, apresa al hechicero y desaparece (MG 258).</p><p><strong>Coste:</strong> 1 PM por cada 10 % de probabilidad; 1D4 COR. <strong>Tiempo de lanzamiento:</strong> 5 minutos por PM; la atadura, 1 asalto.</p>",
+     "keeper": "<p>En la aventura Gedney lo lanza en la cueva bajo su casa, aunque el hechizo pide el aire libre: la criatura apenas cabe y se enfurece.</p>",
+     "alternativeNames": ""
+    },
+    "source": "Manual del Guardián, MG 257–258",
+    "type": {
+     "bind": true,
+     "call": false,
+     "combat": false,
+     "contact": false,
+     "dismiss": false,
+     "enchantment": false,
+     "gate": false,
+     "summon": true
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:spell:convocar-horrendo-cazador",
+     "page": "Av. 62, 66",
+     "equivalentOf": "Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.e1E4enfjsR18UVuN"
+    }
+   },
+   "img": "icons/creatures/reptiles/dragon-winged-blue.webp"
+  },
+  {
+   "_id": "a07ddae1e5de7161",
+   "name": "Inducir el pánico",
+   "type": "spell",
+   "system": {
+    "castingTime": "Instantáneo",
+    "costs": {
+     "hitPoints": "0",
+     "magicPoints": "12",
+     "sanity": "1D6",
+     "power": "0",
+     "others": ""
+    },
+    "description": {
+     "value": "<p>El hechicero señala a la víctima, que pierde 0/1D6 COR y huye a un lugar seguro.</p><p><strong>Coste:</strong> 12 PM; 1D6 COR. <strong>Tiempo de lanzamiento:</strong> Instantáneo.</p>",
+     "keeper": "<p>Gedney lo lanza con una tirada enfrentada de POD contra la víctima.</p>",
+     "alternativeNames": ""
+    },
+    "source": "Manual del Guardián, MG 266",
+    "type": {
+     "bind": false,
+     "call": false,
+     "combat": true,
+     "contact": false,
+     "dismiss": false,
+     "enchantment": false,
+     "gate": false,
+     "summon": false
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:spell:inducir-panico",
+     "page": "Av. 66"
+    }
+   },
+   "img": "icons/magic/control/fear-fright-monster-grin-red-orange.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Charles Gedney, monstruo",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-gedney-monstruo.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "60b98b34db7a00aa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:creature:gedney-monstruo",
+   "page": "Av. 66"
+  }
+ }
+}

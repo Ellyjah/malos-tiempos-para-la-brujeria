@@ -1,0 +1,65 @@
+{
+ "_id": "40eb43a8190c306a",
+ "name": "Sesión espiritista de Mary Jenkin",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Solo si Jenkin contacta de verdad con un espíritu (75 %; si no, balbucea sin sentido). Tira el Guardián.</p>",
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "results": [
+  {
+   "_id": "34083a0f2d111a58",
+   "type": "text",
+   "range": [
+    1,
+    30
+   ],
+   "weight": 30,
+   "name": "Johnny Osgood",
+   "description": "<p>Jenkin empieza a hablar como un hombre joven, en quien el viejo Osgood reconoce enseguida a su hijo Johnny. Johnny reprocha a su padre no haberle querido lo suficiente. Dice que alguien le hizo girar el volante contra aquel árbol: alguien que ahora, en el más allá, le persigue para torturarle, y todo es por culpa de su padre (@coc7.sanloss[sanMin:0,sanMax:1D3,sanReason:la voz de Johnny Osgood]{0/1D3 COR}). Osgood rompe a llorar.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "d1f4c248e8c26680",
+   "type": "text",
+   "range": [
+    31,
+    50
+   ],
+   "weight": 20,
+   "name": "Elizabeth Rice",
+   "description": "<p>La voz de Jenkin se vuelve estridente y usa un inglés antiguo (@coc7.sanloss[sanMin:0,sanMax:1D4,sanReason:la voz de la bruja]{0/1D4 COR}). La bruja pide a los presentes que la saquen de ese maldito lugar (la iglesia) y promete poder absoluto a quienes la ayuden. Arremete contra Osgood y le maldice por toda la eternidad: <em>«Devuélveme lo que es mío…»</em>, <em>«El hombre de negro acabará con vosotros y vuestra descendencia»</em>.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "1b98887def948782",
+   "type": "text",
+   "range": [
+    51,
+    100
+   ],
+   "weight": 50,
+   "name": "El ectoplasma",
+   "description": "<p>Jenkin empieza a temblar espasmódicamente. De todos los orificios de su cuerpo (boca, ano, pezones, orejas, sexo) empiezan a brotar unos cordones blancos de aspecto esponjoso que flotan en el aire: es ectoplasma. Los cordones se juntan y forman una masa blanquecina que va tomando forma humana (@coc7.sanloss[sanMin:1,sanMax:1D4,sanReason:el ectoplasma]{1/1D4 COR}). Si los investigadores siguen allí, verán corporeizarse ante ellos a @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.75697e4c38c909aa]{el fantasma de Elizabeth Rice}, que ataca al que tenga más cerca (@coc7.sanloss[sanMin:1,sanMax:1D8,sanReason:el fantasma de la bruja]{1/1D8 COR}). Sus garras estrangulan a su enemigo mientras le absorbe el alma en un beso mortal. Los presentes ven cómo la vida de la persona atacada se apaga poco a poco, hasta que cae al suelo.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:table:sesion-espiritista",
+   "page": "Av. 60"
+  }
+ }
+}

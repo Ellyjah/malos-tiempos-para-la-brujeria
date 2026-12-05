@@ -1,0 +1,25 @@
+{
+ "_id": "8efbfdff10eaa9e9",
+ "name": "Enciclopedia de historia natural",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>En el despacho de la casa Gedney. Alguien le ha arrancado las láminas, que están enmarcadas en las paredes del pasillo de la planta alta.</p>",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:enciclopedia-laminas",
+   "page": "Av. 63"
+  }
+ },
+ "img": "icons/sundries/books/book-backed-wood-tan.webp"
+}

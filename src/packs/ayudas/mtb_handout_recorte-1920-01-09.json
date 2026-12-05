@@ -1,0 +1,45 @@
+{
+ "_id": "fd542b8ae1803939",
+ "name": "Arkham Advertiser, 9 de enero de 1920",
+ "pages": [
+  {
+   "_id": "46eb063af77b8c78",
+   "name": "Recorte",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-recorte\"><p class=\"mtb-cabecera\">Arkham Advertiser</p><p class=\"mtb-fecha\">9 de enero de 1920</p><h2>Desagradable accidente de tráfico</h2><p>Los automóviles dejan ver claramente que, tras sus evidentes ventajas, esconden trágicos peligros. Johnny Osgood murió conduciendo su flamante Ford T a las afueras de Brewster, sin motivos aparentes. Quizá fue el calor, o un despiste, lo que le hizo chocar contra aquel árbol, que le partió en dos. Todos queremos que el progreso se abra paso, pero nunca a costa de vidas inocentes.</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 1100,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:recorte-1920-01-09",
+   "page": "Av. 69"
+  }
+ }
+}

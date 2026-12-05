@@ -1,0 +1,290 @@
+{
+ "_id": "2d6085766a644351",
+ "name": "Perro de Tíndalos",
+ "type": "creature",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/creature-perro-de-tindalos.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 80
+   },
+   "con": {
+    "value": 150
+   },
+   "siz": {
+    "value": 85
+   },
+   "dex": {
+    "value": 50
+   },
+   "int": {
+    "value": 85
+   },
+   "pow": {
+    "value": 120
+   }
+  },
+  "attribs": {
+   "hp": {
+    "value": 23,
+    "max": 23,
+    "auto": false
+   },
+   "mp": {
+    "value": 24,
+    "max": 24,
+    "auto": false
+   },
+   "db": {
+    "value": "+1D6",
+    "auto": false
+   },
+   "build": {
+    "value": 2,
+    "auto": false
+   },
+   "mov": {
+    "value": 6,
+    "auto": false
+   },
+   "san": {
+    "value": 0,
+    "max": 0,
+    "auto": false
+   },
+   "armor": {
+    "value": 2
+   }
+  },
+  "special": {
+   "attacksPerRound": "1",
+   "movement": [
+    {
+     "value": 20,
+     "type": "fly"
+    }
+   ],
+   "sanLoss": {
+    "checkPassed": "1D3",
+    "checkFailled": "1D20"
+   }
+  },
+  "infos": {
+   "occupation": ""
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Criatura que mora en los ángulos del tiempo y se materializa por las esquinas de las habitaciones.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Persigue a Capwell desde que los vapores de la droga plutónica lo llevaron ante él. Ataca al mismo tiempo que la invocación. En una habitación sin ángulos (la torre circular de la iglesia) no puede entrar en esta dimensión y no vuelve a intentarlo (Av. 54, 62). Armadura: 2 (piel); regenera 4 PV por asalto; inmune a las armas mundanas.</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "8a18083131320446",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 90,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "47fc7d15efe6257d",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 26,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "b89d7a8252179c14",
+   "name": "Combatir",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "8a18083131320446"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D6"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Daño 1D6+BD + icor (2D6 por asalto hasta retirarlo).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/claws/claw-curved-jagged-gray.webp"
+  },
+  {
+   "_id": "0762005accdd9ce1",
+   "name": "Lengua",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "8a18083131320446"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": ""
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Drena 3D6 POD (una vez por asalto).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/abilities/mouth-teeth-tongue-purple.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Perro de Tíndalos",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-perro-de-tindalos.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "60b98b34db7a00aa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:creature:perro-de-tindalos",
+   "page": "Av. 54, 62"
+  }
+ }
+}

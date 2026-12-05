@@ -1,0 +1,2014 @@
+{
+ "_id": "6870c67ff62d1fbf",
+ "name": "La cueva",
+ "sort": 600000,
+ "navigation": true,
+ "active": false,
+ "backgroundColor": "#000000",
+ "background": {
+  "src": "modules/malos-tiempos-para-la-brujeria/assets/escenas/cueva.webp",
+  "scaleX": 1,
+  "scaleY": 1,
+  "offsetX": 0,
+  "offsetY": 0,
+  "anchorX": 0,
+  "anchorY": 0,
+  "fit": "fill",
+  "rotation": 0,
+  "tint": "#ffffff",
+  "alphaThreshold": 0
+ },
+ "width": 1536,
+ "height": 1024,
+ "padding": 0.1,
+ "tokenVision": true,
+ "grid": {
+  "type": 0,
+  "size": 64,
+  "alpha": 0,
+  "distance": 5,
+  "units": "ft",
+  "style": "solidLines",
+  "thickness": 1,
+  "color": "#000000"
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:map:cueva",
+   "page": "Av. 66",
+   "calibration": {
+    "method": "c: encuadre pedido en el prompt, contrastado con objetos de tamaño conocido (estimación)",
+    "measured": "1536 px de ancho = 120 pies → 64.0 px por casilla de 5 pies; se usa 64",
+    "reference": "el altar ≈ 60 × 135 px ≈ 5 × 10 pies; el río, unos 3 m de profundidad y 15–20 pies de ancho",
+    "notes": "La revista no da escala; margen de error de un 10 %.",
+    "source": "04-imagenes/escenas/cueva.png",
+    "sourceSha256": "d231a34f28856ddb31224eda9d3a68f9543da47f316f58442a24c5e0b3f8b10e"
+   }
+  }
+ },
+ "fog": {
+  "exploration": true,
+  "overlay": null,
+  "colors": {
+   "explored": null,
+   "unexplored": null
+  }
+ },
+ "environment": {
+  "globalLight": {
+   "enabled": false,
+   "alpha": 0.5,
+   "bright": false,
+   "color": null,
+   "coloration": 1,
+   "luminosity": 0,
+   "saturation": 0,
+   "contrast": 0,
+   "shadows": 0,
+   "darkness": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "darknessLevel": 1,
+  "darknessLock": false,
+  "cycle": true,
+  "base": {
+   "hue": 0,
+   "intensity": 0,
+   "luminosity": 0,
+   "saturation": 0,
+   "shadows": 0
+  },
+  "dark": {
+   "hue": 0.7138888888888889,
+   "intensity": 0,
+   "luminosity": -0.25,
+   "saturation": 0,
+   "shadows": 0
+  }
+ },
+ "navOrder": 1200000,
+ "navName": "",
+ "foreground": null,
+ "foregroundElevation": null,
+ "thumb": "modules/malos-tiempos-para-la-brujeria/assets/escenas/thumbs/cueva.webp",
+ "initial": {
+  "x": null,
+  "y": null,
+  "scale": null
+ },
+ "drawings": [],
+ "tokens": [],
+ "lights": [
+  {
+   "_id": "1b6467efc8e71da9",
+   "x": 682,
+   "y": 643,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.35,
+    "angle": 360,
+    "bright": 1,
+    "color": "#ffa040",
+    "coloration": 1,
+    "dim": 8,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": "flame",
+     "speed": 3,
+     "intensity": 3,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "vela junto al altar (la trajeron los del ritual)"
+    }
+   }
+  },
+  {
+   "_id": "2826dc29894c9708",
+   "x": 767,
+   "y": 643,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.35,
+    "angle": 360,
+    "bright": 1,
+    "color": "#ffa040",
+    "coloration": 1,
+    "dim": 8,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": "flame",
+     "speed": 3,
+     "intensity": 3,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "vela junto al altar (la trajeron los del ritual)"
+    }
+   }
+  },
+  {
+   "_id": "9904b5ec72314cdb",
+   "x": 564,
+   "y": 450,
+   "elevation": 0,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "config": {
+    "negative": false,
+    "priority": 0,
+    "alpha": 0.35,
+    "angle": 360,
+    "bright": 2,
+    "color": "#ffb060",
+    "coloration": 1,
+    "dim": 10,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "farol tenue a la entrada del túnel"
+    }
+   }
+  }
+ ],
+ "notes": [],
+ "sounds": [],
+ "regions": [],
+ "templates": [],
+ "tiles": [],
+ "walls": [
+  {
+   "_id": "0441438978f10192",
+   "c": [
+    367,
+    256,
+    407,
+    253
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "995ffdc17a27f3b8",
+   "c": [
+    407,
+    253,
+    454,
+    296
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "63b6a265d352ffb8",
+   "c": [
+    454,
+    296,
+    490,
+    340
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "7268c00d15c80df0",
+   "c": [
+    490,
+    340,
+    524,
+    373
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "fef6101d965c1ad5",
+   "c": [
+    524,
+    373,
+    572,
+    380
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "e4350eea0102a502",
+   "c": [
+    572,
+    380,
+    602,
+    356
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "f6463d11e0269b0f",
+   "c": [
+    602,
+    356,
+    637,
+    331
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "7678802442c38796",
+   "c": [
+    637,
+    331,
+    682,
+    311
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "baee24e786894a7b",
+   "c": [
+    682,
+    311,
+    712,
+    293
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "0d3c323769bb06bc",
+   "c": [
+    712,
+    293,
+    740,
+    248
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "8bae19a11e39df12",
+   "c": [
+    740,
+    248,
+    792,
+    220
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "fb3d1c7a2d134b53",
+   "c": [
+    792,
+    220,
+    852,
+    208
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "0c5849bf6e782341",
+   "c": [
+    852,
+    208,
+    907,
+    186
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "d9a8f043d4c91e40",
+   "c": [
+    907,
+    186,
+    934,
+    170
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde norte (túnel y techo)"
+    }
+   }
+  },
+  {
+   "_id": "2edbbf73d8a50aaf",
+   "c": [
+    934,
+    170,
+    1057,
+    176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "río, salida norte"
+    }
+   }
+  },
+  {
+   "_id": "65ccc8dad7c0d239",
+   "c": [
+    1057,
+    176,
+    1087,
+    223
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "5257ac7a7a9a05c1",
+   "c": [
+    1087,
+    223,
+    1152,
+    233
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "b644a7f815961b34",
+   "c": [
+    1152,
+    233,
+    1192,
+    253
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "c7a408e92d494129",
+   "c": [
+    1192,
+    253,
+    1207,
+    308
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "767df356fa85422a",
+   "c": [
+    1207,
+    308,
+    1237,
+    356
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "77055ddb35f2519a",
+   "c": [
+    1237,
+    356,
+    1297,
+    366
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "ebf6528b4b58fba4",
+   "c": [
+    1297,
+    366,
+    1342,
+    380
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "5fef6cff7b69208d",
+   "c": [
+    1342,
+    380,
+    1364,
+    428
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "1b5d6ce7319da531",
+   "c": [
+    1364,
+    428,
+    1382,
+    503
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "fd3eaf50acc4cff5",
+   "c": [
+    1382,
+    503,
+    1407,
+    558
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "f42e46cfc88cec43",
+   "c": [
+    1407,
+    558,
+    1417,
+    628
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "eb92ce8729a3b90e",
+   "c": [
+    1417,
+    628,
+    1387,
+    688
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "f11230b2ac0f1202",
+   "c": [
+    1387,
+    688,
+    1367,
+    738
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "e23cc113644ea865",
+   "c": [
+    1367,
+    738,
+    1342,
+    783
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "5bb540183f4065b3",
+   "c": [
+    1342,
+    783,
+    1292,
+    818
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "bc38eb1bb560cd2e",
+   "c": [
+    1292,
+    818,
+    1242,
+    850
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "639d4375afdb218f",
+   "c": [
+    1242,
+    850,
+    1197,
+    888
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "6b355e524dddf919",
+   "c": [
+    1197,
+    888,
+    1152,
+    928
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "97916aadea1a75e2",
+   "c": [
+    1152,
+    928,
+    1107,
+    973
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "e77a0465ca2396a5",
+   "c": [
+    1107,
+    973,
+    1067,
+    1013
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "ec5f2b3d8f878106",
+   "c": [
+    1067,
+    1013,
+    1030,
+    1053
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "3d59853e8e9f9e32",
+   "c": [
+    1030,
+    1053,
+    1012,
+    1093
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde este"
+    }
+   }
+  },
+  {
+   "_id": "35a89ff6566519ef",
+   "c": [
+    1012,
+    1093,
+    872,
+    1083
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "río, salida sur"
+    }
+   }
+  },
+  {
+   "_id": "cf6f6b5bbef95fec",
+   "c": [
+    872,
+    1083,
+    854,
+    1003
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "d6e16565b15d699e",
+   "c": [
+    854,
+    1003,
+    832,
+    943
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "7ad3abb6c6ab10fb",
+   "c": [
+    832,
+    943,
+    757,
+    923
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "4ec00b931c0ed76f",
+   "c": [
+    757,
+    923,
+    667,
+    913
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "854c6e501b11491d",
+   "c": [
+    667,
+    913,
+    632,
+    880
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "e3dcfc56a1e4a55b",
+   "c": [
+    632,
+    880,
+    592,
+    860
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "a289f1ec934df0c1",
+   "c": [
+    592,
+    860,
+    542,
+    850
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "223653ab0f721591",
+   "c": [
+    542,
+    850,
+    510,
+    826
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "5f2b1afcc8f738ae",
+   "c": [
+    510,
+    826,
+    490,
+    776
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "a22af36a261ff15f",
+   "c": [
+    490,
+    776,
+    472,
+    718
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "6642c175c3ff509d",
+   "c": [
+    472,
+    718,
+    458,
+    648
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "e8ded16fec734c40",
+   "c": [
+    458,
+    648,
+    462,
+    588
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "28debecc63cc87b2",
+   "c": [
+    462,
+    588,
+    484,
+    548
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "df5b9f8622294acb",
+   "c": [
+    484,
+    548,
+    522,
+    518
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "9b4b2b40dd2fa324",
+   "c": [
+    522,
+    518,
+    554,
+    498
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "74c43a43c681c249",
+   "c": [
+    554,
+    498,
+    564,
+    463
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "0b42572138b52bf7",
+   "c": [
+    564,
+    463,
+    550,
+    433
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "6c451fd4b3748144",
+   "c": [
+    550,
+    433,
+    512,
+    418
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "bc6e3cc004ef10b8",
+   "c": [
+    512,
+    418,
+    472,
+    398
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "e65c205c74c8bdc0",
+   "c": [
+    472,
+    398,
+    437,
+    360
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "eefed910337c1109",
+   "c": [
+    437,
+    360,
+    402,
+    320
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "c6d4fafc2bd758d6",
+   "c": [
+    402,
+    320,
+    367,
+    293
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "cueva, borde oeste y túnel"
+    }
+   }
+  },
+  {
+   "_id": "e6e2f080b9b08aa4",
+   "c": [
+    367,
+    293,
+    367,
+    256
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 0,
+   "ds": 0,
+   "dir": 0,
+   "threshold": {
+    "light": null,
+    "sight": null,
+    "sound": null,
+    "attenuation": false
+   },
+   "animation": null,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "n": "extremo del túnel (subida al sótano)"
+    }
+   }
+  }
+ ],
+ "playlist": null,
+ "playlistSound": null,
+ "journal": null,
+ "journalEntryPage": null,
+ "weather": "",
+ "folder": "496d5104c7715053"
+}

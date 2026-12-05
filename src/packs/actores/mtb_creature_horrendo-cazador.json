@@ -1,0 +1,290 @@
+{
+ "_id": "343d796885e90e09",
+ "name": "Horrendo cazador",
+ "type": "creature",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/creature-horrendo-cazador.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 145
+   },
+   "con": {
+    "value": 50
+   },
+   "siz": {
+    "value": 205
+   },
+   "dex": {
+    "value": 65
+   },
+   "int": {
+    "value": 75
+   },
+   "pow": {
+    "value": 105
+   }
+  },
+  "attribs": {
+   "hp": {
+    "value": 25,
+    "max": 25,
+    "auto": false
+   },
+   "mp": {
+    "value": 21,
+    "max": 21,
+    "auto": false
+   },
+   "db": {
+    "value": "+3D6",
+    "auto": false
+   },
+   "build": {
+    "value": 4,
+    "auto": false
+   },
+   "mov": {
+    "value": 7,
+    "auto": false
+   },
+   "san": {
+    "value": 0,
+    "max": 0,
+    "auto": false
+   },
+   "armor": {
+    "value": 9
+   }
+  },
+  "special": {
+   "attacksPerRound": "2",
+   "movement": [
+    {
+     "value": 11,
+     "type": "fly"
+    }
+   ],
+   "sanLoss": {
+    "checkPassed": "0",
+    "checkFailled": "1D10"
+   }
+  },
+  "infos": {
+   "occupation": ""
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Enorme criatura alada con una grotesca boca repleta de dientes afilados como cuchillas.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Llega a los cinco minutos de la invocación. Apenas cabe en la cueva, lo que lo enfurece; intenta salir al aire libre destrozándolo todo (quizá más vulnerable durante 1D8 asaltos). Fuera, ataca a quien encuentre y vuelve a su dimensión en 1D10 minutos. No ataca a Gedney (Av. 61). Armadura: 9 (piel). Se disuelven bajo la luz del sol (MG 307). Hechizos: 25 % de conocer 2D10 (MG 307).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "7218a336fda85db1",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 65,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "3c2a68efa6a2f20b",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 35,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "f2428261b13a885f",
+   "name": "Combatir",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "7218a336fda85db1"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D6"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Daño 1D6+BD.</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/abilities/mouth-teeth-rows-red.webp"
+  },
+  {
+   "_id": "dd9ce91e49a676c0",
+   "name": "Apresar (mnbr)",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "7218a336fda85db1"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": ""
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": true
+    },
+    "description": {
+     "value": "<p>Con la cola: inmoviliza; escapar con FUE enfrentada; con la víctima apresada solo muerde, con un dado de bonificación.</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/claws/claw-hooked-barbed.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Horrendo cazador",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-horrendo-cazador.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "60b98b34db7a00aa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:creature:horrendo-cazador",
+   "page": "Av. 52, 61"
+  }
+ }
+}

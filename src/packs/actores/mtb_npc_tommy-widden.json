@@ -1,0 +1,477 @@
+{
+ "_id": "47d4423d0b63270e",
+ "name": "Tommy Widden",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-tommy-widden.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 65
+   },
+   "con": {
+    "value": 50
+   },
+   "siz": {
+    "value": 55
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 60
+   },
+   "int": {
+    "value": 80
+   },
+   "pow": {
+    "value": 80
+   },
+   "edu": {
+    "value": 70
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 80,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "18",
+   "occupation": "Recepcionista del Merryweather Hotel"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Joven de dieciocho años, peligrosísimo. Admira a Fatty Arbuckle, al que conoció en una fiesta en California.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Ayudaba a Merryweather y después a Capwell en las sesiones del hotel, y organiza las fiestas del Merryweather (Av. 56, 60). Ver los recuadros «Texto adaptado» del diario del Guardián.</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "46ea1a1158e77020",
+   "name": "Armas de fuego (Arma corta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Arma corta",
+    "specialization": "Armas de fuego",
+    "base": "20",
+    "adjustments": {
+     "base": 0,
+     "personal": 23,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-handgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "48068381e0a3ed40",
+   "name": "Charlatanería",
+   "type": "skill",
+   "system": {
+    "skillName": "Charlatanería",
+    "specialization": "",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 45,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fast-talk",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "6741af8342517bd4",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "0288853628b4cb3f",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "e6fd1698445ce68d",
+   "name": "Provocar dolor",
+   "type": "skill",
+   "system": {
+    "skillName": "Provocar dolor",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 40,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-provocar-dolor",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "6441c889db935b6c",
+   "name": "Resistencia al arrepentimiento",
+   "type": "skill",
+   "system": {
+    "skillName": "Resistencia al arrepentimiento",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 75,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-resistencia-al-arrepentimiento",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "d1f9626a3b0a53c9",
+   "name": "Revólver del calibre .32",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Arma corta",
+      "id": "46ea1a1158e77020"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "15",
+      "damage": "1D8"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": "3",
+     "burst": null
+    },
+    "bullets": 6,
+    "malfunction": 100,
+    "properties": {
+     "rngd": true,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": false,
+     "impl": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Revólver corriente de los años veinte (MG 431). Lo llevan Tommy Widden, Alexander Corey y el reverendo Slocum (dos, bajo la sotana).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/guns/gun-pistol-flintlock.webp"
+  },
+  {
+   "_id": "d64cf06d94c84797",
+   "name": "Puñetazo",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D3"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "6741af8342517bd4"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/skills/melee/unarmed-punch-fist.webp"
+  },
+  {
+   "_id": "bf9086bbd8e41232",
+   "name": "Mordisco",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D4"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "6741af8342517bd4"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/abilities/mouth-teeth-human.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Tommy Widden",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-tommy-widden.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:tommy-widden",
+   "page": "Av. 56"
+  }
+ }
+}

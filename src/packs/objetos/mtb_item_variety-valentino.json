@@ -1,0 +1,25 @@
+{
+ "_id": "596e5c39e2124609",
+ "name": "Número de Variety dedicado a Rodolfo Valentino",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>En el coche abandonado de Gedney, con algunas hojas arrancadas.</p>",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:variety-valentino",
+   "page": "Av. 54"
+  }
+ },
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/objetos/item-variety-valentino.webp"
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "d8bf062e9bb4d595",
+ "name": "Cartel de Miriam Rowlandson",
+ "pages": [
+  {
+   "_id": "c6e7b2a2a6fb7307",
+   "name": "El cartel",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "image",
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/handouts/cartel-miriam.webp",
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 300,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:cartel-miriam",
+   "page": "Av. 58"
+  }
+ }
+}

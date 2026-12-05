@@ -1,0 +1,393 @@
+{
+ "_id": "a17c6f30163ae491",
+ "name": "Alexander Corey",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-alexander-corey.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 75
+   },
+   "con": {
+    "value": 50
+   },
+   "siz": {
+    "value": 75
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 50
+   },
+   "int": {
+    "value": 85
+   },
+   "pow": {
+    "value": 45
+   },
+   "edu": {
+    "value": 45
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 45,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "",
+   "occupation": "Policía, ayudante del alcalde"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Buen hombre que siempre apesta a alcohol (50 % de que esté borracho).</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Expulsado de la policía de Arkham por su falta de energía en la redada del speakeasy de Sam. Ayuda a quien sea educado con él. Su casa comunica por dentro con el ayuntamiento y tiene llaves de la iglesia (Av. 57).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "64452e72caeb13e0",
+   "name": "Armas de fuego (Arma corta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Arma corta",
+    "specialization": "Armas de fuego",
+    "base": "20",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-handgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "e29596a7d7359edc",
+   "name": "Charlatanería",
+   "type": "skill",
+   "system": {
+    "skillName": "Charlatanería",
+    "specialization": "",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 50,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fast-talk",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "5fc0322d50f4765b",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "8984eedd457987d4",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "f8f95630d002dcaa",
+   "name": "Perder el control",
+   "type": "skill",
+   "system": {
+    "skillName": "Perder el control",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 35,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-perder-el-control",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "0f0e5980383c8552",
+   "name": "Revólver del calibre .32",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Arma corta",
+      "id": "64452e72caeb13e0"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "15",
+      "damage": "1D8"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": "3",
+     "burst": null
+    },
+    "bullets": 6,
+    "malfunction": 100,
+    "properties": {
+     "rngd": true,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": false,
+     "impl": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Revólver corriente de los años veinte (MG 431). Lo llevan Tommy Widden, Alexander Corey y el reverendo Slocum (dos, bajo la sotana).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/guns/gun-pistol-flintlock.webp"
+  },
+  {
+   "_id": "a0b04c4529d4cffb",
+   "name": "Puñetazo",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D3"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "5fc0322d50f4765b"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/skills/melee/unarmed-punch-fist.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Alexander Corey",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-alexander-corey.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:alexander-corey",
+   "page": "Av. 57"
+  }
+ }
+}

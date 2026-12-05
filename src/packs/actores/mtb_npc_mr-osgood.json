@@ -1,0 +1,216 @@
+{
+ "_id": "f4edee14b3d907bc",
+ "name": "Mr. Osgood",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-mr-osgood.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 50
+   },
+   "con": {
+    "value": 35
+   },
+   "siz": {
+    "value": 35
+   },
+   "dex": {
+    "value": 60
+   },
+   "app": {
+    "value": 40
+   },
+   "int": {
+    "value": 30
+   },
+   "pow": {
+    "value": 40
+   },
+   "edu": {
+    "value": 75
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 37,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "",
+   "occupation": "Dueño del almacén (Osgood Store)"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>El hombre más rico de Brewster, terriblemente supersticioso; su tienda y su casa están llenas de amuletos.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Uno de los cuatro del pacto: se enriqueció con el oro y la plata de la habitación secreta. Su hijo Johnny murió en 1920. Acude a las sesiones de Mary Jenkin para que algún espíritu le asegure que Rice no volverá; cada noche sueña que la bruja le arranca los ojos con los tenedores que le robó. Pagaría 1.000 dólares por una noche sin pesadillas (Av. 59).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "5cb2c383699b66b2",
+   "name": "Creerse cualquier cosa",
+   "type": "skill",
+   "system": {
+    "skillName": "Creerse cualquier cosa",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 55,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-creerse-cualquier-cosa",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "4ad4762ab703c681",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "e3cbd6b63359b55d",
+   "name": "Tener miedo de todos",
+   "type": "skill",
+   "system": {
+    "skillName": "Tener miedo de todos",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 33,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-tener-miedo-de-todos",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Mr. Osgood",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-mr-osgood.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:mr-osgood",
+   "page": "Av. 59"
+  }
+ }
+}

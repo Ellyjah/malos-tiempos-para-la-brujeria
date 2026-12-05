@@ -1,0 +1,29 @@
+<div class="mtb-prep-body">
+  <header class="mtb-head">
+    <h2>Malos tiempos para la brujería · Preparación</h2>
+    <p>Elige qué partes de la aventura quieres importar al mundo. Cada una indica cuántos documentos hay ya en el mundo y cuántos faltan. Solo se añade lo que falta: lo que ya está no se duplica ni se sobrescribe, y se conservan tus cambios.</p>
+  </header>
+  <fieldset class="mtb-parts">
+    <legend>Contenido</legend>
+    {{#each parts}}
+    <label class="mtb-part">
+      <input type="checkbox" name="parts.{{id}}" {{#if checked}}checked{{/if}}>
+      <span class="mtb-text">
+        <span class="mtb-name">{{label}}</span>
+        <span class="mtb-status{{#if partial}} mtb-partial{{/if}}{{#if complete}} mtb-complete{{/if}}">{{statusLabel}}</span>
+        <span class="mtb-hint">{{hint}}</span>
+      </span>
+    </label>
+    {{/each}}
+    <div class="mtb-quick">
+      <button type="button" data-action="all"><i class="fas fa-check-double"></i> Marcar todo</button>
+      <button type="button" data-action="none"><i class="fas fa-square"></i> Desmarcar todo</button>
+    </div>
+  </fieldset>
+  <p class="mtb-note">Todo se importa solo para el Guardián, en las carpetas «Malos tiempos para la brujería». Los diarios enlazan con las fichas, tablas y escenas: importa todas las partes para que los enlaces funcionen. Las escenas aparecen en la barra de navegación sin activarse.</p>
+  <label class="mtb-again"><input type="checkbox" name="hideOnStart"> No volver a mostrar al iniciar (se puede abrir desde la configuración del módulo)</label>
+  <footer class="mtb-buttons">
+    <button type="submit"><i class="fas fa-file-import"></i> Importar selección</button>
+    <button type="button" data-action="later"><i class="fas fa-clock"></i> Ahora no</button>
+  </footer>
+</div>

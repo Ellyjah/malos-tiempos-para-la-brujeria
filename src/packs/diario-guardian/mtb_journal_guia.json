@@ -1,0 +1,146 @@
+{
+ "_id": "db373e4ef03b203d",
+ "name": "Guía del Guardián",
+ "pages": [
+  {
+   "_id": "3d8ccb43c78a3c87",
+   "name": "Introducción",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Introducción</h2>\n<p class=\"mtb-img\" data-key=\"mtb:illustration:portada\"></p>\n<p><em>Módulo de La llamada de Cthulhu para tres o cuatro jugadores sin demasiada experiencia y sin demasiada moral, pensado para disfrutar de una deliciosa tarde de horror, diseñado por el inefable Álex de la Iglesia.</em></p>\n<p>@UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.0e5bfe9ca461f763]{Charles Gedney} quiere invocar a Nyarlathotep para que le haga inmortal y le confiera poder absoluto. Lo intentará la noche del lunes 22 de octubre de 1928, en la cueva oculta bajo el sótano de su casa. Desgraciadamente, Gedney no posee los conocimientos necesarios…</p>\n<h3>Charles Gedney</h3>\n<p>Gedney fue profesor de medicina en la Universidad de Miskatonic, en Arkham, hasta 1915, cuando tras una serie de irregularidades fue expulsado. Al parecer, uno de los cadáveres femeninos usados para prácticas desapareció, y al cabo de un mes el tronco de la mujer fue encontrado bajo su cama, ataviado con sujetador y bragas de seda roja. La cabeza apareció en la nevera, congelada, vaciada por dentro; la policía halló en su interior una cuchara sopera. Gedney explicó que esas grotescas profanaciones fueron producto exclusivo de su drogodependencia: había ingerido una fuerte dosis de opio y no era dueño de sus actos. La directiva de la universidad, abochornada, prefirió expulsarle sin cargos, por temor a que el turbio asunto se convirtiera en un escándalo que manchase el inmaculado prestigio del profesorado de Arkham. Gedney se trasladó al pequeño pueblo de Brewster, donde encontró un modesto trabajo como médico rural.</p>\n<h3>El temblor de 1915</h3>\n<p>Semanas después, su vida da un giro radical a causa de una coincidencia, o quizá del más oscuro de los destinos. Un temblor de tierra tira la torre de la iglesia de Brewster y derriba un muro del ayuntamiento, edificio histórico y antigua propiedad de una mujer acusada de bruja y condenada en los juicios de Salem. Gedney se encuentra en ese instante en el interior del edificio, charlando con @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.51ec708d81a18e61]{George Capwell}, hoy alcalde. También están presentes el granjero @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.11bb7febc98c9837]{Jimmy Greene} y el viejo @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.f4edee14b3d907bc]{Osgood}.</p>\n<p>La caída del muro descubre una pequeña habitación cubierta por una gruesa capa de polvo gris. Los insectos huyen de la luz por encima de la mesa y las estanterías. Una gruesa tela de araña une la lámpara del techo con una silla de alto respaldo y columnas de libros amontonados. Es la habitación secreta de la bruja. Al quitar las telarañas y el polvo, los cuatro descubren intrincados signos mágicos grabados en la madera del suelo, de la mesa y de los marcos de las ventanas. Candelabros de plata, joyas en un cajón y un diario encuadernado con una tersa piel rosácea.</p>\n<p>Greene dice que lo que acaban de encontrar pertenece por derecho al pueblo de Brewster (llamado así en honor a Vincent Brewster, uno de los jueces de los juicios de Salem), y que nadie debería tocarlo bajo ningún concepto. Ninguno de los presentes hace el más mínimo caso al bueno de Greene. Capwell se queda con la mayoría de los libros, cosa que sorprende a los demás, que prefieren llevarse los objetos de valor. Juran no contárselo a nadie.</p>\n<h3>La bruja Elizabeth Rice</h3>\n<p>El @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.161b92bfabe4dbd2]{diario} pertenece a @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.a68f465e08375aa3.JournalEntryPage.4e9fffaeb3b55a68]{Elizabeth Rice}, una demente ejecutada en la hoguera en octubre de 1692 enfrente de su propia casa, donde hoy se levanta la iglesia. Sus cenizas se conservan en una @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.2452def96c32ff46]{urna} de la capilla, bajo llave. Solo lo saben el @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d2a8b8380d302365]{reverendo Slocum} y el viejo Greene. Rice, amiga íntima de Keziah Mason, frecuentaba el rapto de niños para sacrificarlos al Hombre de Negro, como ella lo llamaba, un avatar de Nyarlathotep. En los sótanos del ayuntamiento se encuentran todavía los esqueletos de docenas de niños sacrificados al Dios Oscuro.</p>\n<p>Todos sufren la maldición de la bruja. Osgood pierde a su hijo en un accidente de tráfico en 1920. El alcalde Capwell se queda paralítico, postrado en una silla de ruedas, tras caerse al inaugurar la nueva torre circular de la iglesia ese mismo año. Jimmy Greene pierde totalmente la razón y se convierte en el loco del pueblo: por las noches se acerca a las casas de los vecinos con la insana intención de robar algún niño, pero nunca llega a consumar la acción. Tiene pesadillas con fuego y con un hombre de negro que le pide carne fresca. Y Gedney…</p>\n<h3>El primer ritual</h3>\n<p>Pasan doce años desde el temblor. En 1927 Charles Gedney ya se ha leído el diario de la bruja unas dieciséis mil veces y cree estar preparado para realizar el ceremonial de invocación a Nyarlathotep. Lo intenta, pero resulta un tremendo fracaso. En lugar del dios, trae a la tierra a un @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.343d796885e90e09]{horrendo cazador}, que en un instante le despelleja a mordiscos la cara y los brazos y lo deja medio muerto. La aberración de otro mundo es mucho más cruel con la inocente Miriam, secuestrada por Gedney para el ritual: la dulce niña es triturada por las inimaginables mandíbulas del ser. Aturdido ante sus vecinos, Gedney achaca la muerte a sus perros, asegurando que se han vuelto locos; mata a palos a los pobres animales y, una semana después, bajo las amenazas de @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.edd35dfe437f1da4]{Herbert Rowlandson}, padre de la niña, abandona la ciudad en su coche. Capwell y Osgood creen que todo forma parte de la maldición de la bruja y no se atreven a abrir la boca. Cualquiera que viera el cadáver y supiera algo de @coc7.check[subtype:skill,name:i.skill.medicine]{Medicina} sabría que aquello no lo haría ni una jauría de lobos hambrientos.</p>\n<p>Pero Gedney no ha huido: sigue en su casa, encerrado bajo el sótano, en una caverna a la que ha llegado por un túnel. Su coche puede encontrarse a un kilómetro del pueblo. Jimmy Greene, que le vio volver, le deja un plato de comida todos los días en la puerta de atrás de la casa, a las ocho en punto. Juntos tienen oscuros planes. Greene sabe que Gedney sigue en casa, pero lo niega; solo lo cuenta si se le sonsaca con habilidad, y todos creen que está loco.</p>\n<p>Gedney, que además de otras cualidades sobresale por su persistencia, decide intentarlo de nuevo, encerrándose durante un año entero sin salir para nada. Esta vez todo saldrá como el Dios Oscuro manda. ¿O no?</p></article>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:introduccion",
+     "page": "Av. 51–52"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "81f4474f52465c49",
+   "name": "Cómo entran los investigadores en juego",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Cómo entran los investigadores en juego</h2>\n<p>El propietario de la mansión, @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a54c63a66c96ddd3]{Richard Sommersby}, un anciano de setenta y cinco años afincado en Boston y aquejado de gota, quiere volver a poner en alquiler la casa de Gedney, pero dice que nadie es capaz de permanecer en ella más de una semana porque está encantada. Desde que Gedney se marchó, en noviembre del año pasado, no ha conseguido un nuevo inquilino. Ofrece a los investigadores 500 dólares si son capaces de averiguar qué ocurre y limpiar la casa de fuerzas maléficas. Él no cree en brujerías, pero entiende que esto lo tienen que solucionar unos profesionales. Les da un @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.ac1b3f65fdac7350]{juego de llaves}.</p>\n<p>¿Ha habido inquilinos este año? Sí, dos intentos infructuosos.</p>\n<h3>Edgar Bosworth</h3>\n<p>@UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d24b3250bca23489]{Edgar Bosworth}, estudiante de la Universidad de Miskatonic. Tras pasar tres días en la casa fue internado en el manicomio de Arkham. Hay un 75 % de probabilidades de que el doctor @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a91c484a2b9887dd]{Eric Hardstrom}, director del manicomio, esté en su despacho si los investigadores van a verle. El director posee toda la información sobre Edgar que sigue; los dos especialistas del centro conocen la mitad, y las enfermeras, el guarda y el encargado de mantenimiento no saben nada.</p>\n<aside class=\"mtb-externo\"><p>El manicomio de Arkham y el doctor Hardstrom aparecen descritos en <em>Secretos de Arkham</em>, p. 29 (Joc Internacional).</p></aside>\n<p>Edgar parece una persona totalmente normal, salvo porque se rasca sin parar. Tiene la cara enrojecida y se le está levantando la piel. Sufre ataques de ansiedad, amnesia disociativa (no recuerda qué estudiaba en la universidad) y trastornos bipolares: pasa bruscamente de la alegría a la más profunda depresión. Su enfermedad no es tan grave como parece, pero tardará un mes por lo menos en sobreponerse.</p>\n<ul>\n<li>Edgar tiene continuas pesadillas en las que le persigue un ser abominable. Siente cómo unos dientes enormes le destrozan los miembros uno a uno, mientras <em>algo aberrante</em> que flota en el aire le engulle sin dejar de sonreírle.</li>\n<li>También sueña con una mujer morena que le mira fijamente y le pide que la ayude. Mientras se abraza a él, le susurra al oído: <em>«sácame de aquí, te lo suplico»</em>.</li>\n<li>Tiene el cuerpo lleno de extraños sarpullidos. Al parecer había algo tóxico en la casa, aunque los médicos digan que es producto de la ansiedad. Se rasca sin parar.</li>\n</ul>\n<h3>Bob y Helena Taranowski</h3>\n<p>@UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.e2e397e74adefb4c]{Bob} y @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.ad1bfc84264610f4]{Helena Taranowski} son los dueños de la panadería de Brewster, familia de los Taranowski de Arkham. El negocio es muy rentable, porque además de pan venden de todo, hasta whisky, aunque no permiten que se beba dentro y venden las botellas envueltas en una bolsa de papel. La tienda es como un pequeño almacén, así que están ligeramente enemistados con el señor Osgood. Helena está en cama desde que pasaron una semana en la casa de Gedney: al enfermar repentinamente, aquejada de terribles pesadillas y jaquecas, pidió por favor a su marido que la abandonaran cuanto antes.</p>\n<p>Helena cuenta pesadillas semejantes a las de Edgar. Lleva guantes; si se le pregunta, Bob confiesa que los lleva para impedir que se rasque. Bajo las sábanas tiene el cuerpo lacerado de arañazos y hematomas, producidos por sus uñas (@coc7.sanloss[sanMin:1,sanMax:1D3,sanReason:el cuerpo de Helena]{COR 1/1D3}).</p>\n<p>Con un éxito en @coc7.check[subtype:skill,name:i.skill.persuade]{Persuasión}, Helena confiesa que se sentía mejor cuanto más lejos se encontraba del suelo. Se alojaron en la planta alta, en una de las habitaciones pequeñas. El dormitorio grande olía mal. Por la noche se oían lamentos o extraños cánticos; Helena está convencida de que esa voz llegaba por los conductos de la calefacción. Conserva una @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.42c4cdea8f92a19f]{llave}, pero no sabe qué puerta abre: se la entrega a los investigadores si superan una tirada de @coc7.check[subtype:skill,name:i.skill.credit-rating]{Crédito}.</p>\n<p>Escena de ambientación: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.f2fec9125f1e0952]{el despacho de Sommersby en Boston}.</p></article>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:como-entran",
+     "page": "Av. 53"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "413b944a8c9ead9b",
+   "name": "El orden de los acontecimientos",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>El orden de los acontecimientos</h2>\n<div class=\"mtb-tabla\"><table>\n<thead><tr><th>Fecha</th><th>Acontecimiento</th></tr></thead>\n<tbody>\n<tr><td>13 de octubre de 1692</td><td>Elizabeth Rice es quemada y ahorcada enfrente de su casa (hoy el ayuntamiento), donde ahora se levanta la iglesia. Sus cenizas se conservan en su interior.</td></tr>\n<tr><td>15 de marzo de 1915</td><td>Gedney es expulsado de la Universidad de Miskatonic (@UUID[Compendium.malos-tiempos-para-la-brujeria.ayudas.JournalEntry.a9a99a5b633e30bb]{recorte del Arkham Advertiser}, @UUID[Compendium.malos-tiempos-para-la-brujeria.ayudas.JournalEntry.a2c962a57219a383]{recorte del Pregonero}).</td></tr>\n<tr><td>20 de abril de 1915</td><td>Gedney se instala en la casa que alquila en Brewster.</td></tr>\n<tr><td>2 de mayo de 1915</td><td>Temblor de tierra en toda la ribera del Miskatonic. Caen la pared del ayuntamiento y la torre de la iglesia. Nace el pacto entre Gedney, Capwell, Osgood y Greene (@UUID[Compendium.malos-tiempos-para-la-brujeria.ayudas.JournalEntry.f703256264f8483a]{recorte del temblor}).</td></tr>\n<tr><td>10 de enero de 1916</td><td>Capwell desautoriza a Merryweather en Arkham y es nombrado alcalde de Brewster (@UUID[Compendium.malos-tiempos-para-la-brujeria.ayudas.JournalEntry.4b9353fa359f0568]{recorte}).</td></tr>\n<tr><td>15 de junio de 1916</td><td>Capwell compra el hotel a Merryweather por una miseria y le ofrece trabajo como jardinero.</td></tr>\n<tr><td>8 de enero de 1920</td><td>El hijo de Osgood se mata en un absurdo accidente de tráfico, inusual en aquella época (@UUID[Compendium.malos-tiempos-para-la-brujeria.ayudas.JournalEntry.fd542b8ae1803939]{recorte}).</td></tr>\n<tr><td>3 de febrero de 1920</td><td>Capwell cae de la nueva torre de la iglesia al inaugurar su reconstrucción. Sus huesos se hacen añicos sobre los escalones de madera. Nadie le ayuda a incorporarse hasta pasada media hora, y cuando lo intentan se le quiebra la columna (@UUID[Compendium.malos-tiempos-para-la-brujeria.ayudas.JournalEntry.47cdb8827e093fc9]{recorte}).</td></tr>\n<tr><td>23 de octubre de 1927</td><td>Desaparece la hija de Herbert Rowlandson.</td></tr>\n<tr><td>24 de octubre de 1927</td><td>Gedney intenta invocar a Nyarlathotep, pero se equivoca y atrae a un horrendo cazador, que le desfigura y se come a la niña antes de desaparecer.</td></tr>\n<tr><td>1 de noviembre de 1927</td><td>Gedney simula su huida de Brewster.</td></tr>\n<tr><td>Sábado 20 de octubre de 1928</td><td>Los investigadores se reúnen con Sommersby en Boston: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.ff72fea3122de77c]{empieza la aventura}.</td></tr>\n<tr><td>Noche del lunes 22 de octubre de 1928</td><td>Gedney empieza los cánticos a medianoche y, a la una del martes 23, invoca a Nyarlathotep una vez más (@UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.2703aaf19d6ed270]{la invocación}).</td></tr>\n</tbody>\n</table></div></article>"
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:cronologia",
+     "page": "Av. 59"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "4bd3d0121e21e426",
+   "name": "El factor Omega",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>El factor Omega</h2>\n<aside class=\"mtb-consejo\">\n<p>Hay una posibilidad real, que se da con frecuencia en las partidas de <em>Cthulhu</em>, que el autor llama el <em>factor Omega</em>: los investigadores deciden entrar en la casa encantada, en la guarida del ser innominable, directamente, por las bravas, sin ninguna preparación previa. No es recomendable.</p>\n<p>En este caso, los jugadores deberían hacerse una idea de lo que se pueden encontrar. Si investigan en la tienda de @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.f4edee14b3d907bc]{Osgood}, el @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.8fa2025e9e76499a.JournalEntryPage.f01f726c953633d5]{ayuntamiento} o la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.8fa2025e9e76499a.JournalEntryPage.704eda29efc760bd]{iglesia}, o si se ponen en contacto con @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.26cdd100ff36489d]{Crane} o con @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.51ec708d81a18e61]{Capwell}, puede que lleguen a tener algo: un hechizo, una manera de expulsar al monstruo, un arma mágica con la que enfrentarse al horrendo cazador o, por lo menos, algo con lo que enfrentarse a Gedney.</p>\n<p>Pero tampoco es recomendable prevenirles demasiado. Puedes aconsejarles mediante tiradas de Idea o por comentarios de los PNJ.</p>\n</aside></article>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:factor-omega",
+     "page": "Av. 62"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 100,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:journal:guia"
+  }
+ }
+}

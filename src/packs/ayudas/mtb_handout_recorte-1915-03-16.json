@@ -1,0 +1,45 @@
+{
+ "_id": "a9a99a5b633e30bb",
+ "name": "Arkham Advertiser, 16 de marzo de 1915",
+ "pages": [
+  {
+   "_id": "e061ec5b3f84f7ad",
+   "name": "Recorte",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-recorte\"><p class=\"mtb-cabecera\">Arkham Advertiser</p><p class=\"mtb-fecha\">16 de marzo de 1915</p><h2>Discusión acalorada en la Universidad de Miskatonic</h2><p>Parte del profesorado y antiguos alumnos protagonizaron una acalorada discusión ayer tarde tras la expulsión, sin motivos aparentes, del profesor Charles Gedney, de la Facultad de Medicina. Al parecer, el rectorado de la prestigiosa universidad tomó la decisión sin justificar la expulsión de ninguna manera, o por lo menos no lo hizo públicamente. Según informadores cercanos a esta redacción, los motivos reales podrían dañar la imagen de la universidad y se ha optado por no hacerlos públicos. La conducta del doctor Gedney siempre ha sido intachable, por lo que resulta asombrosa una decisión tan repentina. Sus alumnos rechazaron desde un principio la posibilidad de que algo escandaloso, o algo perjudicial para la universidad o para el pueblo de Arkham, pudiera partir de una persona como Gedney. Sin embargo, el decano de la Facultad de Medicina, el señor Chester Armwright, confesó que «algunos hechos es mejor no divulgarlos», y que «ciertas conductas perjudican el buen nombre de nuestra ciudad, y su mero conocimiento puede dañar seriamente el bien común».</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 700,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:recorte-1915-03-16",
+   "page": "Av. 69"
+  }
+ }
+}

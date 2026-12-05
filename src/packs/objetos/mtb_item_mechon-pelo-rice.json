@@ -1,0 +1,25 @@
+{
+ "_id": "b6831ef8a15f28ed",
+ "name": "Mechón de pelo de Elizabeth Rice",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>En una cajita de porcelana bajo la almohada del dormitorio de Gedney: uno de los tesoros de la habitación secreta.</p>",
+   "keeper": "<p>Quien lo toca gana 5 de POD y, mientras lo tenga en contacto, parte de la sabiduría de la bruja pasa a su mente: aciertan sin tirar las deducciones sobre lo que ella pudiera saber (Mitos de Cthulhu 40 %, Ciencias ocultas 80 %, conocimiento de su época 90 %).</p>"
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:mechon-pelo-rice",
+   "page": "Av. 65"
+  }
+ },
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/objetos/item-mechon-pelo-rice.webp"
+}

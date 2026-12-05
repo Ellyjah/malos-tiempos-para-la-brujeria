@@ -1,0 +1,434 @@
+{
+ "_id": "d2a8b8380d302365",
+ "name": "Reverendo Slocum",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-reverendo-slocum.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 80
+   },
+   "con": {
+    "value": 50
+   },
+   "siz": {
+    "value": 85
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 50
+   },
+   "int": {
+    "value": 85
+   },
+   "pow": {
+    "value": 85
+   },
+   "edu": {
+    "value": 85
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 80,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "",
+   "occupation": "Reverendo de la iglesia de St. Michael"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Un metro noventa, corpulento, calvo y de mirada penetrante. Bajo la sotana lleva dos revólveres cargados y un cuchillo.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Vio el cielo teñirse de rojo sobre la casa de Gedney la noche de la primera invocación y fue testigo de la caída del alcalde. Defiende las cenizas de la bruja: deja verlas, nunca manipularlas. Si lo convencen, ayuda; el lunes intentará matar a todos los del pacto si nadie lo impide (Av. 57, 61, 67).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "54cc53389fc84008",
+   "name": "Armas de fuego (Arma corta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Arma corta",
+    "specialization": "Armas de fuego",
+    "base": "20",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-handgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "4e7ada3111aa1ff0",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 40,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "926ddd161f81a970",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "021d12321594c5ea",
+   "name": "Lengua ((Otra) Latín)",
+   "type": "skill",
+   "system": {
+    "skillName": "(Otra) Latín",
+    "specialization": "Lengua",
+    "base": "1",
+    "adjustments": {
+     "base": 0,
+     "personal": 50,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true,
+     "special": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.language-other-latin",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "0a8448cee44cfcfe",
+   "name": "Perder el control",
+   "type": "skill",
+   "system": {
+    "skillName": "Perder el control",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 33,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-perder-el-control",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "6056193cf5724827",
+   "name": "Psicología",
+   "type": "skill",
+   "system": {
+    "skillName": "Psicología",
+    "specialization": "",
+    "base": "10",
+    "adjustments": {
+     "base": 0,
+     "personal": 80,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.psychology",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "bdea6e8577128e14",
+   "name": "Revólver del calibre .32 (lleva dos)",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Arma corta",
+      "id": "54cc53389fc84008"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "15",
+      "damage": "1D8"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": "3",
+     "burst": null
+    },
+    "bullets": 6,
+    "malfunction": 100,
+    "properties": {
+     "rngd": true,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": false,
+     "impl": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Revólver corriente de los años veinte (MG 431). Lo llevan Tommy Widden, Alexander Corey y el reverendo Slocum (dos, bajo la sotana).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/guns/gun-pistol-flintlock.webp"
+  },
+  {
+   "_id": "443831036f8508af",
+   "name": "Cuchillo mediano",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "4e7ada3111aa1ff0"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D4+2"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "bullets": null,
+    "malfunction": null,
+    "properties": {
+     "rngd": false,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": true,
+     "impl": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>El cuchillo que el reverendo Slocum lleva bajo la sotana (cuchillo mediano, MG 430).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/daggers/knife-engraved-black.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Reverendo Slocum",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-reverendo-slocum.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:reverendo-slocum",
+   "page": "Av. 57"
+  }
+ }
+}

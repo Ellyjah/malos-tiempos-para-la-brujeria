@@ -1,0 +1,47 @@
+{
+ "_id": "69ae3768339798a5",
+ "name": "Rice aparece en sueños",
+ "pages": [
+  {
+   "_id": "7e87f96411f0385b",
+   "name": "La aparición",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "image",
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/handouts/rice-suenos.webp",
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 100,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:rice-suenos",
+   "page": "Av. 52"
+  }
+ }
+}

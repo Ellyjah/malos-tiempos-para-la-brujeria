@@ -1,0 +1,25 @@
+{
+ "_id": "2452def96c32ff46",
+ "name": "Urna con las cenizas de Elizabeth Rice",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>Jarrón de cobre con una tapa como de tetera, sellada con una pasta roja endurecida parecida al lacre. Está en una vitrina de la capilla de la iglesia de St. Michael, con un papel en latín pegado en la base.</p>",
+   "keeper": "<p>Si alguien rompe el sello fuera de la iglesia, la bruja vuelve en 1D4 asaltos. Slocum nunca permitirá que se la lleven.</p>"
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:urna-cenizas-rice",
+   "page": "Av. 67"
+  }
+ },
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/objetos/item-urna-cenizas-rice.webp"
+}

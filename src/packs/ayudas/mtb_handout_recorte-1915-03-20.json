@@ -1,0 +1,45 @@
+{
+ "_id": "a2c962a57219a383",
+ "name": "El Pregonero de la Universidad de Miskatonic, 20 de marzo de 1915",
+ "pages": [
+  {
+   "_id": "a24ab16576701a15",
+   "name": "Recorte",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-recorte\"><p class=\"mtb-cabecera\">El Pregonero de la Universidad de Miskatonic</p><p class=\"mtb-fecha\">20 de marzo de 1915</p><h2>Todos con el viejo Gedney</h2><p>Asombrados asistimos el pasado día 15 a la desagradable expulsión del viejo Gedney, nuestro amado profesor de medicina general. Cualquier cosa que haya motivado esta decisión no la justifica, en su radical descortesía. Charles Gedney era uno más de nuestra fraternal universidad. Sí, yo le vi mirar el vuelo de una falda al pasar a su lado, pero, ¿no demuestra eso que es humano? ¿No somos todos, después de todo, hombres? Además, amigos, hay que reconocer que el viejo Gedney prefería a los muertos más que a los vivos, y que solo con los muertos se propasaba, por el bien de la ciencia. Vosotros, estudiantes, sabéis de lo que os estoy hablando… para hacer una tortilla hay que romper los huevos. ¿O no? Si a Gedney le gustaba jugar con las tortillas, ¿es eso tan grave?</p><p class=\"mtb-firma\">Howey Penobscott</p><p class=\"mtb-anuncio\">Conferencia de Ciencias<br>por el Dr. Hugo Junkers<br>21 de marzo · Aula Magna</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 800,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:recorte-1915-03-20",
+   "page": "Av. 69"
+  }
+ }
+}

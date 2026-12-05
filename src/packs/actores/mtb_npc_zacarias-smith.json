@@ -1,0 +1,71 @@
+{
+ "_id": "6b4af1b2cdb1715e",
+ "name": "Zacarías Smith",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-zacarias-smith.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Geólogo jubilado"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Antiguo amigo y hoy enemigo irreconciliable de Joshua Gibbons.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Culpa al acordeón de Joshua de la muerte de su mujer; le roba y quema el correo. Ayuda a quien hable mal de su vecino. Conoce perfectamente las cuevas del valle del Miskatonic (Av. 58).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Zacarías Smith",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-zacarias-smith.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:zacarias-smith",
+   "page": "Av. 58"
+  }
+ }
+}

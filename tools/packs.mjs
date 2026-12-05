@@ -42,7 +42,7 @@ const EMBEDDED = {
   regions: 'Region', behaviors: 'RegionBehavior', templates: 'MeasuredTemplate', tiles: 'Tile', walls: 'Wall'
 };
 const FOLDERS = '_folders.json';
-const STATS = {coreVersion: '13.351', systemId: 'CoC7', systemVersion: '8.15'};
+const STATS = {coreVersion: '13.351', systemId: 'CoC7', systemVersion: '9.2'};
 const ID = /^[A-Za-z0-9]{16}$/;
 const KEY = /^mtb:[a-z0-9-]+:[a-z0-9-]+(:[a-z0-9-]+)*$/;
 

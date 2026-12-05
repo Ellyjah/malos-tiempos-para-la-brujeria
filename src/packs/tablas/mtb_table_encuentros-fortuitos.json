@@ -1,0 +1,79 @@
+{
+ "_id": "8d96c0958849d82c",
+ "name": "Encuentros fortuitos en Brewster",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Se tira 1D4 y se mira la columna de la franja del día. Evita a quien los investigadores ya hayan visto en ese lugar.</p>",
+ "formula": "1d4",
+ "replacement": true,
+ "displayRoll": true,
+ "results": [
+  {
+   "_id": "ce9b9f2149af295b",
+   "type": "text",
+   "range": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "name": "Capwell · Corey · David Chase",
+   "description": "<p><strong>Mañana:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.51ec708d81a18e61]{Capwell}. <strong>Tarde:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a17c6f30163ae491]{Corey}. <strong>Noche:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a16168e6bd01800b]{David Chase}.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "1734d106f9472a83",
+   "type": "text",
+   "range": [
+    2,
+    2
+   ],
+   "weight": 1,
+   "name": "Sandy Chase · el reverendo Slocum · Jimmy Greene",
+   "description": "<p><strong>Mañana:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.75256c6a7c9f9c60]{Sandy Chase}. <strong>Tarde:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d2a8b8380d302365]{el reverendo Slocum}. <strong>Noche:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.11bb7febc98c9837]{Jimmy Greene}.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "e59be79449f0b077",
+   "type": "text",
+   "range": [
+    3,
+    3
+   ],
+   "weight": 1,
+   "name": "David Putnam · Herbert Rowlandson · Keith Morrison",
+   "description": "<p><strong>Mañana:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.3a3532ca6cbced00]{David Putnam}. <strong>Tarde:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.edd35dfe437f1da4]{Herbert Rowlandson}. <strong>Noche:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.a0665c8f810b54d9]{Keith Morrison}.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "89a6eb49a679cda2",
+   "type": "text",
+   "range": [
+    4,
+    4
+   ],
+   "weight": 1,
+   "name": "Carol Tripplet-Smith · Clark Tillinghast · Mr. Osgood",
+   "description": "<p><strong>Mañana:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.aea3314cbfbcff75]{Carol Tripplet-Smith}. <strong>Tarde:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.fe3339bd996d2c56]{Clark Tillinghast}. <strong>Noche:</strong> @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.f4edee14b3d907bc]{Mr. Osgood}.</p>",
+   "img": "icons/svg/d20-black.svg",
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:table:encuentros-fortuitos",
+   "page": "Av. 59"
+  }
+ }
+}

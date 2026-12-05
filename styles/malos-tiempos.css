@@ -1,7 +1,11 @@
 /* Malos tiempos para la brujería — estilos de los journals.
    Todo queda limitado a las clases del módulo (.mtb-*): no toca la interfaz ni el sistema.
    .mtb-page      contenedor de cada página de journal (T07)
-   .mtb-adaptado  recuadro «Texto adaptado» (decisión D5): fondo ligeramente distinto del de la página */
+   .mtb-adaptado  recuadro «Texto adaptado» (decisión D5): fondo ligeramente distinto del de la página
+   .mtb-externo, .mtb-consejo, .mtb-conversion  recuadros «Material externo», «Consejo para el Guardián» y «Conversión a 7ª»
+   .mtb-tabla     contenedor de tabla con desplazamiento horizontal
+   .mtb-img       marca de ilustración (vacía hasta F8: no se muestra)
+   .mtb-ayuda     página de una ayuda de juego (T10); .mtb-recorte, recorte de prensa recompuesto (D10) */
 
 .mtb-page {
   line-height: 1.45;
@@ -16,6 +20,41 @@
   background: rgba(150, 110, 60, 0.12);
 }
 
+.mtb-page aside.mtb-externo,
+.mtb-page aside.mtb-consejo,
+.mtb-page aside.mtb-conversion {
+  margin: 1em 0;
+  padding: 0.6em 0.9em;
+  border: 1px solid rgba(60, 60, 60, 0.35);
+  border-left: 4px solid rgba(74, 59, 107, 0.7);
+  border-radius: 3px;
+  background: rgba(74, 59, 107, 0.07);
+}
+
+.mtb-page aside.mtb-externo::before,
+.mtb-page aside.mtb-consejo::before,
+.mtb-page aside.mtb-conversion::before {
+  display: block;
+  margin-bottom: 0.3em;
+  font-size: 0.85em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
+
+.mtb-page aside.mtb-externo::before { content: "Material externo"; }
+.mtb-page aside.mtb-consejo::before { content: "Consejo para el Guardián"; }
+.mtb-page aside.mtb-conversion::before { content: "Conversión a 7ª"; }
+
+.mtb-page .mtb-tabla {
+  overflow-x: auto;
+}
+
+.mtb-page p.mtb-img:empty {
+  display: none;
+}
+
 .mtb-page aside.mtb-adaptado::before {
   content: "Texto adaptado";
   display: block;
@@ -25,4 +64,73 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   opacity: 0.8;
+}
+
+.mtb-page.mtb-ayuda {
+  max-width: 40em;
+  margin: 0 auto;
+}
+
+.mtb-page .mtb-recorte {
+  margin: 1em auto;
+  padding: 1em 1.3em;
+  max-width: 34em;
+  border: 1px solid rgba(60, 45, 25, 0.5);
+  box-shadow: 2px 3px 6px rgba(0, 0, 0, 0.35);
+  background: #efe6d2;
+  color: #2b2418;
+  font-family: Georgia, "Times New Roman", serif;
+  text-align: justify;
+}
+
+.mtb-page .mtb-recorte .mtb-cabecera {
+  margin: 0;
+  font-size: 1.35em;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-bottom: 3px double rgba(43, 36, 24, 0.7);
+}
+
+.mtb-page .mtb-recorte .mtb-fecha {
+  margin: 0.2em 0 0.8em;
+  font-size: 0.85em;
+  font-style: italic;
+  text-align: center;
+}
+
+.mtb-page .mtb-recorte h2 {
+  margin: 0 0 0.5em;
+  border: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1.25em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.mtb-page .mtb-recorte .mtb-firma {
+  text-align: right;
+  font-weight: bold;
+}
+
+.mtb-page .mtb-recorte .mtb-anuncio {
+  margin-top: 1em;
+  padding: 0.4em;
+  border: 1px solid rgba(43, 36, 24, 0.6);
+  text-align: center;
+  font-size: 0.9em;
+}
+
+.mtb-page .mtb-escrito {
+  margin: 1em auto;
+  padding: 1em 1.3em;
+  max-width: 30em;
+  border: 1px solid rgba(60, 45, 25, 0.5);
+  background: #ece2c8;
+  color: #2b2418;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  text-align: center;
 }

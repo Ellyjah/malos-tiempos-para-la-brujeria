@@ -1,0 +1,71 @@
+{
+ "_id": "fe3339bd996d2c56",
+ "name": "Clark Tillinghast",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-clark-tillinghast.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Dueño de Comidas Tillinghast"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Pequeño, calvo y excesivamente perfumado; en la cocina le llaman «la Mofeta».</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Pretende a Abigail Norton y le regala una flor cada día (Av. 59).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Clark Tillinghast",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-clark-tillinghast.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:clark-tillinghast",
+   "page": "Av. 59"
+  }
+ }
+}

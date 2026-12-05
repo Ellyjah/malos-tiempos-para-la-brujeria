@@ -1,0 +1,242 @@
+{
+ "_id": "2c734d2bcff709a6",
+ "name": "La casa Gedney",
+ "pages": [
+  {
+   "_id": "0526044db9b1a758",
+   "name": "La casa Gedney",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>La casa Gedney</h2>\n<p class=\"mtb-img\" data-key=\"mtb:illustration:casa-gedney\"></p>\n<p>Los alrededores de la casa están descuidados: la hierba está sin podar y el viento ha tirado parte de la verja de entrada. Las columnas que flanquean la puerta principal han perdido la pintura, y la madera está hinchada por la humedad. Al lado está la casa de los Callender: si los investigadores hacen mucho ruido, hay un 40 % de posibilidades de que salgan los niños a verlos. Todas las ventanas están cubiertas con tablones de madera, salvo algunas de la planta alta, que siguen libres.</p>\n<p>Si dan una vuelta a la casa para inspeccionarla, encontrarán una segunda puerta en la pared oeste. Está cerrada: para forzarla hace falta vencer en una tirada enfrentada de @coc7.check[subtype:characteristic,name:str]{FUE} contra 75. La llave que tienen (@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.ac1b3f65fdac7350]{las llaves de Sommersby}) solo abre la puerta principal. En el jardín, junto a la pared oeste, hay una trampilla de doble batiente en el suelo, cerrada con un candado; conduce al pasillo del sótano.</p>\n<p>Dentro: la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.db2890626f9fb4fd]{planta baja}, la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.10a7b5f30fc92b59]{planta alta}, el @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.490e2bce119ffae8]{sótano} y, bajo él, la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.0477e14ec7796f48]{cueva}.</p>\n<p>Escena de ambientación: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.2804ac1f00e38ac1]{la casa Gedney}.</p></article>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:casa-gedney",
+     "page": "Av. 62"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "db2890626f9fb4fd",
+   "name": "Planta baja",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Planta baja</h2>\n<p>Nada más entrar, un fuerte olor a cerrado invade la nariz de los investigadores. La casa está a oscuras y las ventanas, cerradas con tablones. Si no han traído linternas tendrán que arreglárselas con la luz que se cuela por las rendijas: las tiradas que dependan de la vista llevan un dado de penalización. El suelo está húmedo y las alfombras, empapadas.</p>\n<p>Al lado de las escaleras hay una pila de piedras que parecen arrastradas hasta allí. En la alfombra se distingue un rastro de tierra (@coc7.check[subtype:skill,name:i.skill.spot-hidden]{Descubrir}). Una tirada de @coc7.check[subtype:skill,name:i.skill.science-biology]{Ciencia (Biología)} o de @coc7.check[subtype:skill,name:i.skill.natural-world]{Naturaleza} permite identificar una especie de líquido baboso, como de caracol, mezclado con la tierra. Con una tirada de @coc7.check[subtype:skill,name:i.skill.track]{Rastrear}, el investigador puede hacerse una idea del camino que siguen las marcas: bajan al sótano, algunas suben al dormitorio principal de la planta alta y otras terminan en la puerta de servicio de la izquierda (donde Greene deja la comida). El mobiliario es clásico, una imitación decimonónica barata de muebles victorianos, sin demasiado valor (@coc7.check[subtype:skill,name:i.skill.history]{Historia}).</p>\n<p>El hall se prolonga hacia el norte en una gran escalera que sube a la planta alta. A la derecha están las escaleras que bajan al sótano. A la izquierda, una pequeña puerta de servicio, cerrada por dentro, da al jardín.</p>\n<h3>1. Despacho</h3>\n<p>Dos grandes estanterías con libros que no compró Gedney: probablemente fueran de Sommersby y de sus familiares (@coc7.check[subtype:skill,name:i.skill.library-use]{Buscar libros}). Hay una @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.8efbfdff10eaa9e9]{enciclopedia de Historia natural} a la que alguien ha arrancado las ilustraciones (están enmarcadas en las paredes del pasillo de la planta alta). Sobre la mesa hay una @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.ce7b1a2090c03b63]{revista con un artículo sobre Houdini} señalado con la esquina de la página doblada, y una novela de Arthur Conan Doyle (<em>El mundo perdido</em>) con algunos párrafos subrayados. Los cajones están vacíos, salvo uno que guarda una @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.d667bda9338445af]{caja con veinte cartuchos de escopeta}.</p>\n<p>Con una tirada de @coc7.check[subtype:skill,name:i.skill.spot-hidden]{Descubrir} encuentran en el escritorio un @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.3721794dee06ff01]{cortaplumas de plata} con mango en forma de pata de cabra que perteneció a Elizabeth Rice. Solo por eso suma +1D4 al daño si se usa como arma. Está encantado, así que puede herir a criaturas inmunes al daño físico.</p>\n<h3>2. Comedor</h3>\n<p>Una enorme mesa de roble macizo con ocho sillas de respaldo de cuero negro. En el centro del techo, una terrible humedad ha desprendido grandes trozos de escayola sobre la mesa, estropeando el barniz y llenando la madera de un moho negruzco y pestilente. Las paredes están decoradas con grandes cuadros de cacería y dos retratos familiares. Uno parece de un militar de barba negra y cejas pobladas. El otro es de una mujer, @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.e4a87a3a3a962b2c]{Agatha Sommersby}, pintado en 1873: el parecido con el Sommersby que conocen los investigadores es asombroso. El cuadro tiene como fondo el hall. Con una tirada de @coc7.check[subtype:skill,name:i.skill.spot-hidden]{Descubrir}, los investigadores ven, en una de las paredes de ese hall pintado, este mismo cuadro, y en él otro repetido minúsculo en el que Agatha sonríe de una manera perversa. El efecto es inquietante.</p>\n<h3>3. Salón de verano</h3>\n<p>Hay más luz, porque los tablones de las ventanas se han desprendido en parte. Las cortinas traslúcidas se mueven con el viento que entra por un cristal roto, y el frío es sobrecogedor. Las paredes están repletas de trofeos de caza: ciervos, un enorme alce, jabalíes y la cabeza de un bisonte sobre una chimenea falsa, decorativa. Con una tirada de @coc7.check[subtype:skill,name:i.skill.listen]{Escuchar} se oyen ruidos bajo la madera, probablemente de ratas. Con otra de @coc7.check[subtype:skill,name:i.skill.track]{Rastrear} se pueden seguir sus excrementos hasta un agujero en la pared. Si los investigadores se agachan y acercan la oreja (si se atreven), oirán algo lejano que parece una canción o un cántico (@coc7.sanloss[sanMin:0,sanMax:1D3,sanReason:el cántico bajo la casa]{COR 0/1D3}).</p>\n<h3>4. Pasillo</h3>\n<p>En la pared sur hay una puerta pequeña, cerrada (@coc7.check[subtype:skill,name:i.skill.locksmith]{Cerrajería}). La @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.42c4cdea8f92a19f]{llave que tenía la señora Taranowski} es de esta puerta. Detrás hay una habitación bajo la escalera, con los escalones descendiendo hasta el suelo. Está llena de trastos viejos (una extraña máquina para desgranar mazorcas de maíz, totalmente oxidada), herramientas de jardinería, leña y montones de revistas atadas con cuerdas: ejemplares de <em>National Geographic</em>, periódicos antiguos y números del <em>Berliner Zeitung</em> de 1900. Apoyada en una pared hay una @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.990ccb67c0a90fb3]{escopeta Iver Johnson de un solo cañón}, cargada. Se distingue claramente que uno de los escalones está roto.</p>\n<h3>5. Biblioteca</h3>\n<p>Las paredes están cubiertas de estanterías de roble que llegan hasta el techo; la altura es tal que hay una escalera corredera. En el centro, un viejo sofá Chester de cuero negro al que le falta una pata. Cuando entran los investigadores, un gato sale corriendo. Con una tirada de @coc7.check[subtype:skill,name:i.skill.library-use]{Buscar libros} encuentran, entre cientos de libros de medicina del siglo pasado, de religión (sobre todo libros de oración) y periódicos encuadernados:</p>\n<ul>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.94f48a4a835eca55]{J. Malgras (ed.), <em>Les pionniers du spiritisme en France</em>}: Allan Kardec y sus seguidores, brujería y supercherías superfluas.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.9930ede9836d4655]{A. Borgnis, <em>Au milieu des esprits</em>}: casos de estafas espiritistas de los últimos veinte años. Se cita a la señorita Jenkin.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.daf0d010a98bb3df]{Ernesto Bazzano, <em>La supervivencia humana</em>}: condiciones de posibilidad de una existencia inmortal desde el punto de vista emanatista.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.17814f490f6f897d]{Oesterreich, <em>Los poseídos</em>}: casos de posesión demoníaca en Francia durante el siglo XIX.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.5e3e6de0badb14f8]{C. Flammarion, <em>Les forces naturelles inconnues</em>}: ceroscopia, capnomancia, axiomancia, alectomancia y otras ciencias metapsíquicas.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.9cf90d7be036e82d]{J. Buckhardt, <em>Tabula Smaragdina</em>}: el significado oculto de la Tabla Esmeralda y la tumba de Hermes Trimegisto.</li>\n<li>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.80cee3252cbe443c]{Charles Imbassahy, <em>Los comentarios al quinto libro críptico de Hsan</em>}: ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.4debdee803dd65e3]{El quinto libro críptico}.</li>\n</ul>\n<p>Plano: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.a0ae7f9b708e9a48]{planta baja de la casa Gedney}.</p></article>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:location:casa-hall",
+     "page": "Av. 63–64"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "4debdee803dd65e3",
+   "name": "El quinto libro críptico",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>El quinto libro críptico</h2>\n<p class=\"mtb-img\" data-key=\"mtb:illustration:libro-hsan\"></p>\n<p>@UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.80cee3252cbe443c]{<em>Los comentarios al quinto libro críptico de Hsan</em>}, de Charles Imbassahy (Madrid, 1910), es un estudio comparativo de la versión inglesa de los siete libros crípticos de Hsan de 1893 (la versión de Waite) con un fragmento de una copia china del siglo IV del quinto libro. Contiene los hechizos @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.b8fae767e565f0b7]{Contactar con un perro de Tíndalos}, @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.4058a1af5772e014]{Crear portal a Hali} y @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.c43d04218bc0266b]{Resurrección}.</p>\n<p>Charles Imbassahy (Nueva Delhi, 1840) fue un famoso teósofo inglés, discípulo de Madame Blavatsky, nacido en la India. Redactó en un principio parte de los capítulos introductorios a la magia oculta de la cultura india de <em>Isis desvelada</em> (1877). Se trasladó a Londres en 1880 y vivió allí hasta su muerte, en 1911.</p>\n<p>Cuestiones tratadas: las dimensiones espacio-temporales, la cuestión de los perros de Tíndalos, la existencia o no de profundos en la costa de China, sus posibles contactos con los indígenas y la llamada droga liao.</p>\n<h3>Dimensiones espacio-temporales</h3>\n<p>Existen portales multidimensionales que permiten al hombre acceder a diferentes tiempos y espacios. Hay referencias a viajes a Aldebarán, el «gigante rojo anaranjado» de la constelación de Tauro, la decimotercera estrella más brillante del firmamento. A cincuenta años luz, Aldebarán está en la misma dirección que las Híades, aunque mucho más cerca. La versión inglesa de Waite habla de un planeta oscuro que gira alrededor de la estrella, donde vive un dios «primigenio» llamado Hastur, <em>Aquel cuyo nombre no debe ser pronunciado</em>, prisionero en el lago oscuro de Hali. La versión china comenta que en las proximidades se alza la misteriosa ciudad de Carcosa, pero Hsan el Más Grande desconfía de su existencia.</p>\n<h3>Los perros de Tíndalos</h3>\n<p>Son criaturas míticas. Hsan, el místico chino del siglo II a. C., considera que sí existen, que habitan en los ángulos del tiempo y que pueden conocerse a través de sueños o pesadillas. Cuando uno ve a un @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.2d6085766a644351]{perro de Tíndalos}, puede que también le vea él. Si esto ocurre, el perro no parará hasta acabar con su víctima, atravesando miles de mundos inconcebibles. Hay soluciones para escapar de ellos. Aparecen por los ángulos, por las oquedades, por las fisuras, por las grietas entre ángulos, por las quebradas, por las rupturas geométricas. Por lo tanto, deberían evitarse los objetos y lugares quebrados por ángulos. Las conclusiones evidentes de esta críptica verdad no deberían depender de una tirada (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.2703aaf19d6ed270]{¿Existe alguna salida?}).</p>\n<h3>Los profundos en la costa de China</h3>\n<p>El texto de R'lyeh indica que los profundos viajaron con Cthulhu y su semilla desde Xoth, pero Hsan especula con que los profundos sean los auténticos habitantes originales de la Tierra, y los hombres una aberración genética provocada artificialmente por unos alienígenas en busca de mano de obra barata. El fragmento chino habla de una colonia cercana a la costa de Shanghái que estableció contacto con humanos hace más de mil años. Según Hsan, las joyas que los profundos regalaron a los pescadores están ocultas en el tesoro imperial chino. La versión inglesa sitúa la colonia en el sur, cerca de lo que hoy es Hong Kong.</p>\n<h3>La droga liao</h3>\n<p>Según Hsan el Más Grande, la @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.2264be694d9ff79a]{droga liao} multiplica la capacidad de percepción hasta un nivel en el que la mentira desaparece: nada puede ser velado, todo es puro, todo es limpio, todo es verdad. Durante 1D6 horas, quien la ingiere sabe todo lo que piensan las personas a las que mira a los ojos, y su INT sube a 90.</p>\n<p>El exceso en su consumo puede provocar un curioso fenómeno. Los pensamientos que el drogadicto rechaza como errores, mentiras o aberraciones no desaparecen al negarlos: permanecen en una parte del cerebro, almacenándose y creciendo, ocultos para el consciente. Este segundo cerebro oscuro llega a rebelarse un día, atacando y usurpando el lugar de su enemigo. Cuando pasa el efecto, el drogadicto hace una tirada de @coc7.check[subtype:characteristic,name:pow,difficulty:++]{POD} (Extrema). Si la falla, actúa de manera contraria a sus deseos durante 1D6 asaltos: si quiere a alguien, le odiará; si aborrece a alguien, deseará poseerlo ardientemente.</p></article>"
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:quinto-libro",
+     "page": "Av. 64"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "10a7b5f30fc92b59",
+   "name": "Planta alta",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Planta alta</h2>\n<h3>6. Pasillo norte</h3>\n<p>Las ventanas no tienen tablones, así que la visibilidad es total. La alfombra roja ha perdido parte de su color por la humedad. El papel pintado cuelga a jirones y la escayola del techo se ha desprendido en varias zonas, donde las goteras son casi chorros intermitentes de agua negra. Los cuadros de las paredes están torcidos o caídos en el suelo; la mayoría son retratos (y las láminas arrancadas de la enciclopedia del despacho). En el centro del pasillo hay un gran cuadro de la misma casa, que se ve desde el piso de abajo. En una de las ventanas del cuadro, el investigador avezado descubrirá una figura que observa algo en la distancia. En la mano lleva una rosa.</p>\n<h3>7 a 10. Dormitorios</h3>\n<p>Todos tienen su cama con dosel, su armario y un cuarto de baño pequeño, añadido después de construirse la casa. Cada uno lleva un papel pintado de un tono distinto, aunque el dibujo es el mismo. No hay nada reseñable en ellos, aunque con una tirada de @coc7.check[subtype:skill,name:i.skill.listen]{Escuchar} se oyen los cánticos y lamentos a través de las cañerías del agua caliente y la calefacción.</p>\n<h3>11. Dormitorio de Gedney</h3>\n<p>La cama está deshecha, y sobre las mantas desordenadas se ve un hueco dejado por algo que pesa mucho y que no parece humano: es la huella que deja el viejo Gedney al acostarse. Las sábanas y las mantas están ennegrecidas por una suciedad pegajosa y pestilente. El hedor es insoportable: los investigadores deben superar una tirada de @coc7.check[subtype:characteristic,name:con]{CON} o se desmayan por el olor durante 1D4 asaltos.</p>\n<p>Si los investigadores tocan la @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.3b6735f629f0736b]{mucosidad}, enferman de picor en 1D8 asaltos. Se les pueden aplicar @coc7.check[subtype:skill,name:i.skill.first-aid]{Primeros auxilios} o, si a alguien se le ocurre, lavar inmediatamente con agua la zona afectada, lo que alivia los efectos.</p>\n<aside class=\"mtb-conversion\"><p>La mucosidad es un veneno (POT 15 en la aventura). En 7ª: tirada de CON; si falla, la víctima pierde 1D2+1 PV por turno hasta que la traten con Primeros auxilios o lavando la zona con agua.</p></aside>\n<p>Bajo la almohada hay una cajita de porcelana con uno de los tesoros que Gedney se agenció en la habitación secreta: un @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.b6831ef8a15f28ed]{mechón de pelo de la bruja Rice}. Quien lo toque gana 5 puntos de POD, y parte de la sabiduría de Rice pasa a su mente mientras esté en contacto con el mechón: el Guardián le da sin tirar las respuestas que pudiera saber la bruja. La bruja tiene Mitos de Cthulhu 40 %, Ciencias ocultas 80 % y un conocimiento de su momento histórico del 90 %.</p>\n<p>Plano: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.5dcfb65095d1c123]{planta alta de la casa Gedney}.</p></article>"
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:location:casa-6-pasillo-norte",
+     "page": "Av. 65"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "490e2bce119ffae8",
+   "name": "Sótano",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Sótano</h2>\n<p>Las escaleras que bajan desde el hall están infestadas por el olor pútrido de Gedney y por la presencia del horrendo cazador. Los investigadores tienen que hacer una tirada de @coc7.check[subtype:characteristic,name:con]{CON} cada 1D20 turnos: las dos primeras son Normales; la tercera y la cuarta, @coc7.check[subtype:characteristic,name:con,difficulty:+]{Difíciles}; y a partir de la quinta, @coc7.check[subtype:characteristic,name:con,difficulty:++]{Extremas}. Si fallan, caen desmayados y, mientras tanto, sufren picores.</p>\n<p>Las escaleras y el suelo son de piedra, y el frío se intensifica. El suelo está encharcado de un barro que no se desprende de los zapatos. Al pie de las escaleras el techo es muy bajo: los personajes de TAM 75 o más andan encorvados. No hay electricidad.</p>\n<h3>Cocina</h3>\n<p>Los muebles son de madera y se han combado por la humedad. Las puertas de los armarios están atrancadas (@coc7.check[subtype:characteristic,name:str]{FUE}) y las bisagras, oxidadas. Hay todo tipo de utensilios de cocina (grandes cuchillos, un machete) y, sobre la mesa, restos de comida de hace un año o más.</p>\n<p>Si consiguen abrir un armario, les saltan encima 1D6 @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.57ba48d77e1dc7a2]{ratas purulentas}: animales más grandes de lo normal, como gatos, sin pelo a causa de la enfermedad y con la piel infestada de eccemas sanguinolentos. Los investigadores mordidos tienen un 25 % de posibilidades de enfermar; en ese caso sufren lo mismo que quien toca la mucosidad de la cama de Gedney (ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.10a7b5f30fc92b59]{planta alta}).</p>\n<aside class=\"mtb-conversion\"><p>El MG no tiene una rata suelta: las 1D6 ratas actúan como una camada (MG 366), con Combatir y Abrumar. El veneno de la enfermedad se resuelve como el de la mucosidad: tirada de CON; si falla, 1D2+1 PV por turno hasta que la traten.</p></aside>\n<h3>Trastero-almacén</h3>\n<p>La puerta está cerrada y hay que empujarla para abrirla: tirada enfrentada de @coc7.check[subtype:characteristic,name:str]{FUE} contra 60. Dentro hay un almacén de leña lleno de cucarachas y un montón de novelas policíacas y de amor amontonadas en una esquina: las sacó el propio Gedney de la biblioteca, porque necesitaba espacio para sus libros de medicina y ocultismo.</p>\n<p>Al fondo hay un armario negro, también cerrado, con un espejo en una de sus puertas. En las manillas hay líquido viscoso (@coc7.check[subtype:skill,name:i.skill.spot-hidden]{Descubrir}), porque Gedney las manipula a menudo; si a alguien se le ocurre usar un pañuelo, se abre sin problemas. El armario está lleno de ropa de mujer, de la inquilina anterior a Gedney. El fondo es falso (@coc7.check[subtype:skill,name:i.skill.spot-hidden]{Descubrir}), y una tirada de @coc7.check[subtype:skill,name:i.skill.listen]{Escuchar} les advierte de que van por buen camino.</p>\n<p>Al otro lado hay un agujero: se han retirado las piedras de la pared (las del hall) y se ha excavado la tierra. Para bajar por el agujero sin caerse hace falta una tirada de @coc7.check[subtype:characteristic,name:dex]{DES}. Si los investigadores bajan juntos, el que falle arrastra a los que estén más abajo. La caída hace 1D6 de daño. El agujero lleva a la @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.2c734d2bcff709a6.JournalEntryPage.0477e14ec7796f48]{cueva}.</p>\n<p>Plano: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.c463220339c7aba1]{sótano de la casa Gedney}.</p></article>"
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:location:casa-sotano-cocina",
+     "page": "Av. 65"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "0477e14ec7796f48",
+   "name": "La cueva",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>La cueva</h2>\n<p>Si los investigadores bajan a la cueva, se encuentran en una caverna natural esculpida por la erosión del cauce subterráneo de un afluente del Miskatonic. El río tiene unos tres metros de profundidad y la corriente es fuerte. El altar es de piedra natural y está flanqueado por columnas de estalactitas.</p>\n<p>Lo que ocurre aquí: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.6020479a929ba888]{el ritual} y @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.2703aaf19d6ed270]{la invocación}.</p>\n<p>Plano: @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.cda81ce092bdf2be.JournalEntryPage.5e598cca26f4de28]{la cueva}.</p></article>"
+   },
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:cueva",
+     "page": "Av. 66"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "cf2376f93066cfa7",
+   "name": "Charles Gedney, monstruo",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Charles Gedney, monstruo</h2>\n<p>Si los investigadores tienen la dudosa suerte de ver a @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.16fa180df4d3d168]{Gedney}, se encontrarán con un ser irreconocible como humano (@coc7.sanloss[sanMin:1,sanMax:1D6,sanReason:ver a Gedney]{COR 1/1D6}). Los mordiscos del horrendo cazador lo desfiguraron por completo. Además, su sola presencia ha llenado de enfermedad y maldad el sótano y parte de la casa. Si los desgraciados inquilinos, que permanecieron allí solo unas noches, se vieron torturados por un picor insoportable y deformados por sarpullidos, hematomas y costras, qué decir de Gedney, que ha vivido un año entero en esa atmósfera enrarecida.</p>\n<p>Las pústulas y purulencias le han crecido por todo el cuerpo, y en algunos puntos, como la cabeza y la espalda, ha desarrollado una morfología especial: parecen nuevos miembros, extensiones anormales de su organismo, como bocas sanguinolentas o larvas-tentáculo que se mueven como si tuvieran vida propia. Su cara ha desaparecido, sustituida por una costra negra con un único agujero por el que ve y se alimenta. Las manos tienen unas enormes uñas negras y retorcidas, con las que coge la comida y la acerca al agujero.</p>\n<p>Ya no puede andar, pero ha aprendido a arrastrarse con gran rapidez, lo que le asemeja cada vez más a un insecto o una babosa. Ha perdido una pierna, que le sirvió de alimento durante un breve tiempo. A cambio, bajo los harapos macilentos tiene una especie de garra inexplicable, mutación generada por el contacto químico con el horrendo cazador. Cuando el @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.343d796885e90e09]{horrendo cazador} surja del agujero dimensional no le atacará: no lo considera algo ajeno, o sencillamente no le interesa como víctima.</p>\n<p>Sus hechizos son @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.296908e8ded29900]{Convocar/Atar a un horrendo cazador} e @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.a07ddae1e5de7161]{Inducir el pánico}. Cómo actúa durante el ritual: ver @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.c1458c0b0169c51f.JournalEntryPage.6020479a929ba888]{¿Cómo actuará Gedney?}.</p></article>"
+   },
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:gedney-monstruo",
+     "page": "Av. 62"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 400,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:journal:casa-gedney"
+  }
+ }
+}

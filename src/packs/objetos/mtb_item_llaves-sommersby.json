@@ -1,0 +1,25 @@
+{
+ "_id": "ac1b3f65fdac7350",
+ "name": "Llaves de Sommersby",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>El juego de llaves que Sommersby entrega a los investigadores. Solo abre la puerta principal de la casa Gedney.</p>",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:llaves-sommersby",
+   "page": "Av. 53, 62"
+  }
+ },
+ "img": "icons/sundries/misc/key-ring-gold.webp"
+}

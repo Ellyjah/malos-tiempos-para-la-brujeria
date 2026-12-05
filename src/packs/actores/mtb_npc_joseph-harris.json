@@ -1,0 +1,71 @@
+{
+ "_id": "a271dc87e38156a4",
+ "name": "Joseph Harris",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-joseph-harris.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Director de la Caja de ahorros del valle del Miskatonic"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Exageradamente amanerado y muy escrupuloso con los buenos modales. Su pasión son las matemáticas.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Solo habla con quien supere una tirada de Crédito, y nunca de sucesos luctuosos. Si un investigador le supera en Matemáticas y le gana una tirada enfrentada de INT, hará todo lo que pueda por él. Sabe de las reuniones en casa de Mary Jenkin y de las «reuniones de trabajo» de Capwell en el Merryweather (Av. 55).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Joseph Harris",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-joseph-harris.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:joseph-harris",
+   "page": "Av. 55"
+  }
+ }
+}

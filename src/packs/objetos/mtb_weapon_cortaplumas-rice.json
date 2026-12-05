@@ -1,0 +1,65 @@
+{
+ "_id": "3721794dee06ff01",
+ "name": "Cortaplumas de Elizabeth Rice",
+ "type": "weapon",
+ "system": {
+  "skill": {
+   "main": {
+    "name": "Pelea",
+    "id": ""
+   },
+   "alternativ": {
+    "name": "",
+    "id": ""
+   }
+  },
+  "range": {
+   "normal": {
+    "value": "",
+    "damage": "1D4+1D4"
+   },
+   "long": {
+    "value": "",
+    "damage": ""
+   },
+   "extreme": {
+    "value": "",
+    "damage": ""
+   }
+  },
+  "usesPerRound": {
+   "normal": "1",
+   "max": null,
+   "burst": null
+  },
+  "bullets": null,
+  "malfunction": null,
+  "properties": {
+   "rngd": false,
+   "shotgun": false,
+   "dbrl": false,
+   "addb": true,
+   "impl": true,
+   "mnvr": false
+  },
+  "description": {
+   "value": "<p>Cortaplumas de plata con el mango en forma de pata de cabra. Perteneció a Elizabeth Rice; está en el escritorio del despacho de la casa Gedney (Descubrir).</p>",
+   "special": "",
+   "keeper": "<p>Está encantado: hace +1D4 de daño y sirve contra criaturas inmunes al daño físico.</p>"
+  }
+ },
+ "effects": [],
+ "folder": "0f0dbc2d8dd99726",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:weapon:cortaplumas-rice",
+   "page": "Av. 63"
+  }
+ },
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/objetos/weapon-cortaplumas-rice.webp"
+}

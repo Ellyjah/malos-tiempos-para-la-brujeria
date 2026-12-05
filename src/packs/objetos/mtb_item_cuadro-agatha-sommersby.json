@@ -1,0 +1,25 @@
+{
+ "_id": "e4a87a3a3a962b2c",
+ "name": "Retrato de Agatha Sommersby",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>Retrato de 1873 en el comedor de la casa Gedney. El parecido con Richard Sommersby es asombroso. El cuadro tiene como fondo el hall; en una de sus paredes está pintado el mismo cuadro y, dentro de él, otro minúsculo en el que Agatha sonríe de una manera perversa (Descubrir).</p>",
+   "keeper": ""
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:cuadro-agatha-sommersby",
+   "page": "Av. 63"
+  }
+ },
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/objetos/item-cuadro-agatha-sommersby.webp"
+}

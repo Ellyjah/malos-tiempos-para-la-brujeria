@@ -1,0 +1,25 @@
+{
+ "_id": "c3f2b1972fcdf5c0",
+ "name": "Droga plutónica",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>Botellita de licor con adornos de cobre en la base, llena de una pasta amarillenta reseca y cuarteada. Capwell la robó de la habitación secreta y la olvidó en su mesita de noche.</p>",
+   "keeper": "<p>Los vapores han llevado la mente de Capwell, en sueños, miles de millones de años atrás, hasta un perro de Tíndalos que ahora lo persigue a través del tiempo.</p>"
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:droga-plutonica",
+   "page": "Av. 54"
+  }
+ },
+ "img": "icons/consumables/potions/bottle-conical-corked-yellow.webp"
+}

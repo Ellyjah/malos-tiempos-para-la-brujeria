@@ -1,0 +1,45 @@
+{
+ "_id": "c4886d5de9b8e375",
+ "name": "Registro de la familia Rice",
+ "pages": [
+  {
+   "_id": "21e0f7cd00ee0fd1",
+   "name": "El registro",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-escrito\"><p>Registro de nacimientos y defunciones de Brewster, 1670–1810.</p><p><strong>Familia Rice</strong></p><p>Elizabeth Rice. Fallecida el 13 de octubre de 1692: quemada y ahorcada enfrente de su casa.</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 600,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:ficha-familia-rice",
+   "page": "Av. 67"
+  }
+ }
+}

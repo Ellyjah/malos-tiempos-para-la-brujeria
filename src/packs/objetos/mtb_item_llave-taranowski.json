@@ -1,0 +1,25 @@
+{
+ "_id": "42c4cdea8f92a19f",
+ "name": "Llave de Helena Taranowski",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>Helena la conserva sin saber qué puerta abre. Abre la puertecita del pasillo de la planta baja de la casa Gedney, la del cuarto bajo la escalera.</p>",
+   "keeper": "<p>Helena se la da a los investigadores con un éxito de Crédito.</p>"
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:llave-taranowski",
+   "page": "Av. 53, 63"
+  }
+ },
+ "img": "icons/sundries/misc/key-brass.webp"
+}

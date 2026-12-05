@@ -1,0 +1,66 @@
+[
+ {
+  "_id": "ab9874159129b125",
+  "name": "Tomos",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:objetos-tomos"
+   }
+  }
+ },
+ {
+  "_id": "f4ed002ffbee5383",
+  "name": "Hechizos",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:objetos-hechizos"
+   }
+  }
+ },
+ {
+  "_id": "0f0dbc2d8dd99726",
+  "name": "Armas",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:objetos-armas"
+   }
+  }
+ },
+ {
+  "_id": "8b65f699bcca39ed",
+  "name": "Objetos",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 400000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:objetos-varios"
+   }
+  }
+ }
+]

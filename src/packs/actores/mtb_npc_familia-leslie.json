@@ -1,0 +1,71 @@
+{
+ "_id": "2ca24a13835b91d9",
+ "name": "Jennie y Colin Leslie",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-familia-leslie.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Jennie y Colin Leslie"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Matrimonio pacato y cotilla.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Tienen encerrado día y noche a su hijo Timmy en un cobertizo tras la casa; de noche se le oye gritar. Con Charlatanería cuentan cualquier cosa sobre los vecinos (Av. 55).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Jennie y Colin Leslie",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-familia-leslie.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:familia-leslie",
+   "page": "Av. 55"
+  }
+ }
+}

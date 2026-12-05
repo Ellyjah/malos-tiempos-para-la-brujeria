@@ -1,0 +1,71 @@
+{
+ "_id": "d3d4bdf070dcead4",
+ "name": "Familia Wheeler",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-familia-wheeler.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Granjeros"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Familia decepcionantemente normal, con cinco hijos.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Greene intentará raptar a su hija pequeña el domingo por la noche (Av. 56, 60).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Familia Wheeler",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-familia-wheeler.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:familia-wheeler",
+   "page": "Av. 56, 60"
+  }
+ }
+}

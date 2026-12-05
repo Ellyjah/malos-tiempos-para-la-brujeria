@@ -1,0 +1,82 @@
+{
+ "_id": "a68f465e08375aa3",
+ "name": "Elizabeth Rice",
+ "pages": [
+  {
+   "_id": "4e9fffaeb3b55a68",
+   "name": "La vieja bruja Elizabeth Rice",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>La vieja bruja Elizabeth Rice</h2>\n<p>Si los investigadores rompen el sello de la @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.2452def96c32ff46]{urna} fuera de la iglesia, la ceniza va formando una figura etérea que en 1D4 asaltos se vuelve algo físico ante ellos. Ver a la @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.d973ca7cdd0cf21f]{bruja Rice} cuesta @coc7.sanloss[sanMin:1D3,sanMax:1D6,sanReason:ver a la bruja Rice]{COR 1D3/1D6}. La bruja ataca a los investigadores si se quedan ahí esperando como pasmarotes a ver qué ocurre.</p>\n<p>Sin embargo, si abren el sello de las cenizas delante del @UUID[Compendium.malos-tiempos-para-la-brujeria.actores.Actor.343d796885e90e09]{horrendo cazador}, la bruja lo destruye o lo devuelve a su mundo. El Guardián decide si esa conclusión vale una tirada de Idea. En cualquier caso, no es un final feliz: han evitado el mal del horrendo cazador, pero también han liberado un mal mayor, la bruja Rice, libre en la tierra para hacer el mal. La bruja se esfuma en 1D6 asaltos, tiempo en el que pueden entablar un diálogo con ella.</p>\n<p>Sus hechizos son @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.74fbb6f1b3adfefc]{Contactar con Nyarlathotep}, @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.7067a45713afe762]{Hechizo mortal} y @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.22e91aa5b96dc245]{Explosión mental}.</p>\n<h3>Amigos de una bruja</h3>\n<p>Si los investigadores superan tiradas de @coc7.check[subtype:skill,name:i.skill.credit-rating]{Crédito}, o vencen en una tirada enfrentada de @coc7.check[subtype:characteristic,name:pow]{POD} contra la de la bruja, apoyadas por sus conocimientos de la época o del entorno de la bruja, esta los considera brujos aliados (después de todo, la han liberado de su encierro) y los ayuda a introducirse en el mundo de los Mitos. Puede hablarles de libros, de magos y de conocimientos ocultos que interesen para una próxima partida. Puede darles pistas para encontrar tesoros escondidos por ella o por Keziah Mason, o hablarles de Arkham y sus sectas diabólicas. Puede enseñarles a invocar dioses o a contactar con ella misma en otros momentos, como ayuda para futuras partidas.</p>\n<p>Los investigadores deben ser especialmente educados con ella. En ningún momento deben llamarla bruja, o desaparecerá al instante y pasará de posible aliada a terrible enemiga. En cualquier caso, sus apariciones no duran más de 1D6 asaltos, así que los investigadores tienen que tener muy claro qué decir en ese momento crucial.</p></article>"
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:rice",
+     "page": "Av. 68"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  },
+  {
+   "_id": "0efbabdb8809d8c0",
+   "name": "Posibles continuaciones",
+   "type": "text",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page\"><h2>Posibles continuaciones</h2>\n<p class=\"mtb-img\" data-key=\"mtb:illustration:investigadores-coche\"></p>\n<p>La continuación más lógica puede derivarse de los conocimientos adquiridos. De entrada, están los libros de la casa Gedney, el @UUID[Compendium.malos-tiempos-para-la-brujeria.objetos.Item.161b92bfabe4dbd2]{diario de la bruja} y los volúmenes mágicos de Gedney. Por otro lado, si los investigadores contactan con @UUID[Compendium.malos-tiempos-para-la-brujeria.diario-guardian.JournalEntry.a68f465e08375aa3.JournalEntryPage.4e9fffaeb3b55a68]{Elizabeth Rice}, esta podría tentarlos con el lado oscuro, más fácil y más rápido para llegar al Poder Absoluto, como todos sabemos.</p>\n<p>En ese sentido, lo más adecuado sería empujar las investigaciones de los jugadores hacia el cónclave secreto de Arkham, dirigido por Keziah Mason. Una posibilidad interesante sería que los investigadores fundaran un nuevo cónclave diabólico en Brewster. Rice es amiga y enemiga de Mason a partes iguales: las dos adoran al mismo dios, y por eso pueden tener una enemistad basada en los celos. Del mismo modo que Keziah Mason lucha maquiavélicamente contra el cónclave de Maine, un tercer cónclave puede entrar en la batalla por el control del espacio y del tiempo.</p>\n<p>Siempre, claro está, que los investigadores accedan a participar en los rituales macabros de Rice y a realizar con más éxito que el pobre Gedney su invocación al Hombre de Negro. Quizá estén dispuestos a luchar por los favores del dios y regalarle su alma a través del «beso de la vergüenza». Rice puede ser terriblemente generosa con los investigadores que la ayuden a formar un nuevo enclave diabólico, y en el pueblo no faltan PNJ que se mostrarían receptivos a esta terrible alternativa. Todo depende de la habilidad de los investigadores para sobrevivir al mundo de horror que se les plantea, y de la maldad del Guardián que dirija esa perversa segunda parte.</p></article>"
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:section:continuaciones",
+     "page": "Av. 68"
+    }
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "category": null
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 500,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:journal:rice"
+  }
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "_id": "a87b8635d515a94e",
+ "name": "Familia Watts",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-familia-watts.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Granjeros"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Cascarrabias, enjutos y reservados, pero sin maldad.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Sus hijos apuntan con escopetas a quien entre en su propiedad. Una de sus vacas tiene un cuerno de más (Av. 58).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "187686f19325f534",
+   "name": "Armas de fuego (Fusil/Escopeta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Fusil/Escopeta",
+    "specialization": "Armas de fuego",
+    "base": "25",
+    "adjustments": {
+     "base": 25,
+     "personal": 0,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-rifle-shotgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "2c32c0c9f5257605",
+   "name": "Escopetas de los hijos (calibre 12)",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Fusil/Escopeta",
+      "id": "187686f19325f534"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "10",
+      "damage": "4D6"
+     },
+     "long": {
+      "value": "20",
+      "damage": "2D6"
+     },
+     "extreme": {
+      "value": "50",
+      "damage": "1D6"
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "bullets": 1,
+    "malfunction": 100,
+    "properties": {
+     "rngd": true,
+     "shotgun": true,
+     "dbrl": false,
+     "addb": false,
+     "impl": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Escopetas de caza con que los hijos de los Watts apuntan a quien entra en su propiedad (Av. 58).</p>",
+     "special": "",
+     "keeper": "<p>El MG no trae la escopeta de un cañón: se usan las cifras de la del calibre 12 de dos cañones (MG 432) con un solo disparo.</p><p>La aventura solo menciona el arma: la habilidad está en su valor base del MG.</p>"
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/guns/gun-wood.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Familia Watts",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-familia-watts.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:familia-watts",
+   "page": "Av. 58"
+  }
+ }
+}

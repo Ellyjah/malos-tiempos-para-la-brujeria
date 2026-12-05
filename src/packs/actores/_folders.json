@@ -1,0 +1,50 @@
+[
+ {
+  "_id": "95ddb48704453e27",
+  "name": "Brewster",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:actores-brewster"
+   }
+  }
+ },
+ {
+  "_id": "6ecaf91eb8aad0f9",
+  "name": "Arkham y Boston",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:actores-arkham-boston"
+   }
+  }
+ },
+ {
+  "_id": "60b98b34db7a00aa",
+  "name": "Criaturas",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+   "malos-tiempos-source": {
+    "module": "malos-tiempos-para-la-brujeria",
+    "key": "mtb:folder:actores-criaturas"
+   }
+  }
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "_id": "3b6735f629f0736b",
+ "name": "Mucosidad de Gedney",
+ "type": "item",
+ "system": {
+  "description": {
+   "value": "<p>Suciedad pegajosa y pestilente que empapa las sábanas del dormitorio de Gedney y las manillas del armario del trastero.</p>",
+   "keeper": "<p>Quien la toca enferma de picor en 1D8 asaltos: tirada de CON; si falla, pierde 1D2+1 PV por turno hasta que lo traten (Primeros auxilios, o lavar enseguida la zona con agua).</p>"
+  }
+ },
+ "effects": [],
+ "folder": "8b65f699bcca39ed",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:item:mucosidad-gedney",
+   "page": "Av. 65"
+  }
+ },
+ "img": "icons/creatures/slimes/slime-movement-dripping-pseudopods-green.webp"
+}

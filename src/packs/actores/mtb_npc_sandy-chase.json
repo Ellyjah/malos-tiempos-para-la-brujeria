@@ -1,0 +1,254 @@
+{
+ "_id": "75256c6a7c9f9c60",
+ "name": "Sandy Chase",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-sandy-chase.webp",
+ "system": {
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "auto": false
+   }
+  },
+  "infos": {
+   "occupation": "Trabaja por las mañanas en un bufete de abogados de Arkham"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Hermano mayor de David. Suda copiosamente y tiene la mirada de Peter Lorre en <em>M</em>.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Esquizofrénico crónico peligrosísimo: mató a sus padres y los enterró detrás de su casa. Sueña que una mujer morena lo arrastra a la iglesia. Si le preguntan por sus pesadillas, ríe nervioso e intenta matar al preguntón al menor descuido. Lleva un revólver y una navaja larga. Nunca haría daño a su hermano. El domingo por la tarde intenta sacar las cenizas de la iglesia (Av. 57, 60).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "3ef6b91156314344",
+   "name": "Armas de fuego (Arma corta)",
+   "type": "skill",
+   "system": {
+    "skillName": "Arma corta",
+    "specialization": "Armas de fuego",
+    "base": "20",
+    "adjustments": {
+     "base": 20,
+     "personal": 0,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "firearm": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.firearms-handgun",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "399e8b5c02349e0e",
+   "name": "Revólver del calibre .32",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Arma corta",
+      "id": "3ef6b91156314344"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "15",
+      "damage": "1D8"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": "3",
+     "burst": null
+    },
+    "bullets": 6,
+    "malfunction": 100,
+    "properties": {
+     "rngd": true,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": false,
+     "impl": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>Revólver corriente de los años veinte (MG 431). Lo llevan Tommy Widden, Alexander Corey y el reverendo Slocum (dos, bajo la sotana).</p>",
+     "special": "",
+     "keeper": "<p>La aventura solo menciona el arma: la habilidad está en su valor base del MG.</p>"
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/guns/gun-pistol-flintlock.webp"
+  },
+  {
+   "_id": "6114afe07ce60702",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 25,
+     "personal": 0,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "7a1bf1bbe2f0737a",
+   "name": "Navaja larga (cuchillo mediano)",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "6114afe07ce60702"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D4+2"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "bullets": null,
+    "malfunction": null,
+    "properties": {
+     "rngd": false,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": true,
+     "impl": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>El cuchillo que el reverendo Slocum lleva bajo la sotana (cuchillo mediano, MG 430).</p>",
+     "special": "",
+     "keeper": "<p>La aventura solo menciona el arma: la habilidad está en su valor base del MG.</p>"
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/daggers/knife-engraved-black.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Sandy Chase",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-sandy-chase.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:sandy-chase",
+   "page": "Av. 57, 60"
+  }
+ }
+}

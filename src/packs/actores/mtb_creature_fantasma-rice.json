@@ -1,0 +1,95 @@
+{
+ "_id": "75697e4c38c909aa",
+ "name": "Fantasma de Elizabeth Rice",
+ "type": "creature",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/creature-fantasma-rice.webp",
+ "system": {
+  "characteristics": {
+   "int": {
+    "value": 90
+   },
+   "pow": {
+    "value": 90
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": false
+   },
+   "mp": {
+    "auto": false
+   },
+   "db": {
+    "auto": false
+   },
+   "build": {
+    "auto": false
+   },
+   "mov": {
+    "value": null,
+    "auto": false
+   },
+   "san": {
+    "value": 0,
+    "max": 0,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1",
+   "sanLoss": {
+    "checkPassed": "1",
+    "checkFailled": "1D8"
+   }
+  },
+  "infos": {
+   "occupation": ""
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>El fantasma de Elizabeth Rice, corporeizado a partir del ectoplasma de Mary Jenkin.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Ataca al más cercano: sus garras estrangulan mientras le absorbe el alma en un beso mortal (Av. 60). Ataque (POD contra POD): en cada ataque, tirada enfrentada de POD (MG 359). Si la víctima pierde, pierde 3D10 POD permanentes (fantasma poderoso, MG 359; equivale al 1d6×5 por asalto de la aventura). Si vence la víctima, el fantasma pierde 2D10 POD. MG 358: los fantasmas solo tienen INT y POD, y los crea el Guardián.</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Fantasma de Elizabeth Rice",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-fantasma-rice.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "60b98b34db7a00aa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:creature:fantasma-rice",
+   "page": "Av. 60"
+  }
+ }
+}

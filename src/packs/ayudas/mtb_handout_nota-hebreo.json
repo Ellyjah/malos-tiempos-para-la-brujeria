@@ -1,0 +1,73 @@
+{
+ "_id": "d978fdb54ae27232",
+ "name": "Papel del coche abandonado",
+ "pages": [
+  {
+   "_id": "d59b4ce5cdc2ed0f",
+   "name": "El papel",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "image",
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/handouts/nota-hebreo.webp",
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   }
+  },
+  {
+   "_id": "bd816133f7f9763d",
+   "name": "Traducción",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "text",
+   "src": null,
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<article class=\"mtb-page mtb-ayuda\"><div class=\"mtb-escrito\"><p>Un papel pisado y roto, con sangre y barro. Los signos son hebreo:</p><p>«No hay paz en la puerta. Al otro lado, el Dios oscuro nos espera».</p></div></article>"
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 200,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:nota-hebreo",
+   "page": "Av. 54"
+  }
+ }
+}

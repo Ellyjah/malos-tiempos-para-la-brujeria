@@ -1,0 +1,47 @@
+{
+ "_id": "7a9c024350a7a217",
+ "name": "Hoja arrancada",
+ "pages": [
+  {
+   "_id": "544fef58b7cfee47",
+   "name": "La hoja",
+   "title": {
+    "show": false,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "system": {},
+   "category": null,
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "type": "image",
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/handouts/hoja-arrancada-diario.webp",
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1,
+    "content": ""
+   }
+  }
+ ],
+ "categories": [],
+ "folder": null,
+ "sort": 500,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:handout:hoja-arrancada-diario",
+   "page": "Av. 67"
+  }
+ }
+}

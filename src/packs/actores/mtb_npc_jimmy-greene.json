@@ -1,0 +1,342 @@
+{
+ "_id": "11bb7febc98c9837",
+ "name": "Jimmy Greene",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-jimmy-greene.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 60
+   },
+   "con": {
+    "value": 35
+   },
+   "siz": {
+    "value": 35
+   },
+   "dex": {
+    "value": 35
+   },
+   "app": {
+    "value": 35
+   },
+   "int": {
+    "value": 30
+   },
+   "pow": {
+    "value": 40
+   },
+   "edu": {
+    "value": 40
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 5,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "",
+   "occupation": "Granjero, el loco «oficial» del pueblo"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Loco de atar con aspecto tranquilo; cree ser terriblemente noble y honrado.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Alimenta a Gedney a diario a las ocho, en la puerta de atrás de la casa. Por defecto niega saber nada de Gedney; con Charlatanería cuenta lo del ayuntamiento, nombres incluidos, y que Gedney sigue en casa. El dinero lo cierra en banda; enfurecido, ataca con su navaja. Gedney espera que le consiga un niño para el ritual (Av. 52, 57, 60).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "b6eb3e581725d576",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 80,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "8a6d16385b6e6ade",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 17,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "78678cfd7c18eb2c",
+   "name": "Oler en la distancia",
+   "type": "skill",
+   "system": {
+    "skillName": "Oler en la distancia",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-oler-en-la-distancia",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "556c98526d9b904f",
+   "name": "Parecer inofensivo",
+   "type": "skill",
+   "system": {
+    "skillName": "Parecer inofensivo",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 40,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-parecer-inofensivo",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "02a427812f4611b4",
+   "name": "Reírse sin sentido",
+   "type": "skill",
+   "system": {
+    "skillName": "Reírse sin sentido",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 45,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-reirse-sin-sentido",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "bf72a14b0e67d4ea",
+   "name": "Navaja de campo",
+   "type": "weapon",
+   "system": {
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "b6eb3e581725d576"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    },
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D4"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "bullets": null,
+    "malfunction": null,
+    "properties": {
+     "rngd": false,
+     "shotgun": false,
+     "dbrl": false,
+     "addb": true,
+     "impl": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "<p>La navaja de Jimmy Greene (cuchillo pequeño, MG 430).</p>",
+     "special": "",
+     "keeper": ""
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/weapons/daggers/knife-green.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Jimmy Greene",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-jimmy-greene.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:jimmy-greene",
+   "page": "Av. 57"
+  }
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "_id": "d53bd840994b340f",
+ "name": "Abraham Lawson",
+ "type": "npc",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/npc-abraham-lawson.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 85
+   },
+   "con": {
+    "value": 75
+   },
+   "siz": {
+    "value": 90
+   },
+   "dex": {
+    "value": 75
+   },
+   "app": {
+    "value": 45
+   },
+   "int": {
+    "value": 35
+   },
+   "pow": {
+    "value": 45
+   },
+   "edu": {
+    "value": 45
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 45,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "1"
+  },
+  "infos": {
+   "age": "",
+   "occupation": "Exboxeador"
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>Terriblemente fuerte, abatido por la derrota de Jack Dempsey ante Tunney el mes pasado.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Si los investigadores comparten su dolor por el combate, será su esclavo más fiel; si apoyan a Tunney, los ignora. No sabe nada de lo que pasa en el pueblo. Su único amigo es el reverendo Slocum, que le enseñó a pelear. En combate intenta una presa y luego estrangula (Av. 55).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "4eda0b4a25863bb5",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 60,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "feb2c5a9ff08d760",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 37,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "116faecfa8a5cc40",
+   "name": "Puñetazo",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D3"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": true,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "4eda0b4a25863bb5"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/skills/melee/unarmed-punch-fist.webp"
+  },
+  {
+   "_id": "3728c16a93f38248",
+   "name": "Estrangular (tras una presa)",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D8"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": true
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "4eda0b4a25863bb5"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Abraham Lawson",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/npc-abraham-lawson.webp",
+   "fit": "contain"
+  },
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "95ddb48704453e27",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:npc:abraham-lawson",
+   "page": "Av. 55"
+  }
+ }
+}

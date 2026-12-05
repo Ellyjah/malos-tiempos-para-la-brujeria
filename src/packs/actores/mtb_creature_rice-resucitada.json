@@ -1,0 +1,586 @@
+{
+ "_id": "d973ca7cdd0cf21f",
+ "name": "Elizabeth Rice, resucitada",
+ "type": "creature",
+ "img": "modules/malos-tiempos-para-la-brujeria/assets/retratos/creature-rice-resucitada.webp",
+ "system": {
+  "characteristics": {
+   "str": {
+    "value": 80
+   },
+   "con": {
+    "value": 110
+   },
+   "siz": {
+    "value": 75
+   },
+   "dex": {
+    "value": 75
+   },
+   "app": {
+    "value": 60
+   },
+   "int": {
+    "value": 90
+   },
+   "pow": {
+    "value": 90
+   },
+   "edu": {
+    "value": 80
+   }
+  },
+  "attribs": {
+   "hp": {
+    "auto": true
+   },
+   "mp": {
+    "auto": true
+   },
+   "db": {
+    "auto": true
+   },
+   "build": {
+    "auto": true
+   },
+   "mov": {
+    "value": 8,
+    "auto": false
+   },
+   "san": {
+    "value": 0,
+    "max": 99,
+    "auto": false
+   },
+   "armor": {
+    "value": 0
+   }
+  },
+  "special": {
+   "attacksPerRound": "2 (garras y mordisco)",
+   "sanLoss": {
+    "checkPassed": "1D3",
+    "checkFailled": "1D6"
+   }
+  },
+  "infos": {
+   "age": "",
+   "occupation": ""
+  },
+  "biography": {
+   "personalDescription": {
+    "value": "<p>La bruja Elizabeth Rice, vuelta a la vida desde sus cenizas.</p>"
+   }
+  },
+  "description": {
+   "keeper": "<p>Si se rompe el sello de la urna fuera de la iglesia, en 1D4 asaltos es algo físico; ataca a quien se quede mirando. Delante del horrendo cazador, lo destruye o lo devuelve a su mundo. Se esfuma en 1D6 asaltos. Con Crédito o POD enfrentado, y sin llamarla nunca bruja, puede tratarlos como aliados (Av. 68).</p>"
+  },
+  "flags": {
+   "locked": true,
+   "displayFormula": false
+  }
+ },
+ "items": [
+  {
+   "_id": "4e48be31c6b4e96a",
+   "name": "Aterrorizar con su sonrisa",
+   "type": "skill",
+   "system": {
+    "skillName": "Aterrorizar con su sonrisa",
+    "specialization": "",
+    "base": "",
+    "adjustments": {
+     "base": 0,
+     "personal": 45,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.mtb-aterrorizar-con-su-sonrisa",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "40e8bfce8ad90166",
+   "name": "Charlatanería",
+   "type": "skill",
+   "system": {
+    "skillName": "Charlatanería",
+    "specialization": "",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 30,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fast-talk",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "5aeb9b4b922980a9",
+   "name": "Ciencias ocultas",
+   "type": "skill",
+   "system": {
+    "skillName": "Ciencias ocultas",
+    "specialization": "",
+    "base": "5",
+    "adjustments": {
+     "base": 0,
+     "personal": 80,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.occult",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "143266883e8d421f",
+   "name": "Combatir (Pelea)",
+   "type": "skill",
+   "system": {
+    "skillName": "Pelea",
+    "specialization": "Combatir",
+    "base": "25",
+    "adjustments": {
+     "base": 0,
+     "personal": 50,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "special": true,
+     "combat": true,
+     "fighting": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.fighting-brawl",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "b29f5838e7c0221f",
+   "name": "Esquivar",
+   "type": "skill",
+   "system": {
+    "skillName": "Esquivar",
+    "specialization": "",
+    "base": "1/2*@DEX",
+    "adjustments": {
+     "base": 0,
+     "personal": 37,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "combat": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.dodge",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "e80b70ac48a2cca5",
+   "name": "Mitos de Cthulhu",
+   "type": "skill",
+   "system": {
+    "skillName": "Mitos de Cthulhu",
+    "specialization": "",
+    "base": "0",
+    "adjustments": {
+     "base": 0,
+     "personal": 40,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "noxpgain": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.cthulhu-mythos",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "346cddd4d6856d47",
+   "name": "Persuasión",
+   "type": "skill",
+   "system": {
+    "skillName": "Persuasión",
+    "specialization": "",
+    "base": "10",
+    "adjustments": {
+     "base": 0,
+     "personal": 80,
+     "occupation": 0,
+     "archetype": 0,
+     "experiencePackage": 0,
+     "experience": 0
+    },
+    "properties": {
+     "push": true
+    },
+    "description": {
+     "value": ""
+    }
+   },
+   "flags": {
+    "CoC7": {
+     "cocidFlag": {
+      "id": "i.skill.persuade",
+      "lang": "es",
+      "priority": 0
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0
+  },
+  {
+   "_id": "24e3ff60e94d96a8",
+   "name": "Garras",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "2D4"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "143266883e8d421f"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/claws/claw-hooked-curved.webp"
+  },
+  {
+   "_id": "fce2bde73af90898",
+   "name": "Mordisco",
+   "type": "weapon",
+   "system": {
+    "range": {
+     "normal": {
+      "value": "",
+      "damage": "1D10"
+     },
+     "long": {
+      "value": "",
+      "damage": ""
+     },
+     "extreme": {
+      "value": "",
+      "damage": ""
+     }
+    },
+    "usesPerRound": {
+     "normal": "1",
+     "max": null,
+     "burst": null
+    },
+    "properties": {
+     "rngd": false,
+     "addb": false,
+     "mnvr": false
+    },
+    "description": {
+     "value": "",
+     "special": "",
+     "keeper": ""
+    },
+    "skill": {
+     "main": {
+      "name": "Pelea",
+      "id": "143266883e8d421f"
+     },
+     "alternativ": {
+      "name": "",
+      "id": ""
+     }
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "img": "icons/creatures/abilities/mouth-teeth-human.webp"
+  },
+  {
+   "_id": "74fbb6f1b3adfefc",
+   "name": "Contactar con Nyarlathotep",
+   "type": "spell",
+   "system": {
+    "castingTime": "1D6+4 asaltos",
+    "costs": {
+     "hitPoints": "0",
+     "magicPoints": "0",
+     "sanity": "1D6",
+     "power": "5",
+     "others": ""
+    },
+    "description": {
+     "value": "<p>Probabilidad de contacto = mitad del POD del ejecutante. Nyarlathotep solo se manifiesta en reuniones de devotos o al ungir a un sacerdote (MG 257).</p><p><strong>Coste:</strong> 5 POD; 1D6 COR. <strong>Tiempo de lanzamiento:</strong> 1D6+4 asaltos.</p>",
+     "keeper": "<p>La copia del diario de la bruja está incompleta: le falta la hoja arrancada, que sigue en el cajón oculto de la mesa del ayuntamiento. Con el texto del diario el hechizo falla siempre. Elizabeth Rice lo conoce completo.</p>",
+     "alternativeNames": ""
+    },
+    "source": "Manual del Guardián, MG 256–257",
+    "type": {
+     "bind": false,
+     "call": false,
+     "combat": false,
+     "contact": true,
+     "dismiss": false,
+     "enchantment": false,
+     "gate": false,
+     "summon": false
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:spell:contactar-nyarlathotep",
+     "page": "Av. 62, 68",
+     "equivalentOf": "Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.HuqM5PHeIRsfb0HU"
+    }
+   },
+   "img": "icons/magic/unholy/silhouette-robe-evil-glow.webp"
+  },
+  {
+   "_id": "7067a45713afe762",
+   "name": "Hechizo mortal",
+   "type": "spell",
+   "system": {
+    "castingTime": "1D3 asaltos",
+    "costs": {
+     "hitPoints": "0",
+     "magicPoints": "24",
+     "sanity": "3D10",
+     "power": "0",
+     "others": ""
+    },
+    "description": {
+     "value": "<p>Objetivo a 10 m o menos; POD enfrentado en cada asalto de concentración. Ampollas (1D3 PV), luego 1D6 PV, y al tercer asalto arde: 1D10 PV por asalto.</p><p><strong>Coste:</strong> 24 PM; 3D10 COR. <strong>Tiempo de lanzamiento:</strong> 1D3 asaltos.</p>",
+     "keeper": "",
+     "alternativeNames": ""
+    },
+    "source": "Manual del Guardián, MG 265",
+    "type": {
+     "bind": false,
+     "call": false,
+     "combat": true,
+     "contact": false,
+     "dismiss": false,
+     "enchantment": false,
+     "gate": false,
+     "summon": false
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:spell:hechizo-mortal",
+     "page": "Av. 62, 68",
+     "equivalentOf": "Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.lL3SMGFk7ZDiM9Ov"
+    }
+   },
+   "img": "icons/magic/death/skull-humanoid-white-red.webp"
+  },
+  {
+   "_id": "22e91aa5b96dc245",
+   "name": "Explosión mental",
+   "type": "spell",
+   "system": {
+    "castingTime": "Instantáneo",
+    "costs": {
+     "hitPoints": "0",
+     "magicPoints": "10",
+     "sanity": "1D3",
+     "power": "0",
+     "others": ""
+    },
+    "description": {
+     "value": "<p>POD enfrentado; la víctima pierde 5 COR y sufre locura temporal (episodio de locura).</p><p><strong>Coste:</strong> 10 PM; 1D3 COR. <strong>Tiempo de lanzamiento:</strong> Instantáneo.</p>",
+     "keeper": "",
+     "alternativeNames": ""
+    },
+    "source": "Manual del Guardián, MG 264",
+    "type": {
+     "bind": false,
+     "call": false,
+     "combat": true,
+     "contact": false,
+     "dismiss": false,
+     "enchantment": false,
+     "gate": false,
+     "summon": false
+    }
+   },
+   "effects": [],
+   "sort": 0,
+   "flags": {
+    "malos-tiempos-source": {
+     "module": "malos-tiempos-para-la-brujeria",
+     "key": "mtb:spell:explosion-mental",
+     "page": "Av. 62, 68",
+     "equivalentOf": "Compendium.cha-coc-fvtt-en-keeperitems.en-spells.Item.5cMHIXVioP1IadsA"
+    }
+   },
+   "img": "icons/magic/perception/third-eye-blue-red.webp"
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Elizabeth Rice, resucitada",
+  "texture": {
+   "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-rice-resucitada.webp",
+   "fit": "contain"
+  },
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "attribs.hp"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ },
+ "folder": "60b98b34db7a00aa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "malos-tiempos-source": {
+   "module": "malos-tiempos-para-la-brujeria",
+   "key": "mtb:creature:rice-resucitada",
+   "page": "Av. 68"
+  }
+ }
+}
