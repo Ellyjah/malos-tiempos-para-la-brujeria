@@ -94,8 +94,6 @@
  },
  "navOrder": 500000,
  "navName": "",
- "foreground": null,
- "foregroundElevation": null,
  "thumb": "modules/malos-tiempos-para-la-brujeria/assets/escenas/thumbs/mapa-pueblo.webp",
  "initial": {
   "x": null,

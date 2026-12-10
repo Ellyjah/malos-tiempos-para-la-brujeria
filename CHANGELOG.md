@@ -1,5 +1,14 @@
 # Cambios
 
+## 1.0.1 — 2026-12-10
+
+- **Sin pistas para los jugadores.** Nada de lo que pueden llegar a ver revela lo que sus personajes aún no saben; esa información pasa a la nota del Guardián, que solo ve el Guardián.
+  - Objetos: nombres sin el propietario ni la identidad que se descubre jugando (por ejemplo, «Urna de cobre sellada», «Diario encuadernado en piel» sin autor, «Cuchillo con mango de bronce retorcido», «Retrato de una mujer (1873)»), y descripciones visibles sin ubicaciones ocultas, dueños ni deducciones.
+  - Armas: quién las lleva pasa a la nota del Guardián, también en las copias de las fichas.
+  - Tokens de tres criaturas con nombre neutro («Fantasma», «Monstruo», «Mujer resucitada»), porque sale en el chat.
+  - Ayuda «Aparición en sueños» (antes «Rice aparece en sueños»); la escena de la invocación se llama «La cueva» en la navegación.
+- **Corrección automática del mundo:** al cargar el mundo tras actualizar el módulo, el Guardián aplica una vez estos cambios a lo ya importado (objetos, copias en las fichas y en los investigadores, tokens, ayudas y escenas). Solo cambia los campos que conservan el texto anterior, así que las ediciones propias se respetan.
+
 ## 1.0.0 — 2026-12-05
 
 - Sistema objetivo CoC7 **9.2**. `module.json` declara la compatibilidad 9.2 y `flags.coc7Model: "9.0"`, para que CoC7 no incluya los compendios de este módulo en su migración. El aviso general de CoC7 aún puede aparecer por el mundo o por otros módulos. Los documentos sin `_stats` se graban con `systemVersion 9.2`.

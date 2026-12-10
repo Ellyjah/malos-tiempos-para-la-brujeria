@@ -1,11 +1,11 @@
 {
  "_id": "ac1b3f65fdac7350",
- "name": "Llaves de Sommersby",
+ "name": "Llaves de la casa Gedney",
  "type": "item",
  "system": {
   "description": {
-   "value": "<p>El juego de llaves que Sommersby entrega a los investigadores. Solo abre la puerta principal de la casa Gedney.</p>",
-   "keeper": ""
+   "value": "<p>Juego de llaves de la casa Gedney.</p>",
+   "keeper": "<p>Las entrega Sommersby a los investigadores. Solo abren la puerta principal.</p>"
   }
  },
  "effects": [],

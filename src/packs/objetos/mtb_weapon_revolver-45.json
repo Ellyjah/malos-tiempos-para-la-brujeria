@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>Revólver de Washington Brown (MG 431).</p>",
+   "value": "<p>Revólver (MG 431).</p>",
    "special": "",
-   "keeper": ""
+   "keeper": "<p>Es el revólver de Washington Brown.</p>"
   }
  },
  "effects": [],

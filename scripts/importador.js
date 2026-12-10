@@ -172,14 +172,43 @@ export class Preparacion extends HandlebarsApplicationMixin(ApplicationV2) {
 
 export function openPreparation() { if (game.user.isGM) return new Preparacion().render({ force: true }); }
 
+// Una vez por versión del módulo: corrige en lo ya importado los campos de correcciones.json ([antes, después]) que sigan con
+// el texto de antes, así no se pisa lo que haya editado el Guardián. Objetos del mundo y de los actores (también los de los
+// investigadores), copias en las fichas («<actor>/<id>»), tokens de los actores, ayudas y escenas.
+async function corregirMundo() {
+  const C = await (await fetch(`modules/${ID}/scripts/correcciones.json`)).json();
+  const key = (d) => d?.flags?.[SOURCE]?.key;
+  const fix = (d, k) => {
+    const u = {};
+    for (const [p, [a, b]] of Object.entries(C[k] ?? {})) if (foundry.utils.getProperty(d, p) === a) u[p] = b;
+    return Object.keys(u).length ? d.update(u) : null;
+  };
+  for (const d of [...game.items, ...game.journal, ...game.scenes]) await fix(d, key(d));
+  for (const a of game.actors) {
+    await fix(a, key(a));
+    for (const i of a.items) await fix(i, key(i) ?? `${key(a)}/${i.id}`);
+  }
+  for (const s of game.scenes) for (const t of s.tokens) {
+    const [a, b] = C[key(game.actors.get(t.actorId))]?.['prototypeToken.name'] ?? [];
+    if (a && t.name === a) await t.update({ name: b });
+  }
+}
+
 Hooks.once('init', () => {
   game.settings.register(ID, 'showOnStart', { name: 'Mostrar el importador al iniciar', hint: 'Abre al Guardián la ventana «Preparar Malos tiempos para la brujería» al cargar el mundo. Se desmarca al importar o al pedir que no vuelva a mostrarse, y se vuelve a marcar si se desactiva el módulo.', scope: 'world', config: true, type: Boolean, default: true });
+  game.settings.register(ID, 'corregido', { scope: 'world', config: false, type: String, default: '' });
   game.settings.registerMenu(ID, 'preparacion', { name: 'Preparar Malos tiempos para la brujería', label: 'Abrir el importador', hint: 'Elige qué partes de la aventura importar al mundo. Solo crea lo que falta.', icon: 'fas fa-book-skull', type: Preparacion, restricted: true });
 });
 
-Hooks.once('ready', () => {
+Hooks.once('ready', async () => {
   game.modules.get(ID).api = Object.freeze({ openPreparation, importAdventure, getImportStatus, parts: PARTS.map((p) => p.id) });
-  if (game.user.isGM && game.user === game.users.activeGM && game.settings.get(ID, 'showOnStart')) openPreparation();
+  if (!game.user.isGM || game.user !== game.users.activeGM) return;
+  const version = game.modules.get(ID).version;
+  if (game.settings.get(ID, 'corregido') !== version) {
+    await corregirMundo();
+    await game.settings.set(ID, 'corregido', version);
+  }
+  if (game.settings.get(ID, 'showOnStart')) openPreparation();
 });
 
 Hooks.on('renderSettings', (_app, html) => {

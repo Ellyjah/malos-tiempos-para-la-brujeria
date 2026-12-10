@@ -93,9 +93,7 @@
   }
  },
  "navOrder": 1900000,
- "navName": "",
- "foreground": null,
- "foregroundElevation": null,
+ "navName": "La cueva",
  "thumb": "modules/malos-tiempos-para-la-brujeria/assets/escenas/thumbs/cueva-invocacion.webp",
  "initial": {
   "x": null,

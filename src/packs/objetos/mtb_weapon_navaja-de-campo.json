@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>La navaja de Jimmy Greene (cuchillo pequeño, MG 430).</p>",
+   "value": "<p>Cuchillo pequeño (MG 430).</p>",
    "special": "",
-   "keeper": ""
+   "keeper": "<p>Es la navaja de Jimmy Greene.</p>"
   }
  },
  "effects": [],

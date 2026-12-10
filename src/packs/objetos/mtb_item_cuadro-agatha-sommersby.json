@@ -1,11 +1,11 @@
 {
  "_id": "e4a87a3a3a962b2c",
- "name": "Retrato de Agatha Sommersby",
+ "name": "Retrato de una mujer (1873)",
  "type": "item",
  "system": {
   "description": {
-   "value": "<p>Retrato de 1873 en el comedor de la casa Gedney. El parecido con Richard Sommersby es asombroso. El cuadro tiene como fondo el hall; en una de sus paredes está pintado el mismo cuadro y, dentro de él, otro minúsculo en el que Agatha sonríe de una manera perversa (Descubrir).</p>",
-   "keeper": ""
+   "value": "<p>Retrato de 1873 en el comedor de la casa Gedney. El parecido con Richard Sommersby es asombroso. El cuadro tiene como fondo el hall.</p>",
+   "keeper": "<p>Es Agatha Sommersby. Con una tirada de Descubrir: en una de las paredes del hall pintado está el mismo cuadro y, dentro de él, otro minúsculo en el que Agatha sonríe de una manera perversa.</p>"
   }
  },
  "effects": [],

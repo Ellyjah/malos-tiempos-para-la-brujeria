@@ -77,7 +77,7 @@
   },
   {
    "_id": "2c32c0c9f5257605",
-   "name": "Escopetas de los hijos (calibre 12)",
+   "name": "Escopetas de caza (calibre 12)",
    "type": "weapon",
    "system": {
     "skill": {
@@ -120,9 +120,9 @@
      "mnvr": false
     },
     "description": {
-     "value": "<p>Escopetas de caza con que los hijos de los Watts apuntan a quien entra en su propiedad (Av. 58).</p>",
+     "value": "<p>Escopetas de caza del calibre 12 de un solo cañón.</p>",
      "special": "",
-     "keeper": "<p>El MG no trae la escopeta de un cañón: se usan las cifras de la del calibre 12 de dos cañones (MG 432) con un solo disparo.</p><p>La aventura solo menciona el arma: la habilidad está en su valor base del MG.</p>"
+     "keeper": "<p>Con ellas apuntan los hijos de los Watts a quien entra en su propiedad (Av. 58).</p><p>El MG no trae la escopeta de un cañón: se usan las cifras de la del calibre 12 de dos cañones (MG 432) con un solo disparo.</p><p>La aventura solo menciona el arma: la habilidad está en su valor base del MG.</p>"
     }
    },
    "effects": [],

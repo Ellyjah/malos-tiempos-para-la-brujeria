@@ -1,11 +1,11 @@
 {
  "_id": "c3f2b1972fcdf5c0",
- "name": "Droga plutónica",
+ "name": "Botellita de licor con pasta amarillenta",
  "type": "item",
  "system": {
   "description": {
-   "value": "<p>Botellita de licor con adornos de cobre en la base, llena de una pasta amarillenta reseca y cuarteada. Capwell la robó de la habitación secreta y la olvidó en su mesita de noche.</p>",
-   "keeper": "<p>Los vapores han llevado la mente de Capwell, en sueños, miles de millones de años atrás, hasta un perro de Tíndalos que ahora lo persigue a través del tiempo.</p>"
+   "value": "<p>Botellita de licor con adornos de cobre en la base, llena de una pasta amarillenta reseca y cuarteada.</p>",
+   "keeper": "<p>Es droga plutónica. Capwell la robó de la habitación secreta y la olvidó en su mesita de noche. Los vapores han llevado la mente de Capwell, en sueños, miles de millones de años atrás, hasta un perro de Tíndalos que ahora lo persigue a través del tiempo.</p>"
   }
  },
  "effects": [],

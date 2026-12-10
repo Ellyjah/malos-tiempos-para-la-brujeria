@@ -1,6 +1,6 @@
 {
  "_id": "6700a8f056e45829",
- "name": "Cultos inconfesables (ejemplar de Crane)",
+ "name": "Cultos inconfesables",
  "type": "book",
  "system": {
   "author": "Friedrich Wilhelm von Junzt",
@@ -9,8 +9,8 @@
   "language": "Alemán",
   "difficultyLevel": "regular",
   "description": {
-   "value": "<p>Ejemplar de Stephen Crane: traducción parcialmente reformada y corregida en el siglo XIX del <em>Unaussprechlichen Kulten</em> de von Junzt.</p>",
-   "keeper": "<p>Con buenos modales y tiradas de Crédito, Crane encuentra en él el conjuro para expulsar al horrendo cazador. Comparar el ritual del diario de la bruja con este libro (Otras lenguas) revela los errores del texto de Rice.</p>"
+   "value": "<p>Traducción parcialmente reformada y corregida en el siglo XIX del <em>Unaussprechlichen Kulten</em> de von Junzt.</p>",
+   "keeper": "<p>Es el ejemplar de Stephen Crane. Con buenos modales y tiradas de Crédito, Crane encuentra en él el conjuro para expulsar al horrendo cazador. Comparar el ritual del diario de la bruja con este libro (Otras lenguas) revela los errores del texto de Rice.</p>"
   },
   "gains": {
    "cthulhuMythos": {

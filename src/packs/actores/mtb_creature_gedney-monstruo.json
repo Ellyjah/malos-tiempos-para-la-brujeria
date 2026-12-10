@@ -386,7 +386,7 @@
  ],
  "effects": [],
  "prototypeToken": {
-  "name": "Charles Gedney, monstruo",
+  "name": "Monstruo",
   "texture": {
    "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-gedney-monstruo.webp",
    "fit": "contain"

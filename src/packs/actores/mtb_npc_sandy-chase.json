@@ -120,7 +120,7 @@
      "mnvr": false
     },
     "description": {
-     "value": "<p>Revólver corriente de los años veinte (MG 431). Lo llevan Tommy Widden, Alexander Corey y el reverendo Slocum (dos, bajo la sotana).</p>",
+     "value": "<p>Revólver corriente de los años veinte (MG 431).</p>",
      "special": "",
      "keeper": "<p>La aventura solo menciona el arma: la habilidad está en su valor base del MG.</p>"
     }
@@ -211,7 +211,7 @@
      "mnvr": false
     },
     "description": {
-     "value": "<p>El cuchillo que el reverendo Slocum lleva bajo la sotana (cuchillo mediano, MG 430).</p>",
+     "value": "<p>Cuchillo mediano (MG 430).</p>",
      "special": "",
      "keeper": "<p>La aventura solo menciona el arma: la habilidad está en su valor base del MG.</p>"
     }

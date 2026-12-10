@@ -555,7 +555,7 @@
  ],
  "effects": [],
  "prototypeToken": {
-  "name": "Elizabeth Rice, resucitada",
+  "name": "Mujer resucitada",
   "texture": {
    "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-rice-resucitada.webp",
    "fit": "contain"

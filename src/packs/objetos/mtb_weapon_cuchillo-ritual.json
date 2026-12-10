@@ -1,6 +1,6 @@
 {
  "_id": "40204f2620edf14f",
- "name": "Cuchillo del ritual",
+ "name": "Cuchillo con mango de bronce retorcido",
  "type": "weapon",
  "system": {
   "skill": {
@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>Cuchillo pequeño con un mango retorcido de bronce. Está en un cajón oculto bajo la tabla de la mesa de la habitación secreta, hoy en la sala de recuerdos del ayuntamiento, junto a la hoja arrancada del diario.</p>",
+   "value": "<p>Cuchillo pequeño con un mango retorcido de bronce.</p>",
    "special": "",
-   "keeper": "<p>Es el auténtico cuchillo mágico del sacrificio: sin él (y sin las palabras exactas de la hoja) la invocación de Gedney fracasa. Hace +1D10 de daño.</p>"
+   "keeper": "<p>Está en un cajón oculto bajo la tabla de la mesa de la habitación secreta, hoy en la sala de recuerdos del ayuntamiento, junto a la hoja arrancada del diario. Es el auténtico cuchillo mágico del sacrificio: sin él (y sin las palabras exactas de la hoja) la invocación de Gedney fracasa. Hace +1D10 de daño.</p>"
   }
  },
  "effects": [],

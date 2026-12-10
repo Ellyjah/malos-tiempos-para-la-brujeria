@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>La escopeta que Washington Brown saca en su bar a la mínima descortesía (MG 432).</p>",
+   "value": "<p>Escopeta de dos cañones recortados (MG 432).</p>",
    "special": "",
-   "keeper": ""
+   "keeper": "<p>Es la escopeta que Washington Brown saca en su bar a la mínima descortesía.</p>"
   }
  },
  "effects": [],

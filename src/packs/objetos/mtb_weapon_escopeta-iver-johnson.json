@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>Escopeta del calibre 12 de un solo cañón, cargada, apoyada en la pared del cuarto bajo la escalera de la casa Gedney. En el despacho hay una caja con veinte cartuchos.</p>",
+   "value": "<p>Escopeta del calibre 12 de un solo cañón, cargada.</p>",
    "special": "",
-   "keeper": "<p>El MG no trae la escopeta de un cañón: se usan las cifras de la del calibre 12 de dos cañones (MG 432) con un solo disparo.</p>"
+   "keeper": "<p>Está apoyada en la pared del cuarto bajo la escalera de la casa Gedney. En el despacho hay una caja con veinte cartuchos. El MG no trae la escopeta de un cañón: se usan las cifras de la del calibre 12 de dos cañones (MG 432) con un solo disparo.</p>"
   }
  },
  "effects": [],

@@ -64,7 +64,7 @@
  "items": [],
  "effects": [],
  "prototypeToken": {
-  "name": "Fantasma de Elizabeth Rice",
+  "name": "Fantasma",
   "texture": {
    "src": "modules/malos-tiempos-para-la-brujeria/assets/tokens/creature-fantasma-rice.webp",
    "fit": "contain"

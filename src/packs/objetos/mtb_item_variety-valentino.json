@@ -4,8 +4,8 @@
  "type": "item",
  "system": {
   "description": {
-   "value": "<p>En el coche abandonado de Gedney, con algunas hojas arrancadas.</p>",
-   "keeper": ""
+   "value": "<p>Número de Variety dedicado a Rodolfo Valentino, con algunas hojas arrancadas.</p>",
+   "keeper": "<p>Está en el coche abandonado de Gedney.</p>"
   }
  },
  "effects": [],

@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>El cuchillo que el reverendo Slocum lleva bajo la sotana (cuchillo mediano, MG 430).</p>",
+   "value": "<p>Cuchillo mediano (MG 430).</p>",
    "special": "",
-   "keeper": ""
+   "keeper": "<p>Es el que el reverendo Slocum lleva bajo la sotana.</p>"
   }
  },
  "effects": [],

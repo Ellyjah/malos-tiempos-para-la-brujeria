@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>Revólver corriente de los años veinte (MG 431). Lo llevan Tommy Widden, Alexander Corey y el reverendo Slocum (dos, bajo la sotana).</p>",
+   "value": "<p>Revólver corriente de los años veinte (MG 431).</p>",
    "special": "",
-   "keeper": ""
+   "keeper": "<p>Lo llevan Tommy Widden, Alexander Corey y el reverendo Slocum (dos, bajo la sotana).</p>"
   }
  },
  "effects": [],

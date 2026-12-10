@@ -1,16 +1,16 @@
 {
  "_id": "161b92bfabe4dbd2",
- "name": "El diario de la bruja",
+ "name": "Diario encuadernado en piel",
  "type": "book",
  "system": {
-  "author": "Elizabeth Rice",
+  "author": "",
   "date": "1692",
   "content": "",
   "language": "",
   "difficultyLevel": "regular",
   "description": {
-   "value": "<p>Diario encuadernado con la piel de un recién nacido, escrito a mano con pluma de ganso, sin ninguna intención de que lo entienda nadie más que su autora. Le falta una hoja, arrancada a mano.</p><p><strong>Pérdida de COR al leerlo:</strong> @coc7.sanloss[sanMin:1D6,sanMax:1D8,sanReason:El diario de la bruja]{1D6/1D8 COR}: tirada de COR; si la supera pierde 1D6, y si la falla, 1D8.</p>",
-   "keeper": "<p>Lo encontraron Gedney, Capwell, Osgood y Greene en la habitación secreta del ayuntamiento, tras el temblor de 1915. Gedney lo lleva siempre encima: tras la invocación, con una tirada de Descubrir se halla bajo sus ropas. La hoja que falta («las palabras exactas del conjuro») está en el cajón oculto de la mesa del ayuntamiento. Pérdida de COR: la ficha de CoC7 solo admite un valor, que aplica sin tirada al terminar la lectura inicial; por eso el campo va vacío. Al terminar la lectura, pulsa el enlace de la descripción (1D6/1D8).</p>"
+   "value": "<p>Diario encuadernado con la piel de un recién nacido, escrito a mano con pluma de ganso, sin ninguna intención de que lo entienda nadie más que su autora. Le falta una hoja, arrancada a mano.</p><p><strong>Pérdida de COR al leerlo:</strong> @coc7.sanloss[sanMin:1D6,sanMax:1D8,sanReason:Diario encuadernado en piel]{1D6/1D8 COR}: tirada de COR; si la supera pierde 1D6, y si la falla, 1D8.</p>",
+   "keeper": "<p>Es el diario de Elizabeth Rice. Lo encontraron Gedney, Capwell, Osgood y Greene en la habitación secreta del ayuntamiento, tras el temblor de 1915. Gedney lo lleva siempre encima: tras la invocación, con una tirada de Descubrir se halla bajo sus ropas. La hoja que falta («las palabras exactas del conjuro») está en el cajón oculto de la mesa del ayuntamiento. Pérdida de COR: la ficha de CoC7 solo admite un valor, que aplica sin tirada al terminar la lectura inicial; por eso el campo va vacío. Al terminar la lectura, pulsa el enlace de la descripción (1D6/1D8).</p>"
   },
   "gains": {
    "cthulhuMythos": {

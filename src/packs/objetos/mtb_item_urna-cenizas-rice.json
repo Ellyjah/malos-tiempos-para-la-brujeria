@@ -1,11 +1,11 @@
 {
  "_id": "2452def96c32ff46",
- "name": "Urna con las cenizas de Elizabeth Rice",
+ "name": "Urna de cobre sellada",
  "type": "item",
  "system": {
   "description": {
    "value": "<p>Jarrón de cobre con una tapa como de tetera, sellada con una pasta roja endurecida parecida al lacre. Está en una vitrina de la capilla de la iglesia de St. Michael, con un papel en latín pegado en la base.</p>",
-   "keeper": "<p>Si alguien rompe el sello fuera de la iglesia, la bruja vuelve en 1D4 asaltos. Slocum nunca permitirá que se la lleven.</p>"
+   "keeper": "<p>Contiene las cenizas de Elizabeth Rice. Si alguien rompe el sello fuera de la iglesia, la bruja vuelve en 1D4 asaltos. Slocum nunca permitirá que se la lleven.</p>"
   }
  },
  "effects": [],

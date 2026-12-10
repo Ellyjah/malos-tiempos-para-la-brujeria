@@ -1,11 +1,11 @@
 {
  "_id": "42c4cdea8f92a19f",
- "name": "Llave de Helena Taranowski",
+ "name": "Llave sin identificar",
  "type": "item",
  "system": {
   "description": {
-   "value": "<p>Helena la conserva sin saber qué puerta abre. Abre la puertecita del pasillo de la planta baja de la casa Gedney, la del cuarto bajo la escalera.</p>",
-   "keeper": "<p>Helena se la da a los investigadores con un éxito de Crédito.</p>"
+   "value": "<p>Una llave; no se sabe qué puerta abre.</p>",
+   "keeper": "<p>Es la de Helena Taranowski, que la conserva sin saber qué puerta abre y se la da a los investigadores con un éxito de Crédito. Abre la puertecita del pasillo de la planta baja de la casa Gedney, la del cuarto bajo la escalera.</p>"
   }
  },
  "effects": [],

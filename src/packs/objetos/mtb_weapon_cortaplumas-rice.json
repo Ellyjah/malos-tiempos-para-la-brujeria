@@ -1,6 +1,6 @@
 {
  "_id": "3721794dee06ff01",
- "name": "Cortaplumas de Elizabeth Rice",
+ "name": "Cortaplumas de plata con mango de pata de cabra",
  "type": "weapon",
  "system": {
   "skill": {
@@ -43,9 +43,9 @@
    "mnvr": false
   },
   "description": {
-   "value": "<p>Cortaplumas de plata con el mango en forma de pata de cabra. Perteneció a Elizabeth Rice; está en el escritorio del despacho de la casa Gedney (Descubrir).</p>",
+   "value": "<p>Cortaplumas de plata con el mango en forma de pata de cabra.</p>",
    "special": "",
-   "keeper": "<p>Está encantado: hace +1D4 de daño y sirve contra criaturas inmunes al daño físico.</p>"
+   "keeper": "<p>Perteneció a Elizabeth Rice; está en el escritorio del despacho de la casa Gedney (Descubrir). Está encantado: hace +1D4 de daño y sirve contra criaturas inmunes al daño físico.</p>"
   }
  },
  "effects": [],
